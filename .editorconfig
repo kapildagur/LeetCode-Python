@@ -1,0 +1,85 @@
+# EditorConfig helps maintain consistent coding styles across IDEs.
+# https://editorconfig.org
+
+root = true
+
+# Default settings
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+# Python source files
+[*.py]
+indent_style = space
+indent_size = 4
+max_line_length = 88
+
+# Python project configuration
+[pyproject.toml]
+indent_style = space
+indent_size = 4
+max_line_length = 88
+
+# Markdown documentation
+[*.md]
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = false
+max_line_length = off
+
+# YAML configuration
+[*.{yml,yaml}]
+indent_style = space
+indent_size = 2
+
+# JSON configuration
+[*.json]
+indent_style = space
+indent_size = 2
+
+# TOML configuration
+[*.toml]
+indent_style = space
+indent_size = 4
+
+# Shell scripts
+[*.sh]
+indent_style = space
+indent_size = 4
+
+# Dockerfile
+[Dockerfile]
+indent_style = space
+indent_size = 4
+
+# Git configuration
+[.gitignore]
+indent_style = space
+indent_size = 4
+
+# Makefile - GNU Make requires TAB indentation for recipes
+[Makefile]
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+
+# Jupyter notebooks
+[*.ipynb]
+indent_style = space
+indent_size = 4
+end_of_line = lf
+
+# Package manager configuration
+[package.json]
+indent_style = space
+indent_size = 4
+
+# Lock files
+[*.lock]
+indent_style = space
+indent_size = 4

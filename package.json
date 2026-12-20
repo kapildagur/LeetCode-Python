@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "lint": "pnpm lint:md",
+    "lint:md": "markdownlint-cli2 \"src/**/*.md\"",
+    "lint:md:fix": "markdownlint-cli2 --fix \"src/**/*.md\""
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.25.0"
+  }
+}

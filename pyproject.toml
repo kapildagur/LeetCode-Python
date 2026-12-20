@@ -1,0 +1,44 @@
+[project]
+name = "leetcode-python"
+version = "0.1.0"
+description = "A structured Python repository for solving and documenting LeetCode problems."
+readme = "README.md"
+authors = [
+    { name = "Kapil Dagur", email = "kapildagur1306@gmail.com" },
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+leetcode-python = "leetcode_python.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.0",
+]
+
+[tool.uv]
+package = true
+
+[tool.ruff]
+line-length = 88
+target-version = "py315"
+
+[tool.ruff.lint]
+select = [
+    "E",     # pycodestyle errors
+    "F",     # Pyflakes
+    "W",     # pycodestyle warnings
+    "I",     # Import sorting
+    "UP",    # Pyupgrade
+    "B",     # Bugbear
+]
+
+[tool.ruff.format]
+quote-style = "single"
+indent-style = "space"
+line-ending = "lf"
