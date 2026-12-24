@@ -2,15 +2,15 @@
 
 A structured collection of LeetCode Daily Challenge solutions implemented in Python.
 
-Solutions are organized by difficulty, with individual Python implementations and Markdown explanations covering algorithmic patterns, approaches, walkthroughs, complexity analysis, and test cases.
+The published solutions are the Easy problems. Each problem has a Python implementation
+and a Markdown explanation covering the pattern, approaches, walkthroughs, complexity
+analysis, and test cases.
 
 ## Difficulty Levels
 
 | Difficulty | Directory | Description |
-|---|---|---|
+| --- | --- | --- |
 | Easy | [easy/](easy/README.md) | Easy-level problems and their explanations |
-| Medium | [medium/](medium/) | Medium-level problem solutions |
-| Hard | [hard/](hard/) | Hard-level problem solutions |
 
 ## Repository Structure
 
@@ -23,8 +23,6 @@ daily/
 │   ├── E0001LC0001_two-sum.py
 │   ├── E0001.md
 │   └── ...
-├── medium/
-└── hard/
 ```
 
 ## Solution Naming Convention
@@ -42,6 +40,7 @@ E0001LC0001_two-sum.py
 ```
 
 Where:
+
 - `E` represents the Easy difficulty.
 - `0001` is the sequential index in this repository.
 - `LC0001` is the original LeetCode problem ID.

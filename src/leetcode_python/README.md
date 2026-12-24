@@ -1,14 +1,13 @@
 # Daily LeetCode Problems
 
-Solutions to LeetCode problems organized by their difficulty.
+Solutions to LeetCode Easy problems. The learning sequence is in
+[daily/easy](daily/easy/README.md).
 
 ## Difficulty Index
 
 | Difficulty | Prefix | Solutions | Index |
-|---|---|---|---|
-| Easy | E | 38 | [Easy Problems](easy/README.md) |
-| Medium | M | 3 | [Medium Problems](medium/README.md) |
-| Hard | H | 1 | [Hard Problems](hard/README.md) |
+| --- | --- | --- | --- |
+| Easy | E | 39 | [Easy Problems](daily/easy/README.md) |
 
 ## Organization
 
@@ -23,6 +22,5 @@ The index provides:
 - Python solution link.
 - Markdown explanation link, where available.
 
-Subscription problems are maintained separately from the regular learning sequence.
-
-Draft problems are kept in a dedicated `draft/` directory and are not counted as completed solutions.
+Subscription problems are listed separately in the Easy index, after the regular
+sequence.

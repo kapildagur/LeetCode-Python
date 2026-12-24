@@ -8,22 +8,16 @@ The repository focuses on understanding algorithmic patterns, writing clean solu
 
 | Section | Description | Index |
 |---|---|---|
-| Daily Problems | Problems organized by difficulty | [Daily Problems](src/leetcode_python/daily/README.md) |
+| Daily Problems | Easy problems with explanations | [Daily Problems](src/leetcode_python/daily/README.md) |
 | Easy | Easy-level problems and explanations | [Easy Problems](src/leetcode_python/daily/easy/README.md) |
-| Medium | Medium-level problems and explanations | [Medium Problems](src/leetcode_python/daily/medium/README.md) |
-| Hard | Hard-level problems | [Hard Problems](src/leetcode_python/daily/hard/README.md) |
-| Streak | Daily challenge solutions | [Streak](src/leetcode_python/streak/README.md) |
-| Utilities | Reusable data structures and helpers | [Utilities](src/leetcode_python/utils/) |
+| Utilities | Data structures used by the solutions | [Utilities](src/leetcode_python/utils/) |
 
 ## Project Structure
 
 ```text
 src/leetcode_python/
 ├── daily/
-│   ├── easy/
-│   ├── medium/
-│   └── hard/
-├── streak/
+│   └── easy/
 └── utils/
 ```
 
@@ -34,11 +28,7 @@ Problems use consistent naming conventions:
 | Prefix | Purpose |
 |---|---|
 | `E####` | Regular Easy problems |
-| `M####` | Regular Medium problems |
-| `H####` | Regular Hard problems |
 | `S####` | Subscription problems |
-| `D####` | Daily challenge / streak problems |
-| `Q####` | Draft or temporary problem identifiers |
 | `LC####` | Original LeetCode problem ID |
 
 Each regular solved problem contains:
