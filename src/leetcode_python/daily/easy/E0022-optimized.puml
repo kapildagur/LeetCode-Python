@@ -2,12 +2,29 @@
 title LeetCode 110: Balanced Binary Tree, height with -1 marker
 
 start
-:height(root) computed bottom up;
-note right: a subtree that is unbalanced returns -1
-if (height(root) == -1 ?) then (yes)
-  :return false;
+:height(node);
+if (node is None ?) then (yes)
+  :return 0;
+  stop
 else (no)
-  :return true;
 endif
+:left = height(node.left);
+if (left == -1 ?) then (yes)
+  :return -1;
+  stop
+else (no)
+endif
+:right = height(node.right);
+if (right == -1 ?) then (yes)
+  :return -1;
+  stop
+else (no)
+endif
+if (abs(left - right) > 1 ?) then (yes)
+  :return -1;
+  stop
+else (no)
+endif
+:return 1 + max(left, right);
 stop
 @enduml

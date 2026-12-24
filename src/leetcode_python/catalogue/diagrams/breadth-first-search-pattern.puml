@@ -1,0 +1,12 @@
+@startuml breadth-first-search-pattern
+title Breadth-first search with a queue
+
+start
+:queue = [root];
+while (queue is not empty ?) is (yes)
+  :node = remove the front of the queue;
+  :visit node;
+  :add node.left and node.right to the back, when present;
+endwhile (no)
+stop
+@enduml

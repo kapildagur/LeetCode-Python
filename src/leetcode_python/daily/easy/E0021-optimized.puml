@@ -2,15 +2,16 @@
 title LeetCode 108: Convert Sorted Array to BST, index ranges
 
 start
-:build(0, len(nums) - 1);
+:call build(0, len(nums) - 1);
+if (left > right ?) then (yes)
+  :return None;
+  stop
+else (no)
+endif
+:mid = left + (right - left) // 2;
+:root = TreeNode(nums[mid]);
+:root.left = build(left, mid - 1);
+:root.right = build(mid + 1, right);
+:return root;
 stop
-note right
-  build(left, right):
-  if left > right: return None
-  mid = left + (right - left) // 2
-  root = TreeNode(nums[mid])
-  root.left = build(left, mid - 1)
-  root.right = build(mid + 1, right)
-  return root
-end note
 @enduml

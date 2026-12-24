@@ -1,0 +1,15 @@
+@startuml depth-first-search-pattern
+title Depth-first search, recursive form on a binary tree
+
+start
+:dfs(node);
+if (node is None ?) then (yes)
+  :return;
+  stop
+else (no)
+endif
+:visit node (preorder: before the children);
+:dfs(node.left);
+:dfs(node.right);
+stop
+@enduml
