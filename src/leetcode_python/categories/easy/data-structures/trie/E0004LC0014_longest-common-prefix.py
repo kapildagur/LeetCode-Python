@@ -1,1 +1,0 @@
-../../../../daily/easy/E0004LC0014_longest-common-prefix.py

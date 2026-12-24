@@ -1,1 +1,0 @@
-../../../../daily/easy/E0006LC0021_merge-two-sorted-lists.py

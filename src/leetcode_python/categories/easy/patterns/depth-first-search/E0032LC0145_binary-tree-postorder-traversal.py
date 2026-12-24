@@ -1,1 +1,0 @@
-../../../../daily/easy/E0032LC0145_binary-tree-postorder-traversal.py

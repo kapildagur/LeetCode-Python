@@ -1,1 +1,0 @@
-../../../../daily/easy/E0020LC0104_maximum-depth-of-binary-tree.py

@@ -1,1 +1,0 @@
-../../../../daily/easy/E0010LC0035_search-insert-position.py

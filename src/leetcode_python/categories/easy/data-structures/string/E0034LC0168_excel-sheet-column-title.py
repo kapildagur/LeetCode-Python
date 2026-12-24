@@ -1,1 +1,0 @@
-../../../../daily/easy/E0034LC0168_excel-sheet-column-title.py

@@ -1,1 +1,0 @@
-../../../../daily/easy/E0012LC0066_plus-one.py

@@ -1,1 +1,0 @@
-../../../../daily/easy/E0025LC0118_pascals-triangle.py

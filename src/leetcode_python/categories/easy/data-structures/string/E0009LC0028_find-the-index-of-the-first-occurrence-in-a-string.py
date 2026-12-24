@@ -1,1 +1,0 @@
-../../../../daily/easy/E0009LC0028_find-the-index-of-the-first-occurrence-in-a-string.py

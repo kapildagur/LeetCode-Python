@@ -1,1 +1,0 @@
-../../../../daily/easy/E0039LC0202_happy-number.py

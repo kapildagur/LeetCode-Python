@@ -1,1 +1,0 @@
-../../../../daily/easy/E0023LC0111_minimum-depth-of-binary-tree.py

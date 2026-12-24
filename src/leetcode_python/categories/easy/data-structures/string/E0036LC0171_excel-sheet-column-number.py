@@ -1,1 +1,0 @@
-../../../../daily/easy/E0036LC0171_excel-sheet-column-number.py
