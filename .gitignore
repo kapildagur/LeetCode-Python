@@ -19,5 +19,4 @@ node_modules/
 Thumbs.db
 .tmp/
 main.py
-src/leetcode_python/daily/medium/
 .vscode/
