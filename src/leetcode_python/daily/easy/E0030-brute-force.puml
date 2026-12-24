@@ -1,0 +1,16 @@
+@startuml E0030-brute-force
+title LeetCode 141: Linked List Cycle, remember every node
+
+start
+:seen = empty set;
+while (node is not None ?) is (yes)
+  if (node in seen ?) then (yes)
+    :return true;
+    stop
+  endif
+  :add node to seen;
+  :node = node.next;
+endwhile (no)
+:return false;
+stop
+@enduml

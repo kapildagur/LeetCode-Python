@@ -1,0 +1,20 @@
+@startuml E0001-brute-force
+title LeetCode 1: Two Sum, brute force with nested loops
+
+start
+:i = 0;
+while (i < n ?) is (yes)
+  :j = i + 1;
+  while (j < n ?) is (yes)
+    if (nums[i] + nums[j] == target ?) then (yes)
+      :return [i, j];
+      stop
+    else (no)
+      :j = j + 1;
+    endif
+  endwhile (no)
+  :i = i + 1;
+endwhile (no)
+:return [];
+stop
+@enduml

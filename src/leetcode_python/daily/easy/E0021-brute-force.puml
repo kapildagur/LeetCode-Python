@@ -1,0 +1,15 @@
+@startuml E0021-brute-force
+title LeetCode 108: Convert Sorted Array to BST, copy the halves
+
+start
+if (nums is empty ?) then (yes)
+  :return None;
+  stop
+endif
+:middle = (len(nums) - 1) // 2;
+:root = TreeNode(nums[middle]);
+:root.left = build(nums[:middle]);
+:root.right = build(nums[middle + 1:]);
+:return root;
+stop
+@enduml

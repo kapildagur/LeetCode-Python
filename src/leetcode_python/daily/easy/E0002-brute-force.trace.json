@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "title": "Palindrome Number, string reverse for x = 121",
+  "legend": [
+    {
+      "role": "i",
+      "label": "digit being compared"
+    },
+    {
+      "role": "match",
+      "label": "digits that agree"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Step 1: convert x to a string. s = \"121\".",
+      "note": "The string holds the three digits of x. No copy is made yet.",
+      "cells": [
+        {
+          "value": "1"
+        },
+        {
+          "value": "2"
+        },
+        {
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "caption": "Step 2: build the reverse, s[::-1] = \"121\".",
+      "note": "The reverse is a second string of three digits, so this step adds the extra memory.",
+      "cells": [
+        {
+          "value": "1"
+        },
+        {
+          "value": "2"
+        },
+        {
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "caption": "Step 3: compare s with its reverse, position by position.",
+      "note": "Every position agrees, so the result is True.",
+      "cells": [
+        {
+          "value": "1",
+          "role": "match"
+        },
+        {
+          "value": "2",
+          "role": "match"
+        },
+        {
+          "value": "1",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

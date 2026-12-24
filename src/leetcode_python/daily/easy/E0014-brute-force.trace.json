@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "title": "Climbing Stairs for n = 4, computed by recursion",
+  "legend": [
+    {
+      "role": "i",
+      "label": "value being computed"
+    },
+    {
+      "role": "match",
+      "label": "value that is known"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "f(1) = 1 and f(2) = 2 are the base cases.",
+      "note": "With one step there is one way; with two steps there are two.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "f(3) = f(2) + f(1) = 2 + 1 = 3.",
+      "note": "f(2) is computed again here, as a separate call.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "f(4) = f(3) + f(2) = 3 + 2 = 5. Return 5.",
+      "note": "The call tree repeats f(2) and f(1). The calls grow exponentially with n.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "i"
+        }
+      ]
+    }
+  ]
+}

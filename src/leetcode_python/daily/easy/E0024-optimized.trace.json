@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "title": "Path Sum by subtracting down the tree, target 22",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node being checked"
+    },
+    {
+      "role": "match",
+      "label": "leaf that completes the path"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Node 5: target 22 becomes 17 for the children.",
+      "note": "The remaining target shrinks as the path grows.",
+      "cells": [
+        {
+          "value": 5,
+          "role": "i",
+          "pointer": "t=22"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 8,
+          "role": "plain"
+        },
+        {
+          "value": 11,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 13,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Leaf 7 is reached with remaining target 2, so 7 != 2. False.",
+      "note": "The path 5, 4, 11, 7 has sum 27.",
+      "cells": [
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 8,
+          "role": "plain"
+        },
+        {
+          "value": 11,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 13,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "i",
+          "pointer": "t=2"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Leaf 2 is reached with remaining target 2, so 2 == 2. True.",
+      "note": "The path 5, 4, 11, 2 has sum 22.",
+      "cells": [
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 8,
+          "role": "plain"
+        },
+        {
+          "value": 11,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 13,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "match",
+          "pointer": "t=2"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "True is returned up the recursion, so return true.",
+      "note": "The recursion stops as soon as a path matches.",
+      "cells": [
+        {
+          "value": "true",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

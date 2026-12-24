@@ -1,0 +1,14 @@
+@startuml E0008-optimized
+title LeetCode 27: Remove Element, write index
+
+start
+:k = 0;
+while (more values in nums ?) is (yes)
+  if (num != val ?) then (yes)
+    :nums[k] = num;
+    :k = k + 1;
+  endif
+endwhile (no)
+:return k;
+stop
+@enduml

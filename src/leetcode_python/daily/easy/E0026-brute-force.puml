@@ -1,0 +1,12 @@
+@startuml E0026-brute-force
+title LeetCode 119: Pascal's Triangle II, binomial coefficient per entry
+
+start
+:row = empty list;
+while (k <= rowIndex ?) is (yes)
+  :append C(rowIndex, k);
+  :k = k + 1;
+endwhile (no)
+:return row;
+stop
+@enduml

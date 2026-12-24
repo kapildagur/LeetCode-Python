@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "title": "Valid Parentheses for \"([]{})\"",
+  "legend": [
+    {
+      "role": "match",
+      "label": "pair removed in this pass"
+    },
+    {
+      "role": "i",
+      "label": "the string is empty"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Pass 1: remove [] and {}. The string becomes ().",
+      "note": "Both pairs are adjacent, so one pass removes both.",
+      "cells": [
+        {
+          "value": "(",
+          "role": "plain"
+        },
+        {
+          "value": "[",
+          "role": "match"
+        },
+        {
+          "value": "]",
+          "role": "match"
+        },
+        {
+          "value": "{",
+          "role": "match"
+        },
+        {
+          "value": "}",
+          "role": "match"
+        },
+        {
+          "value": ")",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Pass 2: remove (). The string becomes empty.",
+      "note": "Every opening bracket has been matched.",
+      "cells": [
+        {
+          "value": "(",
+          "role": "match"
+        },
+        {
+          "value": ")",
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Pass 3: nothing changes and the string is empty, so return true.",
+      "note": "A pass that changes nothing ends the loop.",
+      "cells": [
+        {
+          "value": "empty",
+          "role": "i"
+        }
+      ]
+    }
+  ]
+}

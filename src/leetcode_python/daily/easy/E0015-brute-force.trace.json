@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "title": "Remove Duplicates from Sorted List for [1, 1, 2, 3, 3]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "value being checked"
+    },
+    {
+      "role": "match",
+      "label": "value kept"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Collect the values of the list: 1, 1, 2, 3, 3.",
+      "note": "Every node is read once.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 2,
+          "role": "i"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Keep the first copy of each value: 1, 2, 3.",
+      "note": "dict.fromkeys keeps the first occurrence of each value, in order.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Build a new list from 1, 2, 3. Return it.",
+      "note": "The result is sorted, because the input was.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

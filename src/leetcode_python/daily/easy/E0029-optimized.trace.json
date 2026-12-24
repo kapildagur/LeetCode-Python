@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "title": "Single Number with XOR, for nums = [2, 2, 1]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "value XORed in this step"
+    },
+    {
+      "role": "match",
+      "label": "result"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "XOR with 2: 0 ^ 2 = 2.",
+      "note": "The running value starts at 0.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "x"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "XOR with 2 again: 2 ^ 2 = 0.",
+      "note": "Equal values cancel.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "x"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "XOR with 1: 0 ^ 1 = 1. Return 1.",
+      "note": "The value that appears once is left.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "pointer": "x"
+        }
+      ]
+    }
+  ]
+}

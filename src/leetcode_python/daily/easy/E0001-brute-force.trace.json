@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "title": "Two Sum, brute force checks for nums = [3, 2, 4], target = 6",
+  "legend": [
+    {
+      "role": "i",
+      "label": "outer index i"
+    },
+    {
+      "role": "j",
+      "label": "inner index j"
+    },
+    {
+      "role": "match",
+      "label": "matching pair"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Check 1: i = 0, j = 1. 3 + 2 = 5, not 6.",
+      "note": "j moves to 2 next.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": 2,
+          "role": "j",
+          "pointer": "j"
+        },
+        {
+          "value": 4
+        }
+      ]
+    },
+    {
+      "caption": "Check 2: i = 0, j = 2. 3 + 4 = 7, not 6.",
+      "note": "j passes the end of the array, so the inner loop ends. i moves to 1 and j restarts at 2.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 4,
+          "role": "j",
+          "pointer": "j"
+        }
+      ]
+    },
+    {
+      "caption": "Check 3: i = 1, j = 2. 2 + 4 = 6, found.",
+      "note": "Return [1, 2]. The loops stop here.",
+      "cells": [
+        {
+          "value": 3
+        },
+        {
+          "value": 2,
+          "role": "match",
+          "pointer": "i"
+        },
+        {
+          "value": 4,
+          "role": "match",
+          "pointer": "j"
+        }
+      ]
+    }
+  ]
+}

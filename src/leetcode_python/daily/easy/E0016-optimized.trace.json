@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "title": "Merge Sorted Array from the back, for nums1 = [1, 2, 3, 0, 0, 0] and nums2 = [2, 5, 6]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "value compared"
+    },
+    {
+      "role": "match",
+      "label": "value written in this step"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Compare nums1[2] = 3 with nums2[2] = 6. The larger value, 6, goes to index 5.",
+      "note": "Filling from the back means no value in nums1 is overwritten before it is read.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 6,
+          "role": "match",
+          "pointer": "w"
+        }
+      ]
+    },
+    {
+      "caption": "Compare nums1[2] = 3 with nums2[1] = 5. The larger value, 5, goes to index 4.",
+      "note": "nums2 has one value left to place.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 5,
+          "role": "match",
+          "pointer": "w"
+        },
+        {
+          "value": 6,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Compare nums1[2] = 3 with nums2[0] = 2. The larger value, 3, goes to index 3.",
+      "note": "nums1 is used up at index 0 from here on.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        },
+        {
+          "value": 3,
+          "role": "match",
+          "pointer": "w"
+        },
+        {
+          "value": 5,
+          "role": "match"
+        },
+        {
+          "value": 6,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Compare nums1[1] = 2 with nums2[0] = 2. Not greater, so nums2 value 2 goes to index 2.",
+      "note": "nums2 is used up. nums1 = [1, 2, 2, 3, 5, 6].",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "match",
+          "pointer": "w"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "match"
+        },
+        {
+          "value": 6,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

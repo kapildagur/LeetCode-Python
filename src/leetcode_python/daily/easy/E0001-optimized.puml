@@ -1,0 +1,17 @@
+@startuml E0001-optimized
+title LeetCode 1: Two Sum, one pass with a hash map
+
+start
+:seen = empty map;
+while (more elements in nums ?) is (yes)
+  :inverse = target - num;
+  if (inverse in seen ?) then (yes)
+    :return [seen[inverse], i];
+    stop
+  else (no)
+    :seen[num] = i;
+  endif
+endwhile (no)
+:return [];
+stop
+@enduml

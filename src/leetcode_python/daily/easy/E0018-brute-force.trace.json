@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "title": "Same Tree for p = [1, 2, 3] and q = [1, 2, 3]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "serialised p"
+    },
+    {
+      "role": "match",
+      "label": "serialised q, equal to p"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Serialise p in preorder, marking empty children: 1 2 null null 3 null null.",
+      "note": "The markers show where the children are missing.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 2,
+          "role": "i"
+        },
+        {
+          "value": "null",
+          "role": "i"
+        },
+        {
+          "value": "null",
+          "role": "i"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        },
+        {
+          "value": "null",
+          "role": "i"
+        },
+        {
+          "value": "null",
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Serialise q the same way: 1 2 null null 3 null null.",
+      "note": "The same shape gives the same list.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": "null",
+          "role": "match"
+        },
+        {
+          "value": "null",
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        },
+        {
+          "value": "null",
+          "role": "match"
+        },
+        {
+          "value": "null",
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "The two lists are equal, so return true.",
+      "note": "Equal lists mean equal values and equal shape.",
+      "cells": [
+        {
+          "value": "true",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

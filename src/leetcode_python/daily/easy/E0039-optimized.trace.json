@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "title": "Happy Number with fast and slow pointers, for n = 19",
+  "legend": [
+    {
+      "role": "i",
+      "label": "slow pointer"
+    },
+    {
+      "role": "match",
+      "label": "fast pointer at 1"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Start: slow = 19 and fast = next(19) = 82.",
+      "note": "fast moves two steps for every step of slow.",
+      "cells": [
+        {
+          "value": 19,
+          "role": "i",
+          "pointer": "slow"
+        },
+        {
+          "value": 82,
+          "role": "plain",
+          "pointer": "fast"
+        }
+      ]
+    },
+    {
+      "caption": "slow = next(19) = 82 and fast = next(next(82)) = 100.",
+      "note": "Neither pointer is 1, and they differ, so keep going.",
+      "cells": [
+        {
+          "value": 82,
+          "role": "i",
+          "pointer": "slow"
+        },
+        {
+          "value": 100,
+          "role": "plain",
+          "pointer": "fast"
+        }
+      ]
+    },
+    {
+      "caption": "slow = 68 and fast = next(next(100)) = 1. fast is 1, so return true.",
+      "note": "Reaching 1 ends the walk with a happy number.",
+      "cells": [
+        {
+          "value": 68,
+          "role": "plain",
+          "pointer": "slow"
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "pointer": "fast"
+        }
+      ]
+    }
+  ]
+}

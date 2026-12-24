@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "title": "Same Tree with a stack of node pairs, for [1, 2, 3] and [1, 2, 3]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "pair being compared"
+    },
+    {
+      "role": "match",
+      "label": "pair equal"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Pop the pair (1, 1). The values are equal, so push the children pairs (3, 3) and (2, 2).",
+      "note": "The stack holds pairs of nodes at the same position.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 1,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Pop the pair (2, 2). Equal, and no children.",
+      "note": "",
+      "cells": [
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Pop the pair (3, 3). Equal, and no children. The stack is empty.",
+      "note": "",
+      "cells": [
+        {
+          "value": 3,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Every pair matched, so return true.",
+      "note": "A mismatch in value or shape returns false at once.",
+      "cells": [
+        {
+          "value": "true",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

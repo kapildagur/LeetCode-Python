@@ -1,0 +1,18 @@
+@startuml E0005-optimized
+title LeetCode 20: Valid Parentheses, stack
+
+start
+:st = empty stack;
+while (more characters in s ?) is (yes)
+  if (c is an opening bracket ?) then (yes)
+    :push c;
+  elseif (stack is empty or top does not match c ?) then (yes)
+    :return false;
+    stop
+  else (no)
+    :pop the top;
+  endif
+endwhile (no)
+:return stack is empty;
+stop
+@enduml

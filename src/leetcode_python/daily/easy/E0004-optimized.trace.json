@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "title": "Longest Common Prefix, column by column, for flower, flow, flight",
+  "legend": [
+    {
+      "role": "i",
+      "label": "column being compared"
+    },
+    {
+      "role": "match",
+      "label": "column that agrees"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Column 0: f in flower. flow and flight also have f.",
+      "note": "Every word agrees, so keep going.",
+      "cells": [
+        {
+          "value": "f",
+          "role": "match",
+          "pointer": "col"
+        },
+        {
+          "value": "l",
+          "role": "plain"
+        },
+        {
+          "value": "o",
+          "role": "plain"
+        },
+        {
+          "value": "w",
+          "role": "plain"
+        },
+        {
+          "value": "e",
+          "role": "plain"
+        },
+        {
+          "value": "r",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Column 1: l in flower. flow and flight also have l.",
+      "note": "Every word agrees, so keep going.",
+      "cells": [
+        {
+          "value": "f",
+          "role": "match"
+        },
+        {
+          "value": "l",
+          "role": "match",
+          "pointer": "col"
+        },
+        {
+          "value": "o",
+          "role": "plain"
+        },
+        {
+          "value": "w",
+          "role": "plain"
+        },
+        {
+          "value": "e",
+          "role": "plain"
+        },
+        {
+          "value": "r",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Column 2: o in flower, but flight has i there. Stop.",
+      "note": "Return the first two characters: fl.",
+      "cells": [
+        {
+          "value": "f",
+          "role": "match"
+        },
+        {
+          "value": "l",
+          "role": "match"
+        },
+        {
+          "value": "o",
+          "role": "i",
+          "pointer": "col"
+        },
+        {
+          "value": "w",
+          "role": "plain"
+        },
+        {
+          "value": "e",
+          "role": "plain"
+        },
+        {
+          "value": "r",
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "title": "Roman to Integer, subtractive pairs removed first, for MCMXCIV",
+  "legend": [
+    {
+      "role": "match",
+      "label": "subtractive pair removed in this step"
+    },
+    {
+      "role": "i",
+      "label": "single symbol added at the end"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Find IV: found at positions 5 and 6. IV = 4, so total = 4.",
+      "note": "Remove IV. The string becomes MCMXC.",
+      "cells": [
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "X",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "I",
+          "role": "match"
+        },
+        {
+          "value": "V",
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Find IX and XL: not present. Find XC: found at positions 3 and 4. total = 94.",
+      "note": "Remove XC. The string becomes MCM.",
+      "cells": [
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "X",
+          "role": "match"
+        },
+        {
+          "value": "C",
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Find CM: found at positions 1 and 2. CM = 900, so total = 994.",
+      "note": "Remove CM. The string becomes M.",
+      "cells": [
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "match"
+        },
+        {
+          "value": "M",
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "No subtractive pair is left. Add the single symbol M = 1000. total = 1994.",
+      "note": "Return 1994.",
+      "cells": [
+        {
+          "value": "M",
+          "role": "i"
+        }
+      ]
+    }
+  ]
+}

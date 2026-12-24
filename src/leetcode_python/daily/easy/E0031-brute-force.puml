@@ -1,0 +1,14 @@
+@startuml E0031-brute-force
+title LeetCode 144: Binary Tree Preorder Traversal, recursive definition
+
+start
+if (node is None ?) then (yes)
+  :return [];
+  stop
+else (no)
+  :left = preorder(node.left);
+  :right = preorder(node.right);
+  :return [node.val] + left + right;
+endif
+stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml E0039-optimized
+title LeetCode 202: Happy Number, fast and slow pointers
+
+start
+:slow = n;
+:fast = next(n);
+while (fast == 1 or slow == fast ?) is (no)
+  :slow = next(slow);
+  :fast = next(next(fast));
+endwhile (yes)
+if (fast == 1 ?) then (yes)
+  :return true;
+else (no)
+  :return false;
+endif
+stop
+@enduml

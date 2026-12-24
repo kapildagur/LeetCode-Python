@@ -1,0 +1,12 @@
+@startuml E0023-brute-force
+title LeetCode 111: Minimum Depth of Binary Tree, every leaf
+
+start
+if (root is None ?) then (yes)
+  :return 0;
+  stop
+endif
+:depths = depth of every leaf;
+:return min(depths);
+stop
+@enduml

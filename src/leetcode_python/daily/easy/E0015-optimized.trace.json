@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "title": "Remove Duplicates from Sorted List by relinking, for [1, 1, 2, 3, 3]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "current node"
+    },
+    {
+      "role": "match",
+      "label": "node next to a duplicate removed"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "curr = 1 and next = 1. Equal, so skip the second 1.",
+      "note": "curr.next now points past the duplicate.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "curr"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "curr = 1 and next = 2. Different, so move curr to 2.",
+      "note": "The list is not changed when the values differ.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "curr"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "curr = 2 and next = 3. Different, so move curr to 3.",
+      "note": "",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "curr"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "curr = 3 and next = 3. Equal, so skip the second 3.",
+      "note": "The list is now 1, 2, 3.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "curr"
+        }
+      ]
+    },
+    {
+      "caption": "curr.next is empty, so the loop ends. Return the head: 1, 2, 3.",
+      "note": "The head node is returned, so no node is created.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

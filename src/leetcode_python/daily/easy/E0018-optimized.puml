@@ -1,0 +1,16 @@
+@startuml E0018-optimized
+title LeetCode 100: Same Tree, stack of node pairs
+
+start
+:stack = [(p, q)];
+while (stack is not empty ?) is (yes)
+  :p, q = pop;
+  if (p or q is None, or values differ ?) then (yes)
+    :return false;
+    stop
+  endif
+  :push (p.left, q.left) and (p.right, q.right);
+endwhile (no)
+:return true;
+stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml E0010-brute-force
+title LeetCode 35: Search Insert Position, linear scan
+
+start
+while (more elements in nums ?) is (yes)
+  if (num >= target ?) then (yes)
+    :return index i;
+    stop
+  else (no)
+    :move to the next index;
+  endif
+endwhile (no)
+:return len(nums);
+stop
+@enduml

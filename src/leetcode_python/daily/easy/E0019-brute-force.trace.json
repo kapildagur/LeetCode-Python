@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "title": "Symmetric Tree for [1, 2, 2, 3, 4, 4, 3]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "left side read"
+    },
+    {
+      "role": "match",
+      "label": "right side read mirrored"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Read the left subtree in preorder: 2, 3, 4.",
+      "note": "Read the left side as a serialisation, with null markers.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "i"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        },
+        {
+          "value": 4,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Read the right subtree mirrored, children swapped first: 2, 3, 4.",
+      "note": "Swapping the children of each node turns the right side into the left side.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        },
+        {
+          "value": 4,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Both reads are the same in this order, so the tree is symmetric. Return true.",
+      "note": "Return true.",
+      "cells": [
+        {
+          "value": "true",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

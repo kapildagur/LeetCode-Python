@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "title": "Balanced Binary Tree, heights from the bottom up, for [3, 9, 20, null, null, 15, 7]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node whose height is computed"
+    },
+    {
+      "role": "match",
+      "label": "balanced node"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Node 9 is a leaf: height 1.",
+      "note": "A height of -1 would mark an unbalanced subtree.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "i",
+          "pointer": "h"
+        },
+        {
+          "value": 20,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Leaves 15 and 7 are height 1. Node 20 has height 1 + max(1, 1) = 2.",
+      "note": "The difference between the children is 0, so 20 is balanced.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        },
+        {
+          "value": 20,
+          "role": "i",
+          "pointer": "h"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "match",
+          "pointer": "h"
+        },
+        {
+          "value": 7,
+          "role": "match",
+          "pointer": "h"
+        }
+      ]
+    },
+    {
+      "caption": "Root 3: left height 1, right height 2. The difference is 1, so it is balanced.",
+      "note": "Height 3 is returned.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "h"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        },
+        {
+          "value": 20,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "No node returned -1, so the tree is balanced. Return true.",
+      "note": "Each node is visited once, so the time is O(n).",
+      "cells": [
+        {
+          "value": "true",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

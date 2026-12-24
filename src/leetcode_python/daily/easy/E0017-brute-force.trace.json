@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "title": "Inorder traversal of [1, null, 2, 3]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node being visited"
+    },
+    {
+      "role": "match",
+      "label": "visited values"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Node 1 has no left child. Visit 1.",
+      "note": "Inorder visits the left subtree, then the node, then the right subtree.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Node 2 has left child 3. Visit 3 first.",
+      "note": "The left child of 2 is visited before 2 itself.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "cur"
+        }
+      ]
+    },
+    {
+      "caption": "Visit 2. The result is [1, 3, 2].",
+      "note": "Return the list of visited values.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

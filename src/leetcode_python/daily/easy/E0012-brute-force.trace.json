@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "title": "Plus One for digits = [1, 2, 9]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "number after adding one"
+    },
+    {
+      "role": "match",
+      "label": "digits of the result"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Start with the digits [1, 2, 9].",
+      "note": "The last digit is 9, so adding one carries.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Join the digits into 129 and add one: 130.",
+      "note": "Python integers never overflow, so the join is safe here.",
+      "cells": [
+        {
+          "value": 130,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Split 130 back into digits: [1, 3, 0]. Return it.",
+      "note": "The result has one digit more when every digit was 9.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

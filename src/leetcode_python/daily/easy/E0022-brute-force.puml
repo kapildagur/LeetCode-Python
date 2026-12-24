@@ -1,0 +1,15 @@
+@startuml E0022-brute-force
+title LeetCode 110: Balanced Binary Tree, height at every node
+
+start
+:check(root);
+while (every node checked ?) is (no)
+  :h1 = height(node.left); h2 = height(node.right);
+  if (abs(h1 - h2) > 1 ?) then (yes)
+    :return false;
+    stop
+  endif
+endwhile (yes)
+:return true;
+stop
+@enduml

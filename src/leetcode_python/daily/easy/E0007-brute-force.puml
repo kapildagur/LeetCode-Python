@@ -1,0 +1,9 @@
+@startuml E0007-brute-force
+title LeetCode 26: Remove Duplicates, collect then write back
+
+start
+:unique = sorted distinct values of nums;
+:write unique to the front of nums;
+:return len(unique);
+stop
+@enduml

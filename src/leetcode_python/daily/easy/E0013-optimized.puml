@@ -1,0 +1,15 @@
+@startuml E0013-optimized
+title LeetCode 69: Sqrt(x), Newton iteration
+
+start
+if (x < 2 ?) then (yes)
+  :return x;
+  stop
+endif
+:current = x;
+while (current > x // current ?) is (yes)
+  :current = (current + x // current) // 2;
+endwhile (no)
+:return current;
+stop
+@enduml

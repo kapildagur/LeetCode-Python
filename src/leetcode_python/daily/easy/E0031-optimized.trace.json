@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "title": "Preorder traversal, for [1, null, 2, 3]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node being visited"
+    },
+    {
+      "role": "match",
+      "label": "visited values"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Visit the root 1 before its children.",
+      "note": "Preorder: node, then left, then right.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "The left child is empty. Visit 2.",
+      "note": "",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Visit 3, the left child of 2. The result is [1, 2, 3].",
+      "note": "Return the visited values.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "cur"
+        }
+      ]
+    }
+  ]
+}

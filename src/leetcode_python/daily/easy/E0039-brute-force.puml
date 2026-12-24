@@ -1,0 +1,17 @@
+@startuml E0039-brute-force
+title LeetCode 202: Happy Number, brute force with a set
+
+start
+:seen = empty set;
+while (n == 1 ?) is (no)
+  if (n in seen ?) then (yes)
+    :return false;
+    stop
+  else (no)
+    :add n to seen;
+    :n = sum of squares of the digits of n;
+  endif
+endwhile (yes)
+:return true;
+stop
+@enduml

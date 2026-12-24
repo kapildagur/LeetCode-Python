@@ -1,0 +1,13 @@
+@startuml E0037-optimized
+title LeetCode 190: Reverse Bits, shift and or
+
+start
+:reversed = 0;
+while (32 bits not read ?) is (yes)
+  :reversed = reversed << 1;
+  :reversed = reversed | (n & 1);
+  :n = n >> 1;
+endwhile (no)
+:return reversed;
+stop
+@enduml

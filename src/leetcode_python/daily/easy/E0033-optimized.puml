@@ -1,0 +1,12 @@
+@startuml E0033-optimized
+title LeetCode 160: Intersection of Two Linked Lists, switch heads
+
+start
+:p1 = headA; p2 = headB;
+while (p1 is not p2 ?) is (yes)
+  :p1 = p1.next, or headB at the end;
+  :p2 = p2.next, or headA at the end;
+endwhile (no)
+:return p1;
+stop
+@enduml

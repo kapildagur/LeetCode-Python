@@ -1,0 +1,16 @@
+@startuml E0024-optimized
+title LeetCode 112: Path Sum, recursion with a shrinking target
+
+start
+if (root is None ?) then (yes)
+  :return false;
+  stop
+endif
+if (root is a leaf ?) then (yes)
+  :return root.val == targetSum;
+  stop
+endif
+:return hasPathSum(left, targetSum - root.val)
+  or hasPathSum(right, targetSum - root.val);
+stop
+@enduml

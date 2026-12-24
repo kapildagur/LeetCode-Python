@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "title": "Valid Palindrome for s = \"A-a\"",
+  "legend": [
+    {
+      "role": "match",
+      "label": "letters and digits kept"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Start with the characters \"A\", \"-\", \"a\". The dash is not a letter or digit.",
+      "note": "Only letters and digits count.",
+      "cells": [
+        {
+          "value": "A",
+          "role": "plain"
+        },
+        {
+          "value": "-",
+          "role": "plain"
+        },
+        {
+          "value": "a",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Keep the letters and digits, lower-cased: [\"a\", \"a\"].",
+      "note": "The dash is removed.",
+      "cells": [
+        {
+          "value": "a",
+          "role": "match"
+        },
+        {
+          "value": "a",
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Reverse [\"a\", \"a\"] gives [\"a\", \"a\"], which is equal. Return true.",
+      "note": "The comparison runs over the cleaned list.",
+      "cells": [
+        {
+          "value": "a",
+          "role": "match"
+        },
+        {
+          "value": "a",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

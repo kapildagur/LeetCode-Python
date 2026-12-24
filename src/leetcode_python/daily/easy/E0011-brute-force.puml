@@ -1,0 +1,9 @@
+@startuml E0011-brute-force
+title LeetCode 58: Length of Last Word, split then take the last word
+
+start
+:words = s split on whitespace;
+:last = words[-1];
+:return len(last);
+stop
+@enduml

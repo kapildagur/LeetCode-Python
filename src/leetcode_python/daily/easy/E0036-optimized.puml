@@ -1,0 +1,11 @@
+@startuml E0036-optimized
+title LeetCode 171: Excel Sheet Column Number, base-26 digits
+
+start
+:sheet_number = 0;
+while (more letters in columnTitle ?) is (yes)
+  :sheet_number = sheet_number * 26 + (letter value);
+endwhile (no)
+:return sheet_number;
+stop
+@enduml

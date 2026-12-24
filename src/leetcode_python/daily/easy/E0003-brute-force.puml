@@ -1,0 +1,15 @@
+@startuml E0003-brute-force
+title LeetCode 13: Roman to Integer, subtractive pairs removed first
+
+start
+:total = 0;
+:for each pair IV, IX, XL, XC, CD, CM with value v;
+while (pair in s ?) is (yes)
+  :remove the first occurrence of pair from s;
+  :total = total + v;
+endwhile (no)
+:for each remaining symbol ch in s;
+:total = total + ROMAN[ch];
+:return total;
+stop
+@enduml

@@ -1,0 +1,11 @@
+@startuml E0019-optimized
+title LeetCode 101: Symmetric Tree, mirror comparison
+
+start
+if (root is None ?) then (yes)
+  :return true;
+  stop
+endif
+:return check(root.left, root.right);
+stop
+@enduml

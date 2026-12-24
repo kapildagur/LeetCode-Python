@@ -1,0 +1,16 @@
+@startuml E0029-brute-force
+title LeetCode 136: Single Number, count each value
+
+start
+while (more values in nums ?) is (yes)
+  :x = next value;
+  if (count of x in nums == 1 ?) then (yes)
+    :return x;
+    stop
+  else (no)
+    :continue;
+  endif
+endwhile (no)
+:return -1;
+stop
+@enduml

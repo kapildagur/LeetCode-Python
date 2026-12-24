@@ -1,0 +1,15 @@
+@startuml E0025-optimized
+title LeetCode 118: Pascal's Triangle, build from the row above
+
+start
+:result = empty list;
+while (row i from 0 to numRows - 1 ?) is (yes)
+  :row = [1] * (i + 1);
+  while (j from 1 to i - 1 ?) is (yes)
+    :row[j] = result[i - 1][j - 1] + result[i - 1][j];
+  endwhile (no)
+  :append row to result;
+endwhile (no)
+:return result;
+stop
+@enduml

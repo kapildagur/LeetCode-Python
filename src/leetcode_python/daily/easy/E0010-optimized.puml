@@ -1,0 +1,16 @@
+@startuml E0010-optimized
+title LeetCode 35: Search Insert Position, lower bound
+
+start
+:low = 0; high = len(nums);
+while (low < high ?) is (yes)
+  :m = (low + high) // 2;
+  if (nums[m] < target ?) then (yes)
+    :low = m + 1;
+  else (no)
+    :high = m;
+  endif
+endwhile (no)
+:return low;
+stop
+@enduml

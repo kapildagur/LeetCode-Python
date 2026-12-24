@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "title": "Length of Last Word, reading from the right, for \"hello world\"",
+  "legend": [
+    {
+      "role": "i",
+      "label": "character being read"
+    },
+    {
+      "role": "match",
+      "label": "letters counted"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Start at the last index, 10. Skip trailing spaces: none are found.",
+      "note": "The character at index 10 is d.",
+      "cells": [
+        {
+          "value": "h",
+          "role": "plain"
+        },
+        {
+          "value": "e",
+          "role": "plain"
+        },
+        {
+          "value": "l",
+          "role": "plain"
+        },
+        {
+          "value": "l",
+          "role": "plain"
+        },
+        {
+          "value": "o",
+          "role": "plain"
+        },
+        {
+          "value": " ",
+          "role": "plain"
+        },
+        {
+          "value": "w",
+          "role": "plain"
+        },
+        {
+          "value": "o",
+          "role": "plain"
+        },
+        {
+          "value": "r",
+          "role": "plain"
+        },
+        {
+          "value": "l",
+          "role": "plain"
+        },
+        {
+          "value": "d",
+          "role": "i",
+          "pointer": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Count letters leftwards: d, l, r, o, w. length = 5.",
+      "note": "The index stops at 5, which is a space.",
+      "cells": [
+        {
+          "value": "h",
+          "role": "plain"
+        },
+        {
+          "value": "e",
+          "role": "plain"
+        },
+        {
+          "value": "l",
+          "role": "plain"
+        },
+        {
+          "value": "l",
+          "role": "plain"
+        },
+        {
+          "value": "o",
+          "role": "plain"
+        },
+        {
+          "value": " ",
+          "role": "plain"
+        },
+        {
+          "value": "w",
+          "role": "match"
+        },
+        {
+          "value": "o",
+          "role": "match"
+        },
+        {
+          "value": "r",
+          "role": "match"
+        },
+        {
+          "value": "l",
+          "role": "match"
+        },
+        {
+          "value": "d",
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "The character at index 5 is a space, so stop. Return 5.",
+      "note": "The loop ends at the first space.",
+      "cells": [
+        {
+          "value": "h",
+          "role": "plain"
+        },
+        {
+          "value": "e",
+          "role": "plain"
+        },
+        {
+          "value": "l",
+          "role": "plain"
+        },
+        {
+          "value": "l",
+          "role": "plain"
+        },
+        {
+          "value": "o",
+          "role": "plain"
+        },
+        {
+          "value": " ",
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": "w",
+          "role": "match"
+        },
+        {
+          "value": "o",
+          "role": "match"
+        },
+        {
+          "value": "r",
+          "role": "match"
+        },
+        {
+          "value": "l",
+          "role": "match"
+        },
+        {
+          "value": "d",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

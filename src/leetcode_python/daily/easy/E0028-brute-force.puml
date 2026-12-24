@@ -1,0 +1,12 @@
+@startuml E0028-brute-force
+title LeetCode 125: Valid Palindrome, clean then compare
+
+start
+:cleaned = lower-cased letters and digits of s;
+if (cleaned == reversed(cleaned) ?) then (yes)
+  :return true;
+else (no)
+  :return false;
+endif
+stop
+@enduml

@@ -1,0 +1,16 @@
+@startuml E0028-optimized
+title LeetCode 125: Valid Palindrome, two pointers
+
+start
+:left = 0; right = len(s) - 1;
+while (left < right ?) is (yes)
+  :skip non-alphanumeric characters at left and right;
+  if (s[left] lower != s[right] lower ?) then (yes)
+    :return false;
+    stop
+  endif
+  :left = left + 1; right = right - 1;
+endwhile (no)
+:return true;
+stop
+@enduml

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "title": "Postorder traversal, for [1, null, 2, 3]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node being visited"
+    },
+    {
+      "role": "match",
+      "label": "visited values"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Node 1 first goes down to 2, then to the left child 3. Visit 3.",
+      "note": "Postorder: left, then right, then node.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "cur"
+        }
+      ]
+    },
+    {
+      "caption": "Node 2 has no more children, so visit 2.",
+      "note": "",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Visit 1 last. The result is [3, 2, 1].",
+      "note": "Return the visited values.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

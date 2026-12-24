@@ -1,0 +1,13 @@
+@startuml E0027-brute-force
+title LeetCode 121: Best Time to Buy and Sell Stock, every pair
+
+start
+:best = 0;
+while (buy day i ?) is (yes)
+  while (sell day j > i ?) is (yes)
+    :best = max(best, prices[j] - prices[i]);
+  endwhile (no)
+endwhile (no)
+:return best;
+stop
+@enduml

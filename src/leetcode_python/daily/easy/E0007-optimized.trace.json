@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "title": "Remove Duplicates with two pointers, for [1, 1, 2]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "fast pointer"
+    },
+    {
+      "role": "match",
+      "label": "slow pointer and kept values"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "fast = 1: nums[1] = 1 equals nums[slow] = 1. Skip it.",
+      "note": "slow stays at 0.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match",
+          "pointer": "slow"
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "fast"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "fast = 2: nums[2] = 2 differs from 1. slow moves to 1 and the two values swap.",
+      "note": "The array becomes [1, 2, 1]. The first two positions are kept.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match",
+          "pointer": "slow"
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "fast"
+        }
+      ]
+    },
+    {
+      "caption": "The loop ends. Return slow + 1 = 2.",
+      "note": "Only the first two positions count.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

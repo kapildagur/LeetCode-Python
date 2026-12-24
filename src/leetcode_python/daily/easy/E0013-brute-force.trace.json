@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "title": "Sqrt(x) for x = 8, checking k * k",
+  "legend": [
+    {
+      "role": "i",
+      "label": "square being checked"
+    },
+    {
+      "role": "match",
+      "label": "square that is too large"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Check 1 * 1 = 1. 1 <= 8, so the answer is at least 1.",
+      "note": "Increase the candidate by one.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "k"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Check 2 * 2 = 4. 4 <= 8, so the answer is at least 2.",
+      "note": "Increase the candidate by one.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "i",
+          "pointer": "k"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Check 3 * 3 = 9. 9 > 8, so stop and return 2.",
+      "note": "The last candidate that fit is 2.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "match",
+          "pointer": "k"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+@startuml E0016-optimized
+title LeetCode 88: Merge Sorted Array, fill from the back
+
+start
+:right = m + n - 1; m = m - 1; n = n - 1;
+while (n >= 0 ?) is (yes)
+  if (m >= 0 and nums1[m] > nums2[n] ?) then (yes)
+    :nums1[right] = nums1[m]; m = m - 1;
+  else (no)
+    :nums1[right] = nums2[n]; n = n - 1;
+  endif
+  :right = right - 1;
+endwhile (no)
+stop
+@enduml

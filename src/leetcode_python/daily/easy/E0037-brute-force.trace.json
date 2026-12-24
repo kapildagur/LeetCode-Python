@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "title": "Reverse Bits for an 8-bit example, 00000011",
+  "legend": [
+    {
+      "role": "i",
+      "label": "bit being moved"
+    },
+    {
+      "role": "match",
+      "label": "reversed bits"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Start with the bits 0 0 0 0 0 0 1 1, which is the number 3.",
+      "note": "The same steps run on all 32 bits of the input.",
+      "cells": [
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 1,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Read the bits from the right and write them from the left.",
+      "note": "The string form is written, reversed, and read back as one number.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "The reversed bits 1 1 0 0 0 0 0 0 read as a number: 192.",
+      "note": "Return 192 for the 8-bit example.",
+      "cells": [
+        {
+          "value": 192,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+@startuml E0024-brute-force
+title LeetCode 112: Path Sum, collect every root-to-leaf sum
+
+start
+if (root is None ?) then (yes)
+  :return false;
+  stop
+endif
+:sums = sum of every root-to-leaf path;
+if (targetSum in sums ?) then (yes)
+  :return true;
+else (no)
+  :return false;
+endif
+stop
+@enduml

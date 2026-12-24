@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "title": "Pascal's Triangle row by row, for numRows = 4",
+  "legend": [
+    {
+      "role": "i",
+      "label": "row being built"
+    },
+    {
+      "role": "match",
+      "label": "row finished"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Row 0: [1].",
+      "note": "The first row is a single 1.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Row 1: [1, 1]. Both ends are 1.",
+      "note": "Each inner entry is the sum of two entries of the row above.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Row 2: [1, 2, 1]. The middle is 1 + 1 = 2 from row 1.",
+      "note": "Row 1 is read from the stored result.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 2,
+          "role": "i"
+        },
+        {
+          "value": 1,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Row 3: [1, 3, 3, 1]. The middle values are 1 + 2 and 2 + 1 from row 2.",
+      "note": "Return the four rows.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

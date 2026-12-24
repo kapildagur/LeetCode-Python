@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "title": "Single Number for nums = [2, 2, 1]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "value being counted"
+    },
+    {
+      "role": "match",
+      "label": "value that appears once"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "x = 2 (index 0): nums.count(2) = 2, not 1. Continue.",
+      "note": "The count scans the whole list.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "x"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "x = 2 (index 1): nums.count(2) = 2 again. Continue.",
+      "note": "The same value is counted again, because the loop does not skip it.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "x"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "x = 1 (index 2): nums.count(1) = 1. Return 1.",
+      "note": "Scanning every value for each candidate costs O(n\u00b2) time.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

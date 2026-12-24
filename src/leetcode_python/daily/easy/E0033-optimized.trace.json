@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "title": "Intersection by switching heads, for A = [4, 1, 8, 4, 5] and B = [5, 6, 1, 8, 4, 5]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "pointers on different nodes"
+    },
+    {
+      "role": "match",
+      "label": "pointers on the shared node 8"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "p1 = 4 (A), p2 = 5 (B). Different nodes.",
+      "note": "Each pointer walks its own list, then the other list.",
+      "cells": [
+        {
+          "value": 4,
+          "role": "i",
+          "pointer": "p1"
+        },
+        {
+          "value": 5,
+          "role": "i",
+          "pointer": "p2"
+        }
+      ]
+    },
+    {
+      "caption": "p1 = 1 (A), p2 = 6 (B). Different.",
+      "note": "",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "p1"
+        },
+        {
+          "value": 6,
+          "role": "i",
+          "pointer": "p2"
+        }
+      ]
+    },
+    {
+      "caption": "p1 = 8 (A), p2 = 1 (B). Different.",
+      "note": "The shared nodes start at 8, but B reaches them later.",
+      "cells": [
+        {
+          "value": 8,
+          "role": "i",
+          "pointer": "p1"
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "p2"
+        }
+      ]
+    },
+    {
+      "caption": "p1 = 4 (A), p2 = 8 (B, the shared node). Different.",
+      "note": "",
+      "cells": [
+        {
+          "value": 4,
+          "role": "i",
+          "pointer": "p1"
+        },
+        {
+          "value": 8,
+          "role": "i",
+          "pointer": "p2"
+        }
+      ]
+    },
+    {
+      "caption": "p1 = 5 (A), p2 = 4 (B, shared). Different.",
+      "note": "",
+      "cells": [
+        {
+          "value": 5,
+          "role": "i",
+          "pointer": "p1"
+        },
+        {
+          "value": 4,
+          "role": "i",
+          "pointer": "p2"
+        }
+      ]
+    },
+    {
+      "caption": "p1 reaches the end of A and switches to B: 5 (B). p2 = 5 (shared, end of B). Different nodes with equal values.",
+      "note": "Equal values are not enough; the test is identity.",
+      "cells": [
+        {
+          "value": 5,
+          "role": "i",
+          "pointer": "p1"
+        },
+        {
+          "value": 5,
+          "role": "i",
+          "pointer": "p2"
+        }
+      ]
+    },
+    {
+      "caption": "p1 = 6 (B), p2 reaches the end of B and switches to A: 4 (A). Different.",
+      "note": "",
+      "cells": [
+        {
+          "value": 6,
+          "role": "i",
+          "pointer": "p1"
+        },
+        {
+          "value": 4,
+          "role": "i",
+          "pointer": "p2"
+        }
+      ]
+    },
+    {
+      "caption": "p1 = 1 (B), p2 = 1 (A). Different nodes with equal values.",
+      "note": "",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "p1"
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "p2"
+        }
+      ]
+    },
+    {
+      "caption": "p1 = 8 and p2 = 8, the same shared node. Return it.",
+      "note": "Both pointers walked 5 + 3 = 8 nodes, so they meet at the intersection.",
+      "cells": [
+        {
+          "value": 8,
+          "role": "match",
+          "pointer": "p1"
+        },
+        {
+          "value": 8,
+          "role": "match",
+          "pointer": "p2"
+        }
+      ]
+    }
+  ]
+}

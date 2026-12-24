@@ -1,0 +1,19 @@
+@startuml E0033-brute-force
+title LeetCode 160: Intersection of Two Linked Lists, compare every pair
+
+start
+:a = headA;
+while (a is not None ?) is (yes)
+  :b = headB;
+  while (b is not None ?) is (yes)
+    if (b is a ?) then (yes)
+      :return a;
+      stop
+    endif
+    :b = b.next;
+  endwhile (no)
+  :a = a.next;
+endwhile (no)
+:return None;
+stop
+@enduml

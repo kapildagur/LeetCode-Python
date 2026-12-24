@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "title": "Intersection of [4, 1, 8, 4, 5] and [5, 6, 1, 8, 4, 5]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node of list A being checked"
+    },
+    {
+      "role": "match",
+      "label": "shared node found"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Node 4 of list A: scan list B. No node of B is this node.",
+      "note": "Compare by identity, not by value.",
+      "cells": [
+        {
+          "value": 4,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 8,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Node 1 of list A: scan list B. No node of B is this node.",
+      "note": "B has a node with value 1, but it is a different node.",
+      "cells": [
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 8,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Node 8 of list A: scan list B. The node at B[3] is the same object. Return it.",
+      "note": "The shared tail starts at 8.",
+      "cells": [
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 8,
+          "role": "match",
+          "pointer": "cur"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

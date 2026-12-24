@@ -1,0 +1,14 @@
+@startuml E0014-brute-force
+title LeetCode 70: Climbing Stairs, plain recursion
+
+start
+if (n <= 2 ?) then (yes)
+  :return n;
+  stop
+else (no)
+  :a = climbStairs(n - 1);
+  :b = climbStairs(n - 2);
+  :return a + b;
+endif
+stop
+@enduml

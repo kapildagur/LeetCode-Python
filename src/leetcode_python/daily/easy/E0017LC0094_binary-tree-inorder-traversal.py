@@ -3,55 +3,6 @@ from leetcode_python.utils.binary_tree import (
     list_to_tree,
 )
 
-# # NAIVE APPROCH...(CLOSURE)
-# class Solution:
-#     def inorderTraversal(self, root: TreeNode | None) -> list[int]:
-
-#         result: list[int] = []
-
-#         def dfs(node: TreeNode | None) -> None:
-#             if node is None:
-#                 return
-
-#             dfs(node.left)
-#             result.append(node.val)
-#             dfs(node.right)
-
-#         dfs(root)
-#         return result
-
-
-# # Morris InOrder Traversal
-# # TC: O(N)
-# # SC: O(1)
-# class Solution:
-#     def inorderTraversal(self, root: TreeNode | None) -> list[int]:
-
-#         result: list[int] = []
-
-#         while root:
-
-#             if root.left is None:
-#                 result.append(root.val)
-#                 root = root.right
-
-#             else:
-#                 predecessor = root.left
-
-#                 while predecessor.right and predecessor.right is not root:
-#                     predecessor = predecessor.right
-
-#                 if predecessor.right is None:
-#                     predecessor.right = root
-#                     root = root.left
-
-#                 else:
-#                     predecessor.right = None
-#                     result.append(root.val)
-#                     root = root.right
-
-#         return result
-
 
 # NAIVE APPROCH...(DFS)
 # TC: O(N)

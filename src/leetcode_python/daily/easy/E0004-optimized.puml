@@ -1,0 +1,21 @@
+@startuml E0004-optimized
+title LeetCode 14: Longest Common Prefix, vertical scan
+
+start
+if (strs is empty ?) then (yes)
+  :return "";
+  stop
+endif
+:first = strs[0];
+while (more characters in first ?) is (yes)
+  :i, ch = next index and character of first;
+  while (more words after first ?) is (yes)
+    if (i >= len(word) or word[i] != ch ?) then (yes)
+      :return first[:i];
+      stop
+    endif
+  endwhile (no)
+endwhile (no)
+:return first;
+stop
+@enduml

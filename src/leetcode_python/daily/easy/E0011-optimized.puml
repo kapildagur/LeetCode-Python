@@ -1,0 +1,16 @@
+@startuml E0011-optimized
+title LeetCode 58: Length of Last Word, scan from the right
+
+start
+:i = len(s) - 1;
+while (s[i] is a space ?) is (yes)
+  :i = i - 1;
+endwhile (no)
+:length = 0;
+while (i >= 0 and s[i] is a letter ?) is (yes)
+  :length = length + 1;
+  :i = i - 1;
+endwhile (no)
+:return length;
+stop
+@enduml

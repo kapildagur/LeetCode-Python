@@ -1,0 +1,18 @@
+@startuml E0006-optimized
+title LeetCode 21: Merge Two Sorted Lists, relink nodes
+
+start
+if (list1 or list2 is empty ?) then (yes)
+  :return the other list;
+  stop
+endif
+:head = the smaller of list1.val and list2.val;
+:curr = head;
+while (list1 and list2 both not empty ?) is (yes)
+  :link curr.next to the smaller node;
+  :advance that list and curr;
+endwhile (no)
+:link curr.next to the rest of the non-empty list;
+:return head;
+stop
+@enduml

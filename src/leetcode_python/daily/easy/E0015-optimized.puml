@@ -1,0 +1,15 @@
+@startuml E0015-optimized
+title LeetCode 83: Remove Duplicates from Sorted List, relink
+
+start
+:curr = head;
+while (curr and curr.next exist ?) is (yes)
+  if (curr.val == curr.next.val ?) then (yes)
+    :curr.next = curr.next.next;
+  else (no)
+    :curr = curr.next;
+  endif
+endwhile (no)
+:return head;
+stop
+@enduml

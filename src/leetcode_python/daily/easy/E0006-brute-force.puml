@@ -1,0 +1,10 @@
+@startuml E0006-brute-force
+title LeetCode 21: Merge Two Sorted Lists, collect then sort
+
+start
+:values = values of list1 and list2;
+:sort values;
+:build a new list from values;
+:return the new list;
+stop
+@enduml

@@ -1,0 +1,17 @@
+@startuml E0019-brute-force
+title LeetCode 101: Symmetric Tree, compare the left side with the mirrored right side
+
+start
+if (root is None ?) then (yes)
+  :return true;
+  stop
+endif
+:s = preorder of root.left;
+:t = mirrored preorder of root.right;
+if (s == t ?) then (yes)
+  :return true;
+else (no)
+  :return false;
+endif
+stop
+@enduml

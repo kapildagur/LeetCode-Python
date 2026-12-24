@@ -1,0 +1,18 @@
+@startuml E0012-optimized
+title LeetCode 66: Plus One, carry from the right
+
+start
+:i = len(digits) - 1;
+while (i >= 0 ?) is (yes)
+  if (digits[i] < 9 ?) then (yes)
+    :digits[i] = digits[i] + 1;
+    :return digits;
+    stop
+  else (no)
+    :digits[i] = 0;
+  endif
+  :i = i - 1;
+endwhile (no)
+:return [1] + digits;
+stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml E0034-optimized
+title LeetCode 168: Excel Sheet Column Title, base-26 digits
+
+start
+:res = empty list;
+while (columnNumber > 0 ?) is (yes)
+  :columnNumber = columnNumber - 1;
+  :append letter for columnNumber % 26;
+  :columnNumber = columnNumber // 26;
+endwhile (no)
+:return reversed(res) as a string;
+stop
+@enduml

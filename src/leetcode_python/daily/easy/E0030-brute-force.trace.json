@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "title": "Linked List Cycle for [3, 2, 0, -4] with the tail pointing at index 1",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node being visited"
+    },
+    {
+      "role": "match",
+      "label": "node seen again"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Visit 3. Not seen before, so store it.",
+      "note": "The set holds every node visited so far.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": -4,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Visit 2. Not seen before, so store it.",
+      "note": "Storing a node costs one set entry.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": -4,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Visit 0 and then -4. Neither was seen before.",
+      "note": "The last node points back to 2.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": -4,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Next is 2, which is already in the set. Return true.",
+      "note": "The set grows with the list, so this uses O(n) extra memory.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "match",
+          "pointer": "cur"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": -4,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

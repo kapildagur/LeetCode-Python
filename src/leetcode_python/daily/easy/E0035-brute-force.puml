@@ -1,0 +1,16 @@
+@startuml E0035-brute-force
+title LeetCode 169: Majority Element, count each candidate
+
+start
+while (more candidates in nums ?) is (yes)
+  :candidate = next value;
+  if (count of candidate > len(nums) // 2 ?) then (yes)
+    :return candidate;
+    stop
+  else (no)
+    :continue;
+  endif
+endwhile (no)
+:return -1;
+stop
+@enduml

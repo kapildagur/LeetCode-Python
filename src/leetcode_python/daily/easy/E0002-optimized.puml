@@ -1,0 +1,18 @@
+@startuml E0002-optimized
+title LeetCode 9: Palindrome Number, reversal by arithmetic
+
+start
+if (x < 0 ?) then (yes)
+  :return false;
+  stop
+else (no)
+  :number = x;
+  :reverse_number = 0;
+endif
+while (number != 0 ?) is (yes)
+  :reverse_number = reverse_number * 10 + number % 10;
+  :number = number // 10;
+endwhile (no)
+:return reverse_number == x;
+stop
+@enduml

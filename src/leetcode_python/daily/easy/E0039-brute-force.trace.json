@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "title": "Happy Number for n = 19, remembering every value",
+  "legend": [
+    {
+      "role": "i",
+      "label": "value just added to seen"
+    },
+    {
+      "role": "match",
+      "label": "the value 1 that ends the walk"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "n = 19 is not 1 and not in seen. Add 19. Next value: 82.",
+      "note": "seen holds one value.",
+      "cells": [
+        {
+          "value": 19,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "n = 82 is not in seen. Add 82. Next value: 68.",
+      "note": "seen holds two values.",
+      "cells": [
+        {
+          "value": 19,
+          "role": "plain"
+        },
+        {
+          "value": 82,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "n = 68 is not in seen. Add 68. Next value: 100.",
+      "note": "seen holds three values.",
+      "cells": [
+        {
+          "value": 19,
+          "role": "plain"
+        },
+        {
+          "value": 82,
+          "role": "plain"
+        },
+        {
+          "value": 68,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "n = 100 is not in seen. Add 100. Next value: 1.",
+      "note": "seen holds four values.",
+      "cells": [
+        {
+          "value": 19,
+          "role": "plain"
+        },
+        {
+          "value": 82,
+          "role": "plain"
+        },
+        {
+          "value": 68,
+          "role": "plain"
+        },
+        {
+          "value": 100,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "n = 1: the loop ends. Return true.",
+      "note": "The set grows with the length of the walk.",
+      "cells": [
+        {
+          "value": 19,
+          "role": "plain"
+        },
+        {
+          "value": 82,
+          "role": "plain"
+        },
+        {
+          "value": 68,
+          "role": "plain"
+        },
+        {
+          "value": 100,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}
