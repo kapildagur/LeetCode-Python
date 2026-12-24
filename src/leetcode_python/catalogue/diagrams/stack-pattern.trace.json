@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "title": "Checking ([]) with a stack",
+  "structure": "stack",
+  "legend": [
+    {
+      "role": "i",
+      "label": "top of the stack"
+    },
+    {
+      "role": "match",
+      "label": "kept on the stack"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Read ( and push it. The stack holds ( at the top.",
+      "transition": "read [ and push it",
+      "cells": [
+        {
+          "value": "(",
+          "role": "i",
+          "pointer": "top"
+        }
+      ]
+    },
+    {
+      "caption": "Read [ and push it. The top is now [.",
+      "transition": "read ] and compare it with the top",
+      "cells": [
+        {
+          "value": "(",
+          "role": "match"
+        },
+        {
+          "value": "[",
+          "role": "i",
+          "pointer": "top"
+        }
+      ]
+    },
+    {
+      "caption": "Read ]. It matches the top [, so pop [ off the stack.",
+      "transition": "read ) and compare it with the top",
+      "cells": [
+        {
+          "value": "(",
+          "role": "i",
+          "pointer": "top"
+        }
+      ]
+    },
+    {
+      "caption": "Read ). It matches the top (, so pop ( off the stack.",
+      "note": "The stack is empty at the end, so the brackets are balanced.",
+      "cells": []
+    }
+  ]
+}

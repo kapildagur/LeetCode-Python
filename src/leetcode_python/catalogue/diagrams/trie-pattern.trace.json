@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "title": "A trie of cat, car and dog, then a lookup of the prefix ca",
+  "structure": "trie",
+  "legend": [
+    {
+      "role": "match",
+      "label": "nodes on the path of the lookup"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Insert cat. Each letter is one node on a single path.",
+      "transition": "insert car: c and a are shared with cat",
+      "words": [
+        "cat"
+      ],
+      "path": ""
+    },
+    {
+      "caption": "Insert car. The nodes c and a are shared, so only r is new.",
+      "transition": "insert dog, which shares no prefix with the others",
+      "words": [
+        "cat",
+        "car"
+      ],
+      "path": ""
+    },
+    {
+      "caption": "Insert dog. Its path starts from the root and shares nothing.",
+      "transition": "look up the prefix ca",
+      "words": [
+        "cat",
+        "car",
+        "dog"
+      ],
+      "path": ""
+    },
+    {
+      "caption": "The prefix ca is found on the path c, a, so some word starts with ca.",
+      "note": "The end of each word is a ring, so cat and car are complete words.",
+      "words": [
+        "cat",
+        "car",
+        "dog"
+      ],
+      "path": "ca"
+    }
+  ]
+}

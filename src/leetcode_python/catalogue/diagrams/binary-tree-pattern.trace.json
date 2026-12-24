@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "title": "Binary tree, node, children and leaves for [1, 2, 3, 4, 5, null, 6]",
+  "structure": "tree",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node being combined"
+    },
+    {
+      "role": "j",
+      "label": "children answered first"
+    },
+    {
+      "role": "match",
+      "label": "leaves"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "The root is 1. Its answer depends on the answers of its two children.",
+      "transition": "solve the children 2 and 3 first",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 3
+        },
+        {
+          "value": 4
+        },
+        {
+          "value": 5
+        },
+        {
+          "value": "null"
+        },
+        {
+          "value": 6
+        }
+      ]
+    },
+    {
+      "caption": "The children 2 and 3 are solved first. Each depends on its own children.",
+      "transition": "the leaves 4, 5 and 6 are the base cases",
+      "cells": [
+        {
+          "value": 1
+        },
+        {
+          "value": 2,
+          "role": "j"
+        },
+        {
+          "value": 3,
+          "role": "j"
+        },
+        {
+          "value": 4
+        },
+        {
+          "value": 5
+        },
+        {
+          "value": "null"
+        },
+        {
+          "value": 6
+        }
+      ]
+    },
+    {
+      "caption": "The leaves 4, 5 and 6 have no children, so their answers are the base cases.",
+      "note": "The answer for node 1 combines the answers of its subtrees.",
+      "cells": [
+        {
+          "value": 1
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 3
+        },
+        {
+          "value": 4,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "match"
+        },
+        {
+          "value": "null"
+        },
+        {
+          "value": 6,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "title": "Floyd cycle detection on 3 -> 2 -> 0 -> -4 -> back to 2",
+  "structure": "linked-list",
+  "cycle_to": 1,
+  "legend": [
+    {
+      "role": "j",
+      "label": "fast pointer"
+    },
+    {
+      "role": "i",
+      "label": "slow pointer"
+    },
+    {
+      "role": "match",
+      "label": "pointers meet"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Both pointers start at the head, node 3.",
+      "transition": "round 1: slow takes one step, fast takes two",
+      "cells": [
+        {
+          "value": 3,
+          "pointer": "slow fast"
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 0
+        },
+        {
+          "value": -4
+        }
+      ]
+    },
+    {
+      "caption": "After round 1, slow is on 2 and fast is on 0.",
+      "transition": "round 2: fast goes past -4 and lands on 2",
+      "cells": [
+        {
+          "value": 3
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "slow"
+        },
+        {
+          "value": 0,
+          "role": "j",
+          "pointer": "fast"
+        },
+        {
+          "value": -4
+        }
+      ]
+    },
+    {
+      "caption": "After round 2, slow is on 0 and fast is on 2, inside the cycle.",
+      "note": "Inside the cycle the gap between the pointers shrinks by one each round.",
+      "transition": "round 3: both pointers reach -4",
+      "cells": [
+        {
+          "value": 3
+        },
+        {
+          "value": 2,
+          "role": "j",
+          "pointer": "fast"
+        },
+        {
+          "value": 0,
+          "role": "i",
+          "pointer": "slow"
+        },
+        {
+          "value": -4
+        }
+      ]
+    },
+    {
+      "caption": "Both pointers are on -4. They met, so the list has a cycle.",
+      "note": "Return true.",
+      "cells": [
+        {
+          "value": 3
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 0
+        },
+        {
+          "value": -4,
+          "role": "match",
+          "pointer": "slow fast"
+        }
+      ]
+    }
+  ]
+}

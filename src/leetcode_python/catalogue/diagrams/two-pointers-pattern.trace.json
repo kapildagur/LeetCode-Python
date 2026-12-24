@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "title": "Two pointers on a sorted array, target 9",
+  "legend": [
+    {
+      "role": "i",
+      "label": "left pointer"
+    },
+    {
+      "role": "j",
+      "label": "right pointer"
+    },
+    {
+      "role": "match",
+      "label": "pair found"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "left = 0 (2) and right = 3 (15). The sum 17 is too large.",
+      "note": "Only right can move: moving left would make the sum larger.",
+      "transition": "right moves inward to index 2",
+      "cells": [
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "left"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 11,
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "j",
+          "pointer": "right"
+        }
+      ]
+    },
+    {
+      "caption": "left = 0 (2) and right = 2 (11). The sum 13 is still too large.",
+      "transition": "right moves inward to index 1",
+      "cells": [
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "left"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 11,
+          "role": "j",
+          "pointer": "right"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "left = 0 (2) and right = 1 (7). The sum 9 is the target.",
+      "note": "Return the pair of indexes [0, 1].",
+      "cells": [
+        {
+          "value": 2,
+          "role": "match",
+          "pointer": "left"
+        },
+        {
+          "value": 7,
+          "role": "match",
+          "pointer": "right"
+        },
+        {
+          "value": 11,
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

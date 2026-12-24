@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "title": "Reversing \"hello\" in place with two pointers",
+  "legend": [
+    {
+      "role": "i",
+      "label": "left pointer"
+    },
+    {
+      "role": "j",
+      "label": "right pointer"
+    },
+    {
+      "role": "match",
+      "label": "settled"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "left = 0 (h) and right = 4 (o) are swapped.",
+      "transition": "left = 1 (e) and right = 3 (l) are swapped",
+      "cells": [
+        {
+          "value": "h",
+          "role": "i",
+          "pointer": "left"
+        },
+        {
+          "value": "e",
+          "role": "plain"
+        },
+        {
+          "value": "l",
+          "role": "plain"
+        },
+        {
+          "value": "l",
+          "role": "plain"
+        },
+        {
+          "value": "o",
+          "role": "j",
+          "pointer": "right"
+        }
+      ]
+    },
+    {
+      "caption": "After the swap the string reads \"oellh\". left = 1 and right = 3 are swapped next.",
+      "transition": "left and right meet at index 2",
+      "cells": [
+        {
+          "value": "o",
+          "role": "plain"
+        },
+        {
+          "value": "e",
+          "role": "i",
+          "pointer": "left"
+        },
+        {
+          "value": "l",
+          "role": "plain"
+        },
+        {
+          "value": "l",
+          "role": "j",
+          "pointer": "right"
+        },
+        {
+          "value": "h",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "After the second swap the string reads \"olleh\". left and right meet at index 2.",
+      "note": "Python strings cannot change in place, so a solution works on a list of characters.",
+      "cells": [
+        {
+          "value": "o",
+          "role": "plain"
+        },
+        {
+          "value": "l",
+          "role": "plain"
+        },
+        {
+          "value": "l",
+          "role": "match"
+        },
+        {
+          "value": "e",
+          "role": "plain"
+        },
+        {
+          "value": "h",
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

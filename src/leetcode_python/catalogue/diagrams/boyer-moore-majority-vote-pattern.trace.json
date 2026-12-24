@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "title": "Boyer-Moore voting on [2, 2, 1, 1, 1, 2, 2]",
+  "structure": "array",
+  "legend": [
+    {
+      "role": "i",
+      "label": "value read in this step"
+    },
+    {
+      "role": "match",
+      "label": "current candidate"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "i = 1: the value 2 matches the candidate 2, so count = 2.",
+      "transition": "i = 2: the value 1 differs, so count falls to 1",
+      "cells": [
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "i"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        }
+      ],
+      "map": {
+        "header": "candidate, count",
+        "entries": [
+          {
+            "key": "candidate",
+            "value": "2",
+            "role": "match"
+          },
+          {
+            "key": "count",
+            "value": "2",
+            "role": "plain"
+          }
+        ]
+      }
+    },
+    {
+      "caption": "i = 3: the value 1 differs again, so count falls to 0.",
+      "transition": "i = 4: count is 0, so the next value becomes the candidate",
+      "cells": [
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        }
+      ],
+      "map": {
+        "header": "candidate, count",
+        "entries": [
+          {
+            "key": "candidate",
+            "value": "2",
+            "role": "plain"
+          },
+          {
+            "key": "count",
+            "value": "0",
+            "role": "plain"
+          }
+        ]
+      }
+    },
+    {
+      "caption": "i = 4: count is 0, so the candidate becomes 1 with count 1.",
+      "transition": "i = 5: the value 2 differs, so count falls to 0",
+      "cells": [
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        }
+      ],
+      "map": {
+        "header": "candidate, count",
+        "entries": [
+          {
+            "key": "candidate",
+            "value": "1",
+            "role": "match"
+          },
+          {
+            "key": "count",
+            "value": "1",
+            "role": "plain"
+          }
+        ]
+      }
+    },
+    {
+      "caption": "i = 5: the value 2 differs from the candidate 1, so count falls to 0.",
+      "transition": "i = 6: count is 0, so the candidate becomes 2",
+      "cells": [
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "i"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        }
+      ],
+      "map": {
+        "header": "candidate, count",
+        "entries": [
+          {
+            "key": "candidate",
+            "value": "1",
+            "role": "plain"
+          },
+          {
+            "key": "count",
+            "value": "0",
+            "role": "plain"
+          }
+        ]
+      }
+    },
+    {
+      "caption": "i = 6: count is 0, so the candidate becomes 2 with count 1.",
+      "note": "A majority value appears more than n / 2 times, so it survives the cancelling.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        }
+      ],
+      "map": {
+        "header": "candidate, count",
+        "entries": [
+          {
+            "key": "candidate",
+            "value": "2",
+            "role": "match"
+          },
+          {
+            "key": "count",
+            "value": "1",
+            "role": "plain"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="695.3" height="1330.0" viewBox="0 0 695.3 1330.0" role="img" aria-label="A trie of cat, car and dog, then a lookup of the prefix ca">
+<title>A trie of cat, car and dog, then a lookup of the prefix ca</title>
+<style>
+.surface{fill:#ffffff}
+@media (prefers-color-scheme: dark) {
+.surface{fill:#1e1f22}
+rect[fill="#ffffff"]{fill:#3c4043}
+circle[fill="#ffffff"]{fill:#3c4043}
+rect[fill="#eb6834"]{fill:#d95926}
+circle[fill="#eb6834"]{fill:#d95926}
+rect[fill="#2a78d6"]{fill:#3987e5}
+circle[fill="#2a78d6"]{fill:#3987e5}
+rect[fill="#1baf7a"]{fill:#199e70}
+circle[fill="#1baf7a"]{fill:#199e70}
+rect[fill="#6250d6"]{fill:#9085e9}
+circle[fill="#6250d6"]{fill:#9085e9}
+rect[fill="#e8eaed"]{fill:#303134}
+rect[stroke="#5f6368"]{stroke:#9aa0a6}
+circle[stroke="#5f6368"]{stroke:#9aa0a6}
+line[stroke="#5f6368"]{stroke:#9aa0a6}
+path[stroke="#5f6368"]{stroke:#9aa0a6}
+path[fill="#5f6368"]{fill:#9aa0a6}
+path[stroke="#b45f06"]{stroke:#e8a15c}
+text[fill="#202124"]{fill:#f1f3f4}
+text[fill="#5f6368"]{fill:#9aa0a6}
+text[fill="#a8430f"]{fill:#f29d6b}
+text[fill="#1f63b4"]{fill:#8ab4f8}
+text[fill="#137a52"]{fill:#81c995}
+line[stroke="#137a52"]{stroke:#81c995}
+}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5f6368"/></marker></defs>
+<rect class="surface" width="100%" height="100%"/>
+<text x="24.0" y="42.0" font-family="Helvetica, Arial, sans-serif" font-size="18.0" fill="#202124" text-anchor="start" font-weight="bold" dominant-baseline="central">A trie of cat, car and dog, then a lookup of the prefix ca</text>
+<circle cx="37.0" cy="81.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">1</text>
+<text x="62.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Insert cat. Each letter is one</text>
+<text x="62.0" y="100.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">node on a single path.</text>
+<line x1="412.0" y1="132.0" x2="412.0" y2="154.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="412.0" y1="194.0" x2="412.0" y2="216.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="412.0" y1="256.0" x2="412.0" y2="278.0" stroke="#5f6368" stroke-width="1.4"/>
+<circle cx="412.0" cy="112.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="412.0" y="112.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">root</text>
+<circle cx="412.0" cy="174.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="412.0" y="174.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">c</text>
+<circle cx="412.0" cy="236.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="412.0" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<circle cx="412.0" cy="298.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<circle cx="412.0" cy="298.0" r="24.0" fill="none" stroke="#5f6368" stroke-width="1.0"/>
+<text x="412.0" y="298.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">t</text>
+<line x1="37.0" y1="97.5" x2="37.0" y2="375.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">insert car: c and a are shared with cat</text>
+<circle cx="37.0" cy="391.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="391.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
+<text x="62.0" y="391.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Insert car. The nodes c and a</text>
+<text x="62.0" y="410.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">are shared, so only r is new.</text>
+<line x1="442.0" y1="442.0" x2="442.0" y2="464.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="442.0" y1="504.0" x2="442.0" y2="526.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="442.0" y1="566.0" x2="412.0" y2="588.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="442.0" y1="566.0" x2="472.0" y2="588.0" stroke="#5f6368" stroke-width="1.4"/>
+<circle cx="442.0" cy="422.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="442.0" y="422.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">root</text>
+<circle cx="442.0" cy="484.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="442.0" y="484.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">c</text>
+<circle cx="442.0" cy="546.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="442.0" y="546.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<circle cx="412.0" cy="608.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<circle cx="412.0" cy="608.0" r="24.0" fill="none" stroke="#5f6368" stroke-width="1.0"/>
+<text x="412.0" y="608.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">t</text>
+<circle cx="472.0" cy="608.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<circle cx="472.0" cy="608.0" r="24.0" fill="none" stroke="#5f6368" stroke-width="1.0"/>
+<text x="472.0" y="608.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">r</text>
+<line x1="37.0" y1="407.5" x2="37.0" y2="685.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="670.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">insert dog, which shares no prefix with the others</text>
+<circle cx="37.0" cy="701.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="701.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
+<text x="62.0" y="701.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Insert dog. Its path starts</text>
+<text x="62.0" y="720.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">from the root and shares</text>
+<text x="62.0" y="739.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">nothing.</text>
+<line x1="487.0" y1="752.0" x2="442.0" y2="774.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="487.0" y1="752.0" x2="532.0" y2="774.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="442.0" y1="814.0" x2="442.0" y2="836.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="442.0" y1="876.0" x2="412.0" y2="898.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="442.0" y1="876.0" x2="472.0" y2="898.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="532.0" y1="814.0" x2="532.0" y2="836.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="532.0" y1="876.0" x2="532.0" y2="898.0" stroke="#5f6368" stroke-width="1.4"/>
+<circle cx="487.0" cy="732.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="487.0" y="732.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">root</text>
+<circle cx="442.0" cy="794.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="442.0" y="794.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">c</text>
+<circle cx="442.0" cy="856.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="442.0" y="856.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<circle cx="412.0" cy="918.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<circle cx="412.0" cy="918.0" r="24.0" fill="none" stroke="#5f6368" stroke-width="1.0"/>
+<text x="412.0" y="918.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">t</text>
+<circle cx="472.0" cy="918.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<circle cx="472.0" cy="918.0" r="24.0" fill="none" stroke="#5f6368" stroke-width="1.0"/>
+<text x="472.0" y="918.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">r</text>
+<circle cx="532.0" cy="794.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="532.0" y="794.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">d</text>
+<circle cx="532.0" cy="856.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="532.0" y="856.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">o</text>
+<circle cx="532.0" cy="918.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<circle cx="532.0" cy="918.0" r="24.0" fill="none" stroke="#5f6368" stroke-width="1.0"/>
+<text x="532.0" y="918.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">g</text>
+<line x1="37.0" y1="717.5" x2="37.0" y2="995.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="980.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">look up the prefix ca</text>
+<circle cx="37.0" cy="1011.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="1011.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">4</text>
+<text x="62.0" y="1011.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">The prefix ca is found on the</text>
+<text x="62.0" y="1030.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">path c, a, so some word starts</text>
+<text x="62.0" y="1049.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">with ca.</text>
+<text x="62.0" y="1071.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">The end of each word is a ring, so</text>
+<text x="62.0" y="1087.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">cat and car are complete words.</text>
+<line x1="487.0" y1="1062.0" x2="442.0" y2="1084.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="487.0" y1="1062.0" x2="532.0" y2="1084.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="442.0" y1="1124.0" x2="442.0" y2="1146.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="442.0" y1="1186.0" x2="412.0" y2="1208.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="442.0" y1="1186.0" x2="472.0" y2="1208.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="532.0" y1="1124.0" x2="532.0" y2="1146.0" stroke="#5f6368" stroke-width="1.4"/>
+<line x1="532.0" y1="1186.0" x2="532.0" y2="1208.0" stroke="#5f6368" stroke-width="1.4"/>
+<circle cx="487.0" cy="1042.0" r="20.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="487.0" y="1042.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">root</text>
+<circle cx="442.0" cy="1104.0" r="20.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="442.0" y="1104.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">c</text>
+<circle cx="442.0" cy="1166.0" r="20.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="442.0" y="1166.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<circle cx="412.0" cy="1228.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<circle cx="412.0" cy="1228.0" r="24.0" fill="none" stroke="#5f6368" stroke-width="1.0"/>
+<text x="412.0" y="1228.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">t</text>
+<circle cx="472.0" cy="1228.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<circle cx="472.0" cy="1228.0" r="24.0" fill="none" stroke="#5f6368" stroke-width="1.0"/>
+<text x="472.0" y="1228.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">r</text>
+<circle cx="532.0" cy="1104.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="532.0" y="1104.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">d</text>
+<circle cx="532.0" cy="1166.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="532.0" y="1166.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">o</text>
+<circle cx="532.0" cy="1228.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<circle cx="532.0" cy="1228.0" r="24.0" fill="none" stroke="#5f6368" stroke-width="1.0"/>
+<text x="532.0" y="1228.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">g</text>
+<rect x="24.0" y="1291.0" width="14.0" height="14.0" rx="0.0" fill="#1baf7a" stroke="#5f6368" stroke-width="1.0"/>
+<text x="44.0" y="1298.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">nodes on the path of the lookup</text>
+</svg>

@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "title": "Keep the non-zero values in place, in order: [0, 1, 0, 3, 12]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "read index"
+    },
+    {
+      "role": "match",
+      "label": "written, or kept"
+    },
+    {
+      "role": "j",
+      "label": "write index"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "read = 0 holds 0, so it is skipped. write = 0 waits for a kept value.",
+      "transition": "read = 1 holds 1, so it is written at index 0",
+      "cells": [
+        {
+          "value": 0,
+          "role": "j",
+          "pointer": "write"
+        },
+        {
+          "value": 1,
+          "role": "plain",
+          "pointer": "read"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 12,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "read = 1 holds 1. It is written at write = 0, and write moves to 1.",
+      "transition": "read = 2 holds 0, so it is skipped",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "write"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 12,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "read = 2 holds 0, so it is skipped.",
+      "transition": "read = 3 holds 3, so it is written at index 1",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "i",
+          "pointer": "read"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 12,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "read = 3 holds 3. It is written at write = 1, and write moves to 2.",
+      "transition": "read = 4 holds 12",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "plain",
+          "pointer": "write"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        },
+        {
+          "value": 12,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "read = 4 holds 12. It is written at write = 2. The cells from write onward are zeroed.",
+      "note": "The kept values keep their order, and the zeros move to the end.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        },
+        {
+          "value": 12,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

@@ -71,7 +71,7 @@ line[stroke="#137a52"]{stroke:#81c995}
 <text x="62.0" y="353.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">x = 1 (index 2): nums.count(1)</text>
 <text x="62.0" y="372.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">= 1. Return 1.</text>
 <text x="62.0" y="394.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">Scanning every value for each</text>
-<text x="62.0" y="410.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">candidate costs O(n²) time.</text>
+<text x="62.0" y="410.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">candidate costs O(n^2) time.</text>
 <rect x="372.0" y="374.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
 <text x="398.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
 <text x="398.0" y="427.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>

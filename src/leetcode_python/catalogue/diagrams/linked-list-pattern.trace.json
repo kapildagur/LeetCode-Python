@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "title": "Reversing the list 1 -> 2 -> 3 with prev and cur",
+  "structure": "linked-list",
+  "legend": [
+    {
+      "role": "i",
+      "label": "current node"
+    },
+    {
+      "role": "j",
+      "label": "previous node"
+    },
+    {
+      "role": "match",
+      "label": "reversed part of the list"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "prev is None and cur is 1. Node 1 will point to None.",
+      "transition": "point 1 back to prev, then move both pointers on",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 3
+        }
+      ]
+    },
+    {
+      "caption": "prev is 1 and cur is 2. Node 2 will point back to 1.",
+      "transition": "point 2 back to prev, then move both pointers on",
+      "cells": [
+        {
+          "value": 1,
+          "role": "j",
+          "pointer": "prev"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 3
+        }
+      ]
+    },
+    {
+      "caption": "prev is 2 and cur is 3. Node 3 will point back to 2.",
+      "transition": "cur becomes None, so the loop stops",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "j",
+          "pointer": "prev"
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "cur"
+        }
+      ]
+    },
+    {
+      "caption": "cur is None, so prev is the new head: 3 -> 2 -> 1.",
+      "note": "Return prev. Each node is visited once.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "j",
+          "pointer": "prev"
+        }
+      ]
+    }
+  ]
+}

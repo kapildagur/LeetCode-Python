@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "title": "Climbing stairs, the table filled from the bottom up for n = 5",
+  "legend": [
+    {
+      "role": "i",
+      "label": "value computed in this step"
+    },
+    {
+      "role": "match",
+      "label": "answer for n"
+    },
+    {
+      "role": "plain",
+      "label": "computed earlier"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "dp[0] = 1 and dp[1] = 1 are the base cases.",
+      "note": "A stair can be reached in one way from the ground, and one step in one way.",
+      "transition": "dp[2] = dp[1] + dp[0]",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "dp[2] = dp[1] + dp[0] = 2.",
+      "transition": "dp[3] = dp[2] + dp[1]",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "dp[3] = dp[2] + dp[1] = 3.",
+      "transition": "dp[4] = dp[3] + dp[2]",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "dp[4] = dp[3] + dp[2] = 5.",
+      "transition": "dp[5] = dp[4] + dp[3]",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 5,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "dp[5] = dp[4] + dp[3] = 8. The answer for n = 5 is 8.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 8,
+          "role": "match",
+          "pointer": "n"
+        }
+      ]
+    }
+  ]
+}

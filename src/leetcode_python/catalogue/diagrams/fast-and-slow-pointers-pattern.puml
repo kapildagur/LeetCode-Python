@@ -1,0 +1,12 @@
+@startuml fast-and-slow-pointers-pattern
+title Fast and slow pointers, the middle of a list
+
+start
+:slow = head; fast = head;
+while (fast and fast.next ?) is (yes)
+  :slow = slow.next;
+  :fast = fast.next.next;
+endwhile (no)
+:return slow;
+stop
+@enduml

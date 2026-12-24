@@ -1,0 +1,12 @@
+@startuml bit-manipulation-pattern
+title Counting set bits with n & (n - 1)
+
+start
+:count = 0;
+while (n is not 0 ?) is (yes)
+  :n = n & (n - 1);
+  :count = count + 1;
+endwhile (no)
+:return count;
+stop
+@enduml

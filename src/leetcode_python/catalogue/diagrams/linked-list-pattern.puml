@@ -1,0 +1,14 @@
+@startuml linked-list-pattern
+title Linked list, reversal with prev and cur
+
+start
+:prev = None; cur = head;
+while (cur is not None ?) is (yes)
+  :next = cur.next;
+  :cur.next = prev;
+  :prev = cur;
+  :cur = next;
+endwhile (no)
+:return prev;
+stop
+@enduml

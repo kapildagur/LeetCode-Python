@@ -107,7 +107,7 @@
     },
     {
       "caption": "Return row 3: [1, 3, 3, 1].",
-      "note": "The method stores the whole triangle, so the space is O(rowIndex\u00b2).",
+      "note": "The method stores the whole triangle, so the space is O(rowIndex^2).",
       "cells": [
         {
           "value": 1,

@@ -1,0 +1,17 @@
+@startuml hash-table-pattern
+title Hash table, one pass that stores what it has seen
+
+start
+:seen = empty table;
+while (next index i and value x ?) is (yes)
+  :need = target - x;
+  if (need is in seen ?) then (yes)
+    :return [seen[need], i];
+    stop
+  else (no)
+    :seen[x] = i;
+  endif
+endwhile (no)
+:return no pair;
+stop
+@enduml

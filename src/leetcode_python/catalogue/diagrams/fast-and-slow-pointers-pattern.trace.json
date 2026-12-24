@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "title": "Middle of the list 1 to 5 with a slow and a fast pointer",
+  "structure": "linked-list",
+  "legend": [
+    {
+      "role": "j",
+      "label": "fast pointer"
+    },
+    {
+      "role": "i",
+      "label": "slow pointer"
+    },
+    {
+      "role": "match",
+      "label": "middle node"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Both pointers start at 1.",
+      "transition": "slow moves to 2, fast moves to 3",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "slow fast"
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 3
+        },
+        {
+          "value": 4
+        },
+        {
+          "value": 5
+        }
+      ]
+    },
+    {
+      "caption": "slow is at 2 and fast is at 3.",
+      "transition": "slow moves to 3, fast moves to 5",
+      "cells": [
+        {
+          "value": 1
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "slow"
+        },
+        {
+          "value": 3,
+          "role": "j",
+          "pointer": "fast"
+        },
+        {
+          "value": 4
+        },
+        {
+          "value": 5
+        }
+      ]
+    },
+    {
+      "caption": "slow is at 3 and fast is at 5, the last node.",
+      "note": "fast cannot move two more nodes, so the search stops.",
+      "transition": "the middle is the node slow points at",
+      "cells": [
+        {
+          "value": 1
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "slow"
+        },
+        {
+          "value": 4
+        },
+        {
+          "value": 5,
+          "role": "j",
+          "pointer": "fast"
+        }
+      ]
+    },
+    {
+      "caption": "slow is the middle node, 3. The list is walked once.",
+      "cells": [
+        {
+          "value": 1
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 3,
+          "role": "match",
+          "pointer": "middle"
+        },
+        {
+          "value": 4
+        },
+        {
+          "value": 5
+        }
+      ]
+    }
+  ]
+}

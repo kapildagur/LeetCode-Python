@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "title": "Searching 3 in a binary search tree with root 4",
+  "structure": "tree",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node compared now"
+    },
+    {
+      "role": "match",
+      "label": "found"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "At the root 4: 3 is smaller, so the search goes left.",
+      "note": "Every left descendant of 4 is smaller than 4.",
+      "transition": "at 2: 3 is larger, so the search goes right",
+      "cells": [
+        {
+          "value": 4,
+          "role": "i"
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 7
+        },
+        {
+          "value": 1
+        },
+        {
+          "value": 3
+        }
+      ]
+    },
+    {
+      "caption": "At 2: 3 is larger, so the search goes right, to 3.",
+      "transition": "at 3: the value is found",
+      "cells": [
+        {
+          "value": 4
+        },
+        {
+          "value": 2,
+          "role": "i"
+        },
+        {
+          "value": 7
+        },
+        {
+          "value": 1
+        },
+        {
+          "value": 3
+        }
+      ]
+    },
+    {
+      "caption": "At 3: the value is 3, so the search stops.",
+      "note": "The search visited 3 nodes. Its cost is the height of the tree.",
+      "cells": [
+        {
+          "value": 4
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 7
+        },
+        {
+          "value": 1
+        },
+        {
+          "value": 3,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

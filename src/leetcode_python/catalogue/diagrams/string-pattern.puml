@@ -1,0 +1,13 @@
+@startuml string-pattern
+title String, reverse with two pointers
+
+start
+:left = 0; right = n - 1;
+while (left < right ?) is (yes)
+  :swap chars[left] and chars[right];
+  :left = left + 1;
+  :right = right - 1;
+endwhile (no)
+:return chars;
+stop
+@enduml

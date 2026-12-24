@@ -81,7 +81,7 @@
     },
     {
       "caption": "The remaining pairs give no profit above 5. Return 5.",
-      "note": "Checking every pair costs O(n\u00b2) time.",
+      "note": "Checking every pair costs O(n^2) time.",
       "cells": [
         {
           "value": 7,

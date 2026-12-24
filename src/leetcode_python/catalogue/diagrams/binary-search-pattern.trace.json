@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "title": "Binary search for 7 in a sorted array",
+  "legend": [
+    {
+      "role": "j",
+      "label": "still in the range lo to hi"
+    },
+    {
+      "role": "i",
+      "label": "middle index checked"
+    },
+    {
+      "role": "match",
+      "label": "target found"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "lo = 0, hi = 5, mid = 2. The middle value 5 is too small.",
+      "note": "lo moves to mid + 1, so the left half is dropped.",
+      "transition": "the range is now indexes 3 to 5",
+      "cells": [
+        {
+          "value": 1,
+          "role": "j",
+          "pointer": "lo"
+        },
+        {
+          "value": 3,
+          "role": "j"
+        },
+        {
+          "value": 5,
+          "role": "i",
+          "pointer": "mid"
+        },
+        {
+          "value": 7,
+          "role": "j"
+        },
+        {
+          "value": 9,
+          "role": "j"
+        },
+        {
+          "value": 11,
+          "role": "j",
+          "pointer": "hi"
+        }
+      ]
+    },
+    {
+      "caption": "lo = 3, hi = 5, mid = 4. The middle value 9 is too large.",
+      "note": "hi moves to mid - 1, so the right half is dropped.",
+      "transition": "the range is now indexes 3 to 3",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "j",
+          "pointer": "lo"
+        },
+        {
+          "value": 9,
+          "role": "i",
+          "pointer": "mid"
+        },
+        {
+          "value": 11,
+          "role": "j",
+          "pointer": "hi"
+        }
+      ]
+    },
+    {
+      "caption": "lo = 3, hi = 3, mid = 3. The middle value is 7, the target.",
+      "note": "Return index 3.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "match",
+          "pointer": "mid lo hi"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        },
+        {
+          "value": 11,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

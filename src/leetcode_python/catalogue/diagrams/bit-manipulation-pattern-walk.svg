@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="606.0" height="500.0" viewBox="0 0 606.0 500.0" role="img" aria-label="Counting set bits with n = n &amp; (n - 1), for n = 12">
+<title>Counting set bits with n = n &amp; (n - 1), for n = 12</title>
+<style>
+.surface{fill:#ffffff}
+@media (prefers-color-scheme: dark) {
+.surface{fill:#1e1f22}
+rect[fill="#ffffff"]{fill:#3c4043}
+circle[fill="#ffffff"]{fill:#3c4043}
+rect[fill="#eb6834"]{fill:#d95926}
+circle[fill="#eb6834"]{fill:#d95926}
+rect[fill="#2a78d6"]{fill:#3987e5}
+circle[fill="#2a78d6"]{fill:#3987e5}
+rect[fill="#1baf7a"]{fill:#199e70}
+circle[fill="#1baf7a"]{fill:#199e70}
+rect[fill="#6250d6"]{fill:#9085e9}
+circle[fill="#6250d6"]{fill:#9085e9}
+rect[fill="#e8eaed"]{fill:#303134}
+rect[stroke="#5f6368"]{stroke:#9aa0a6}
+circle[stroke="#5f6368"]{stroke:#9aa0a6}
+line[stroke="#5f6368"]{stroke:#9aa0a6}
+path[stroke="#5f6368"]{stroke:#9aa0a6}
+path[fill="#5f6368"]{fill:#9aa0a6}
+path[stroke="#b45f06"]{stroke:#e8a15c}
+text[fill="#202124"]{fill:#f1f3f4}
+text[fill="#5f6368"]{fill:#9aa0a6}
+text[fill="#a8430f"]{fill:#f29d6b}
+text[fill="#1f63b4"]{fill:#8ab4f8}
+text[fill="#137a52"]{fill:#81c995}
+line[stroke="#137a52"]{stroke:#81c995}
+}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5f6368"/></marker></defs>
+<rect class="surface" width="100%" height="100%"/>
+<text x="24.0" y="42.0" font-family="Helvetica, Arial, sans-serif" font-size="18.0" fill="#202124" text-anchor="start" font-weight="bold" dominant-baseline="central">Counting set bits with n = n &amp; (n - 1), for n = 12</text>
+<circle cx="37.0" cy="81.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">1</text>
+<text x="62.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">n = 12 is 1100 in binary. Its</text>
+<text x="62.0" y="100.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">lowest set bit is at position</text>
+<text x="62.0" y="119.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">2.</text>
+<text x="62.0" y="141.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">n - 1 is 1011, so n &amp; (n - 1) clears</text>
+<text x="62.0" y="157.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">that bit: 1100 &amp; 1011 = 1000.</text>
+<rect x="372.0" y="102.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">1</text>
+<text x="398.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="424.0" y="102.0" width="52.0" height="44.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="450.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">1</text>
+<text x="450.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="476.0" y="102.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="502.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<text x="502.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="528.0" y="102.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="554.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<text x="554.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">3</text>
+<line x1="37.0" y1="97.5" x2="37.0" y2="202.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="187.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">the count is now 1; n becomes 8, which is 1000</text>
+<circle cx="37.0" cy="218.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="218.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
+<text x="62.0" y="218.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">n = 8 is 1000. Its lowest set</text>
+<text x="62.0" y="237.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">bit is at position 3.</text>
+<text x="62.0" y="259.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">n &amp; (n - 1) = 1000 &amp; 0111 = 0000.</text>
+<rect x="372.0" y="239.0" width="52.0" height="44.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="261.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">1</text>
+<text x="398.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="424.0" y="239.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="450.0" y="261.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<text x="450.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="476.0" y="239.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="502.0" y="261.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<text x="502.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="528.0" y="239.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="554.0" y="261.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<text x="554.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">3</text>
+<line x1="37.0" y1="234.5" x2="37.0" y2="338.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">the count is now 2; n becomes 0</text>
+<circle cx="37.0" cy="354.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="354.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
+<text x="62.0" y="354.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">n = 0 has no set bit left, so</text>
+<text x="62.0" y="373.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">the loop stops with a count of</text>
+<text x="62.0" y="392.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">2.</text>
+<text x="62.0" y="414.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">The loop runs once per set bit, not</text>
+<text x="62.0" y="430.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">once per bit position.</text>
+<rect x="372.0" y="375.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="397.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<text x="398.0" y="428.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="424.0" y="375.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="450.0" y="397.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<text x="450.0" y="428.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="476.0" y="375.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="502.0" y="397.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<text x="502.0" y="428.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="528.0" y="375.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="554.0" y="397.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<text x="554.0" y="428.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="24.0" y="461.0" width="14.0" height="14.0" rx="0.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="44.0" y="468.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">lowest set bit, cleared in this step</text>
+<rect x="335.8" y="461.0" width="14.0" height="14.0" rx="0.0" fill="#1baf7a" stroke="#5f6368" stroke-width="1.0"/>
+<text x="355.8" y="468.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">bits that remain set</text>
+</svg>

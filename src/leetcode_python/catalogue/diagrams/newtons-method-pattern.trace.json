@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "title": "Newton's method for the square root of 8",
+  "structure": "array",
+  "legend": [
+    {
+      "role": "i",
+      "label": "estimate computed in this step"
+    },
+    {
+      "role": "match",
+      "label": "close to the answer"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Start with the estimate x = 8.",
+      "note": "The update is x = (x + 8 / x) / 2.",
+      "transition": "the first update gives 4.5",
+      "cells": [
+        {
+          "value": "8",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "The first update: x = (8 + 8 / 8) / 2 = 4.5.",
+      "transition": "the second update gives 3.14",
+      "cells": [
+        {
+          "value": "8",
+          "role": "plain"
+        },
+        {
+          "value": "4.5",
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "The second update: x = (4.5 + 8 / 4.5) / 2, about 3.14.",
+      "transition": "the third update gives 2.84",
+      "cells": [
+        {
+          "value": "8",
+          "role": "plain"
+        },
+        {
+          "value": "4.5",
+          "role": "plain"
+        },
+        {
+          "value": "3.14",
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "The third update: x = (3.14 + 8 / 3.14) / 2, about 2.84.",
+      "transition": "the fourth update gives 2.83",
+      "cells": [
+        {
+          "value": "8",
+          "role": "plain"
+        },
+        {
+          "value": "4.5",
+          "role": "plain"
+        },
+        {
+          "value": "3.14",
+          "role": "plain"
+        },
+        {
+          "value": "2.84",
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "The fourth update gives 2.83. The square root of 8 is 2.8284, so the estimate is close.",
+      "note": "Each update roughly doubles the number of correct digits near the root.",
+      "cells": [
+        {
+          "value": "8",
+          "role": "plain"
+        },
+        {
+          "value": "4.5",
+          "role": "plain"
+        },
+        {
+          "value": "3.14",
+          "role": "plain"
+        },
+        {
+          "value": "2.84",
+          "role": "plain"
+        },
+        {
+          "value": "2.83",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}
