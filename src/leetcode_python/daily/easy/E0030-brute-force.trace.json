@@ -33,7 +33,8 @@
           "value": -4,
           "role": "plain"
         }
-      ]
+      ],
+      "cycle_to": 1
     },
     {
       "caption": "Visit 2. Not seen before, so store it.",
@@ -56,7 +57,8 @@
           "value": -4,
           "role": "plain"
         }
-      ]
+      ],
+      "cycle_to": 1
     },
     {
       "caption": "Visit 0 and then -4. Neither was seen before.",
@@ -79,7 +81,8 @@
           "value": -4,
           "role": "i"
         }
-      ]
+      ],
+      "cycle_to": 1
     },
     {
       "caption": "Next is 2, which is already in the set. Return true.",
@@ -102,7 +105,9 @@
           "value": -4,
           "role": "plain"
         }
-      ]
+      ],
+      "cycle_to": 1
     }
-  ]
+  ],
+  "structure": "linked-list"
 }

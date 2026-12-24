@@ -106,5 +106,6 @@
         }
       ]
     }
-  ]
+  ],
+  "structure": "linked-list"
 }
