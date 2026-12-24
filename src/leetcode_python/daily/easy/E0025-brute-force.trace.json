@@ -1,6 +1,7 @@
 {
   "version": 1,
-  "title": "Pascal's Triangle for numRows = 4, each entry by C(row, k)",
+  "title": "Pascal's Triangle with binomial coefficients, for numRows = 4",
+  "structure": "matrix",
   "legend": [
     {
       "role": "i",
@@ -8,49 +9,75 @@
     },
     {
       "role": "match",
-      "label": "row finished"
+      "label": "rows finished"
     }
   ],
   "steps": [
     {
       "caption": "Row 0: C(0, 0) = 1.",
-      "note": "The first row has one entry.",
+      "note": "Each entry is a binomial coefficient, computed on its own.",
       "cells": [
         {
           "value": 1,
-          "role": "match"
+          "role": "i",
+          "row": 0
         }
       ]
     },
     {
       "caption": "Row 1: C(1, 0) = 1 and C(1, 1) = 1.",
-      "note": "Each entry is a binomial coefficient, computed on its own.",
+      "note": "No earlier row is read.",
       "cells": [
         {
           "value": 1,
-          "role": "match"
+          "role": "match",
+          "row": 0
         },
         {
           "value": 1,
-          "role": "match"
+          "role": "i",
+          "row": 1
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "row": 1
         }
       ]
     },
     {
       "caption": "Row 2: C(2, 0), C(2, 1), C(2, 2) = 1, 2, 1.",
-      "note": "No earlier row is read.",
+      "note": "Each row is built from the formula alone.",
       "cells": [
         {
           "value": 1,
-          "role": "match"
-        },
-        {
-          "value": 2,
-          "role": "match"
+          "role": "match",
+          "row": 0
         },
         {
           "value": 1,
-          "role": "match"
+          "role": "match",
+          "row": 1
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 1
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "row": 2
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "row": 2
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "row": 2
         }
       ]
     },
@@ -60,19 +87,53 @@
       "cells": [
         {
           "value": 1,
-          "role": "match"
-        },
-        {
-          "value": 3,
-          "role": "match"
-        },
-        {
-          "value": 3,
-          "role": "match"
+          "role": "match",
+          "row": 0
         },
         {
           "value": 1,
-          "role": "match"
+          "role": "match",
+          "row": 1
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 1
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 2
+        },
+        {
+          "value": 2,
+          "role": "match",
+          "row": 2
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 2
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "row": 3
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "row": 3
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "row": 3
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "row": 3
         }
       ]
     }

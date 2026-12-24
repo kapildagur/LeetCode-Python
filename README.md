@@ -24,16 +24,15 @@ The repository focuses on understanding algorithmic patterns, writing clean solu
 │   └── utils/
 ├── tools/
 │   ├── docs-components/
-│   ├── figures/
-│   └── graphviz/
+│   └── figures/
 └── Makefile
 ```
 
 - `daily/easy/` holds the solutions, their Markdown explanations and their figures.
 - `catalogue/` explains each pattern and data structure, and lists the problems that use it.
 - `utils/` holds the linked list and binary tree helpers used by the solutions.
-- `tools/` holds the figure generator, the pinned Graphviz image, and the interactive
-  step viewer used in the documentation.
+- `tools/` holds the walk figure renderer, the data structure components that draw
+  it, and the interactive step viewer used in the documentation.
 
 ## Problem Organization
 
@@ -66,13 +65,20 @@ Run the quality checks (Ruff for Python, markdownlint for the Markdown):
 make check
 ```
 
-Run the tests of the documentation components:
+Run the tests of the documentation components and of the figure components:
 
 ```bash
 make test-components
+make test-figures
 ```
 
-Regenerate the figures from their sources. This needs Docker:
+Regenerate the walk figures from their trace files. This needs no Docker:
+
+```bash
+make walks
+```
+
+Regenerate the PlantUML flow charts from their sources. This needs Docker:
 
 ```bash
 make diagrams

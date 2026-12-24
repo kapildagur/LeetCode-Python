@@ -1,6 +1,7 @@
 {
   "version": 1,
   "title": "Pascal's Triangle II, rows built up to rowIndex = 3",
+  "structure": "matrix",
   "legend": [
     {
       "role": "i",
@@ -8,7 +9,7 @@
     },
     {
       "role": "match",
-      "label": "row returned"
+      "label": "row finished"
     }
   ],
   "steps": [
@@ -18,15 +19,33 @@
       "cells": [
         {
           "value": 1,
-          "role": "i"
-        },
-        {
-          "value": 2,
-          "role": "i"
+          "role": "match",
+          "row": 0
         },
         {
           "value": 1,
-          "role": "i"
+          "role": "match",
+          "row": 1
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 1
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "row": 2
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "row": 2
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "row": 2
         }
       ]
     },
@@ -36,19 +55,53 @@
       "cells": [
         {
           "value": 1,
-          "role": "i"
-        },
-        {
-          "value": 3,
-          "role": "i"
-        },
-        {
-          "value": 3,
-          "role": "i"
+          "role": "match",
+          "row": 0
         },
         {
           "value": 1,
-          "role": "i"
+          "role": "match",
+          "row": 1
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 1
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 2
+        },
+        {
+          "value": 2,
+          "role": "match",
+          "row": 2
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 2
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "row": 3
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "row": 3
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "row": 3
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "row": 3
         }
       ]
     },
@@ -58,19 +111,53 @@
       "cells": [
         {
           "value": 1,
-          "role": "match"
-        },
-        {
-          "value": 3,
-          "role": "match"
-        },
-        {
-          "value": 3,
-          "role": "match"
+          "role": "match",
+          "row": 0
         },
         {
           "value": 1,
-          "role": "match"
+          "role": "match",
+          "row": 1
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 1
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 2
+        },
+        {
+          "value": 2,
+          "role": "match",
+          "row": 2
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 2
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 3
+        },
+        {
+          "value": 3,
+          "role": "match",
+          "row": 3
+        },
+        {
+          "value": 3,
+          "role": "match",
+          "row": 3
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "row": 3
         }
       ]
     }
