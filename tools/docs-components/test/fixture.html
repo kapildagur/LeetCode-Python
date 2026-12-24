@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>lc-trace fixture</title>
+</head>
+<body>
+<lc-trace id="brute" src="/src/leetcode_python/daily/easy/E0001-brute-force.trace.json" interval="1000"></lc-trace>
+<lc-trace id="opt" src="/src/leetcode_python/daily/easy/E0001-optimized.trace.json" theme="dark"></lc-trace>
+<lc-trace id="missing" src="/no-such-trace.json"></lc-trace>
+<lc-trace id="bad" theme="board">
+  <script type="application/json">
+    {"version": 1, "title": "Bad role", "steps": [{"caption": "c", "cells": [{"value": 1, "role": "red"}]}]}
+  </script>
+</lc-trace>
+<lc-trace id="inline">
+  <script type="application/json">
+    {"version": 1, "title": "Inline trace", "steps": [
+      {"caption": "Only step", "cells": [{"value": 7, "role": "match", "pointer": "i"}]}
+    ]}
+  </script>
+</lc-trace>
+<script type="module" src="../lc-trace.js"></script>
+</body>
+</html>

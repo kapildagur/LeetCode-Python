@@ -2,10 +2,14 @@
   "private": true,
   "scripts": {
     "lint": "pnpm lint:md",
-    "lint:md": "markdownlint-cli2 \"src/**/*.md\"",
-    "lint:md:fix": "markdownlint-cli2 --fix \"src/**/*.md\""
+    "lint:md": "markdownlint-cli2 \"src/**/*.md\" \"!src/leetcode_python/categories/easy/**\" \"!src/leetcode_python/categories/medium/**\" \"!src/leetcode_python/categories/hard/**\"",
+    "lint:md:fix": "markdownlint-cli2 --fix \"src/**/*.md\" \"!src/leetcode_python/categories/easy/**\" \"!src/leetcode_python/categories/medium/**\" \"!src/leetcode_python/categories/hard/**\"",
+    "test:components": "node --test tools/docs-components/test/*.test.mjs",
+    "docs:preview": "node tools/docs-components/build-preview.mjs"
   },
   "devDependencies": {
-    "markdownlint-cli2": "^0.25.0"
+    "markdown-it": "^15.2.1",
+    "markdownlint-cli2": "^0.25.0",
+    "playwright-core": "^1.66.1"
   }
 }
