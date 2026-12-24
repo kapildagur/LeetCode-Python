@@ -1,0 +1,21 @@
+@startuml binary-search-pattern
+title Binary search over a sorted range
+
+start
+:lo = 0; hi = n - 1;
+while (lo <= hi ?) is (yes)
+  :mid = lo + (hi - lo) // 2;
+  if (values[mid] == target ?) then (yes)
+    :return mid;
+    stop
+  else (no)
+    if (values[mid] < target ?) then (yes)
+      :lo = mid + 1;
+    else (no)
+      :hi = mid - 1;
+    endif
+  endif
+endwhile (no)
+:return not found;
+stop
+@enduml

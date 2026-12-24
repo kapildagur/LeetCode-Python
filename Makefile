@@ -47,9 +47,10 @@ lint-md-fix: ## Automatically fix supported Markdown issues
 walks: ## Render the walk figures from the trace files
 	$(UV) run python tools/figures/walk_svg.py src
 
-diagrams: walks ## Render the PlantUML flow charts to SVG with the pinned image
+diagrams: walks ## Render the PlantUML flow charts to SVG, light and dark, with the pinned image
 	docker run --rm --user $$(id -u):$$(id -g) -v "$(CURDIR):/data" -w /data \
 		$(PLANTUML_IMAGE) -tsvg -nometadata $$(find src -name '*.puml')
+	$(UV) run python tools/figures/theme_svg.py src
 
 test-components: ## Run the unit and browser tests of the docs components
 	pnpm test:components

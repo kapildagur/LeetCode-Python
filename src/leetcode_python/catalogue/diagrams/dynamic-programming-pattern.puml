@@ -1,0 +1,11 @@
+@startuml dynamic-programming-pattern
+title Dynamic programming, bottom-up table
+
+start
+:dp[0] = base case; dp[1] = base case;
+while (i from 2 to n ?) is (yes)
+  :dp[i] = dp[i - 1] + dp[i - 2];
+endwhile (no)
+:return dp[n];
+stop
+@enduml

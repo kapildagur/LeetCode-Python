@@ -1,0 +1,21 @@
+@startuml two-pointers-pattern
+title Two pointers, opposite ends of a sorted array
+
+start
+:left = 0; right = n - 1;
+while (left < right ?) is (yes)
+  :total = values[left] + values[right];
+  if (total == target ?) then (yes)
+    :return the pair;
+    stop
+  else (no)
+    if (total < target ?) then (yes)
+      :left = left + 1;
+    else (no)
+      :right = right - 1;
+    endif
+  endif
+endwhile (no)
+:return no pair;
+stop
+@enduml
