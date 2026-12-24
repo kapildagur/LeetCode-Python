@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "title": "Sorted Array to BST for [-10, -3, 0, 5, 9]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "middle value chosen as root"
+    },
+    {
+      "role": "match",
+      "label": "value placed"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Range [0, 4]: the middle index is 2, value 0. It becomes the root.",
+      "note": "Values left of the middle go to the left subtree.",
+      "cells": [
+        {
+          "value": -10,
+          "role": "plain"
+        },
+        {
+          "value": -3,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "i",
+          "pointer": "mid"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Left range [0, 1]: middle index 0, value -10.",
+      "note": "Its right child is -3.",
+      "cells": [
+        {
+          "value": -10,
+          "role": "i",
+          "pointer": "mid"
+        },
+        {
+          "value": -3,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "match"
+        },
+        {
+          "value": 9,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Right range [3, 4]: middle index 3, value 5. Its right child is 9.",
+      "note": "Every level differs in height by at most 1, so the tree is balanced.",
+      "cells": [
+        {
+          "value": -10,
+          "role": "match"
+        },
+        {
+          "value": -3,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "i",
+          "pointer": "mid"
+        },
+        {
+          "value": 9,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

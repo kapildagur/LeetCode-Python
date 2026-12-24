@@ -1,0 +1,16 @@
+@startuml E0020-brute-force
+title LeetCode 104: Maximum Depth of Binary Tree, level by level
+
+start
+if (root is None ?) then (yes)
+  :return 0;
+  stop
+endif
+:level = [root]; depth = 0;
+while (level is not empty ?) is (yes)
+  :depth = depth + 1;
+  :level = children of every node in level;
+endwhile (no)
+:return depth;
+stop
+@enduml

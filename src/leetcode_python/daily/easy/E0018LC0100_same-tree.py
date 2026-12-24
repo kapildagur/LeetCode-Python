@@ -1,20 +1,5 @@
 from leetcode_python.utils.binary_tree import TreeNode, list_to_tree, tree_to_list
 
-# # NAIVE APPROCH(Recursive DFS)
-# # TC: O(N)
-# # SC: O(H)
-# class Solution:
-#     def isSameTree(self, p: TreeNode | None, q: TreeNode | None) -> bool:
-#         if not p and not q:
-#             return True
-#         if not p or not q:
-#             return False
-#         return (
-#             p.val == q.val
-#             and self.isSameTree(p.left, q.left)
-#             and self.isSameTree(p.right,q.right)
-#         )
-
 
 # NAIVE APPROCH(Non-recursive DFS; Stack based solution)
 # TC: O(N)

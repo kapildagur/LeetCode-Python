@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "title": "Excel Sheet Column Title by base-26 digits, for columnNumber = 28",
+  "legend": [
+    {
+      "role": "i",
+      "label": "letter found in this step"
+    },
+    {
+      "role": "match",
+      "label": "title"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "28 - 1 = 27. 27 % 26 = 1, which is B. 27 // 26 = 1 is left for the next step.",
+      "note": "Letters are collected from the last one, so the list is reversed at the end.",
+      "cells": [
+        {
+          "value": "B",
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "1 - 1 = 0. 0 % 26 = 0, which is A. 0 // 26 = 0, so stop.",
+      "note": "The collected letters are B then A.",
+      "cells": [
+        {
+          "value": "B",
+          "role": "plain"
+        },
+        {
+          "value": "A",
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Reverse the letters: A B. Return \"AB\".",
+      "note": "Each letter is found with one division.",
+      "cells": [
+        {
+          "value": "A",
+          "role": "match"
+        },
+        {
+          "value": "B",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

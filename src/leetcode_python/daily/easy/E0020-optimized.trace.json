@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "title": "Maximum Depth by returning heights up the tree, for [3, 9, 20, null, null, 15, 7]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node whose depth is returned"
+    },
+    {
+      "role": "match",
+      "label": "depth of the root"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Leaf 9 has no children, so its depth is 1.",
+      "note": "A missing child returns 0.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "i",
+          "pointer": "depth"
+        },
+        {
+          "value": 20,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Leaves 15 and 7 each return 1.",
+      "note": "The leaves are visited before their parent.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        },
+        {
+          "value": 20,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "i",
+          "pointer": "depth"
+        },
+        {
+          "value": 7,
+          "role": "i",
+          "pointer": "depth"
+        }
+      ]
+    },
+    {
+      "caption": "Node 20 returns 1 + max(1, 1) = 2.",
+      "note": "",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        },
+        {
+          "value": 20,
+          "role": "i",
+          "pointer": "depth"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Root 3 returns 1 + max(1, 2) = 3. Return 3.",
+      "note": "Each node adds one to the taller of its two subtrees.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "match",
+          "pointer": "depth"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        },
+        {
+          "value": 20,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "title": "Climbing Stairs with two variables, for n = 4",
+  "legend": [
+    {
+      "role": "i",
+      "label": "values updated in this step"
+    },
+    {
+      "role": "match",
+      "label": "answer"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Start: a = 1 (ways for 0 stairs) and b = 1 (ways for 1 stair).",
+      "note": "The loop runs n times.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain",
+          "pointer": "a"
+        },
+        {
+          "value": 1,
+          "role": "plain",
+          "pointer": "b"
+        }
+      ]
+    },
+    {
+      "caption": "Step 1: a, b = b, a + b, so a = 1 and b = 2.",
+      "note": "b now holds the ways for 2 stairs.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "a"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "b"
+        }
+      ]
+    },
+    {
+      "caption": "Step 2: a = 2 and b = 3.",
+      "note": "b holds the ways for 3 stairs.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "a"
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "b"
+        }
+      ]
+    },
+    {
+      "caption": "Step 3: a = 3 and b = 5.",
+      "note": "b holds the ways for 4 stairs.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "a"
+        },
+        {
+          "value": 5,
+          "role": "i",
+          "pointer": "b"
+        }
+      ]
+    },
+    {
+      "caption": "Step 4: a = 5 and b = 8. Return a = 5.",
+      "note": "Only two numbers are kept, so the space is O(1).",
+      "cells": [
+        {
+          "value": 5,
+          "role": "match",
+          "pointer": "a"
+        },
+        {
+          "value": 8,
+          "role": "plain",
+          "pointer": "b"
+        }
+      ]
+    }
+  ]
+}

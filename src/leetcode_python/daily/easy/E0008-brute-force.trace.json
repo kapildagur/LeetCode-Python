@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "title": "Remove Element for nums = [3, 2, 2, 3], val = 3",
+  "legend": [
+    {
+      "role": "i",
+      "label": "value to remove"
+    },
+    {
+      "role": "match",
+      "label": "value kept"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Start with nums = [3, 2, 2, 3] and val = 3.",
+      "note": "The two 3s are the values to remove.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Keep the values that differ from 3: [2, 2].",
+      "note": "The kept list has length 2.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Write the kept values to the front: nums becomes [2, 2, 2, 3].",
+      "note": "Return 2. Only the first two positions count.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

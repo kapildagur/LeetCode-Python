@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "title": "Valid Parentheses with a stack, for \"([]{})\"",
+  "legend": [
+    {
+      "role": "i",
+      "label": "character being read"
+    },
+    {
+      "role": "match",
+      "label": "stack empty at the end"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Read ( and push it.",
+      "note": "An opening bracket waits on the stack.",
+      "cells": [
+        {
+          "value": "(",
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Read [ and push it.",
+      "note": "The stack top is now [.",
+      "cells": [
+        {
+          "value": "(",
+          "role": "plain"
+        },
+        {
+          "value": "[",
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Read ]. It matches the top [, so pop it.",
+      "note": "The top is ( again.",
+      "cells": [
+        {
+          "value": "(",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read { and push it.",
+      "note": "",
+      "cells": [
+        {
+          "value": "(",
+          "role": "plain"
+        },
+        {
+          "value": "{",
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Read }. It matches the top {, so pop it.",
+      "note": "",
+      "cells": [
+        {
+          "value": "(",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read ). It matches the top (, so pop it. The stack is empty.",
+      "note": "Every opening bracket was matched.",
+      "cells": [
+        {
+          "value": "empty",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

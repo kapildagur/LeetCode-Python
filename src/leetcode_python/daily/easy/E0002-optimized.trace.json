@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "title": "Palindrome Number, reversal by arithmetic for x = 121",
+  "legend": [
+    {
+      "role": "i",
+      "label": "last digit being moved"
+    },
+    {
+      "role": "match",
+      "label": "digits that agree"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "number = 121, last digit 1.",
+      "note": "reverse_number = 0 * 10 + 1 = 1. number = 121 // 10 = 12.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "last"
+        }
+      ]
+    },
+    {
+      "caption": "number = 12, last digit 2.",
+      "note": "reverse_number = 1 * 10 + 2 = 12. number = 12 // 10 = 1.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "last"
+        }
+      ]
+    },
+    {
+      "caption": "number = 1, last digit 1.",
+      "note": "reverse_number = 12 * 10 + 1 = 121. number = 1 // 10 = 0.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "last"
+        }
+      ]
+    },
+    {
+      "caption": "Compare reverse_number = 121 with x = 121. They are equal.",
+      "note": "The loop has stopped, so the method returns True.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

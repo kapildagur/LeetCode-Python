@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "title": "Excel Sheet Column Title for columnNumber = 28",
+  "legend": [
+    {
+      "role": "i",
+      "label": "titles of length 1 checked"
+    },
+    {
+      "role": "match",
+      "label": "the title found"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Length 1: the titles A to Z are numbers 1 to 26. None is 28.",
+      "note": "Check every title of length 1 in order.",
+      "cells": [
+        {
+          "value": "A",
+          "role": "i"
+        },
+        {
+          "value": "B",
+          "role": "i"
+        },
+        {
+          "value": "C",
+          "role": "i"
+        },
+        {
+          "value": "D",
+          "role": "i"
+        },
+        {
+          "value": "E",
+          "role": "i"
+        },
+        {
+          "value": "F",
+          "role": "i"
+        },
+        {
+          "value": "G",
+          "role": "i"
+        },
+        {
+          "value": "H",
+          "role": "i"
+        },
+        {
+          "value": "I",
+          "role": "i"
+        },
+        {
+          "value": "J",
+          "role": "i"
+        },
+        {
+          "value": "K",
+          "role": "i"
+        },
+        {
+          "value": "L",
+          "role": "i"
+        },
+        {
+          "value": "M",
+          "role": "i"
+        },
+        {
+          "value": "N",
+          "role": "i"
+        },
+        {
+          "value": "O",
+          "role": "i"
+        },
+        {
+          "value": "P",
+          "role": "i"
+        },
+        {
+          "value": "Q",
+          "role": "i"
+        },
+        {
+          "value": "R",
+          "role": "i"
+        },
+        {
+          "value": "S",
+          "role": "i"
+        },
+        {
+          "value": "T",
+          "role": "i"
+        },
+        {
+          "value": "U",
+          "role": "i"
+        },
+        {
+          "value": "V",
+          "role": "i"
+        },
+        {
+          "value": "W",
+          "role": "i"
+        },
+        {
+          "value": "X",
+          "role": "i"
+        },
+        {
+          "value": "Y",
+          "role": "i"
+        },
+        {
+          "value": "Z",
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Length 2: AA is 27 and AB is 28. AB is the match.",
+      "note": "Return \"AB\".",
+      "cells": [
+        {
+          "value": "A",
+          "role": "match"
+        },
+        {
+          "value": "B",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

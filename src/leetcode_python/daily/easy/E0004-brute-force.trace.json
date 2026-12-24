@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "title": "Longest Common Prefix of flower, flow, flight",
+  "legend": [
+    {
+      "role": "i",
+      "label": "prefix length being tested"
+    },
+    {
+      "role": "match",
+      "label": "common prefix found"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Length 6: test \"flower\". \"flow\" does not start with it.",
+      "note": "Shorten the candidate by one character.",
+      "cells": [
+        {
+          "value": "f",
+          "role": "i"
+        },
+        {
+          "value": "l",
+          "role": "i"
+        },
+        {
+          "value": "o",
+          "role": "i"
+        },
+        {
+          "value": "w",
+          "role": "i"
+        },
+        {
+          "value": "e",
+          "role": "i"
+        },
+        {
+          "value": "r",
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Length 5: test \"flowe\". \"flow\" does not start with it.",
+      "note": "Shorten the candidate again.",
+      "cells": [
+        {
+          "value": "f",
+          "role": "i"
+        },
+        {
+          "value": "l",
+          "role": "i"
+        },
+        {
+          "value": "o",
+          "role": "i"
+        },
+        {
+          "value": "w",
+          "role": "i"
+        },
+        {
+          "value": "e",
+          "role": "i"
+        },
+        {
+          "value": "r",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Length 4: test \"flow\". \"flight\" does not start with it.",
+      "note": "Shorten the candidate again.",
+      "cells": [
+        {
+          "value": "f",
+          "role": "i"
+        },
+        {
+          "value": "l",
+          "role": "i"
+        },
+        {
+          "value": "o",
+          "role": "i"
+        },
+        {
+          "value": "w",
+          "role": "i"
+        },
+        {
+          "value": "e",
+          "role": "plain"
+        },
+        {
+          "value": "r",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Length 2: test \"fl\". All three strings start with it.",
+      "note": "Return \"fl\".",
+      "cells": [
+        {
+          "value": "f",
+          "role": "match"
+        },
+        {
+          "value": "l",
+          "role": "match"
+        },
+        {
+          "value": "o",
+          "role": "plain"
+        },
+        {
+          "value": "w",
+          "role": "plain"
+        },
+        {
+          "value": "e",
+          "role": "plain"
+        },
+        {
+          "value": "r",
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

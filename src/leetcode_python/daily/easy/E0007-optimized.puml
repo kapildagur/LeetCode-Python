@@ -1,0 +1,14 @@
+@startuml E0007-optimized
+title LeetCode 26: Remove Duplicates, two pointers
+
+start
+:slow = 0;
+while (fast from 1 to n - 1 ?) is (yes)
+  if (nums[fast] != nums[slow] ?) then (yes)
+    :slow = slow + 1;
+    :swap nums[slow] and nums[fast];
+  endif
+endwhile (no)
+:return slow + 1;
+stop
+@enduml

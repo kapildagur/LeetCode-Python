@@ -1,0 +1,14 @@
+@startuml E0017-brute-force
+title LeetCode 94: Binary Tree Inorder Traversal, recursive definition
+
+start
+if (node is None ?) then (yes)
+  :return [];
+  stop
+else (no)
+  :left = inorder(node.left);
+  :right = inorder(node.right);
+  :return left + [node.val] + right;
+endif
+stop
+@enduml

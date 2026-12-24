@@ -1,0 +1,8 @@
+@startuml E0016-brute-force
+title LeetCode 88: Merge Sorted Array, copy then sort
+
+start
+:copy nums2 into the empty slots at the end of nums1;
+:sort nums1;
+stop
+@enduml

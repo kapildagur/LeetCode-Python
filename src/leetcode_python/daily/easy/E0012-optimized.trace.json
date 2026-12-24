@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "title": "Plus One with carry, for [1, 2, 9]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "digit being changed"
+    },
+    {
+      "role": "match",
+      "label": "digits settled"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "i = 2: the digit 9 is 9, so set it to 0 and carry.",
+      "note": "The carry moves to the left.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "i",
+          "pointer": "i"
+        }
+      ]
+    },
+    {
+      "caption": "i = 1: the digit 2 is less than 9, so add one: 3. Stop.",
+      "note": "The carry ends here.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Return the digits [1, 3, 0].",
+      "note": "Only the digits left of the carry change.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

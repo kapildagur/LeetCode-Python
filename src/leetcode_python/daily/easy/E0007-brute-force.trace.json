@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "title": "Remove Duplicates from Sorted Array for [1, 1, 2]",
+  "legend": [
+    {
+      "role": "match",
+      "label": "distinct values kept"
+    },
+    {
+      "role": "i",
+      "label": "values removed"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Start with nums = [1, 1, 2].",
+      "note": "The array is sorted, so equal values are next to each other.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Collect the distinct values: 1 and 2. There are two.",
+      "note": "The result has length k = 2.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Write them to the front: nums becomes [1, 2, 2].",
+      "note": "Return 2. Only the first two positions count.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "title": "Minimum Depth with early returns, for [3, 9, 20, null, null, 15, 7]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node being returned"
+    },
+    {
+      "role": "match",
+      "label": "minimum depth"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Node 9 has no left child, so it returns 1 + minDepth(None) = 1.",
+      "note": "A node with one missing child is not a leaf, so the path must continue.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "i",
+          "pointer": "min"
+        },
+        {
+          "value": 20,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Node 20 has two children, 15 and 7, both at depth 1. It returns 2.",
+      "note": "Both children are checked.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        },
+        {
+          "value": 20,
+          "role": "i",
+          "pointer": "min"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Root 3 returns 1 + min(1, 2) = 2.",
+      "note": "Return 2.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "match",
+          "pointer": "min"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        },
+        {
+          "value": 20,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

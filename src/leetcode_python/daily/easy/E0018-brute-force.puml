@@ -1,0 +1,13 @@
+@startuml E0018-brute-force
+title LeetCode 100: Same Tree, compare serialisations
+
+start
+:s = preorder serialisation of p, with null markers;
+:t = preorder serialisation of q, with null markers;
+if (s == t ?) then (yes)
+  :return true;
+else (no)
+  :return false;
+endif
+stop
+@enduml

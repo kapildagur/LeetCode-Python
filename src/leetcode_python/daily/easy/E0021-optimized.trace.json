@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "title": "Sorted Array to BST with index ranges, for [-10, -3, 0, 5, 9]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "middle index chosen as root"
+    },
+    {
+      "role": "match",
+      "label": "value placed"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Range left = 0, right = 4: mid = 0 + (4 - 0) // 2 = 2, value 0 is the root.",
+      "note": "The subtrees are built from the index ranges, without copying the array.",
+      "cells": [
+        {
+          "value": -10,
+          "role": "plain"
+        },
+        {
+          "value": -3,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "i",
+          "pointer": "mid"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Range 0 to 1: mid = 0, value -10. Its right child is -3.",
+      "note": "Left subtree of the root.",
+      "cells": [
+        {
+          "value": -10,
+          "role": "i",
+          "pointer": "mid"
+        },
+        {
+          "value": -3,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Range 3 to 4: mid = 3, value 5. Its right child is 9.",
+      "note": "Right subtree of the root.",
+      "cells": [
+        {
+          "value": -10,
+          "role": "match"
+        },
+        {
+          "value": -3,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "i",
+          "pointer": "mid"
+        },
+        {
+          "value": 9,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Every range is built. Return the root 0.",
+      "note": "The tree is height-balanced because each middle splits the range.",
+      "cells": [
+        {
+          "value": -10,
+          "role": "match"
+        },
+        {
+          "value": -3,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "match"
+        },
+        {
+          "value": 9,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

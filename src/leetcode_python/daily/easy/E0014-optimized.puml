@@ -1,0 +1,11 @@
+@startuml E0014-optimized
+title LeetCode 70: Climbing Stairs, two variables
+
+start
+:a = 1; b = 1;
+while (step from 1 to n ?) is (yes)
+  :a, b = b, a + b;
+endwhile (no)
+:return a;
+stop
+@enduml

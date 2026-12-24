@@ -1,0 +1,25 @@
+digraph "E0034-optimized-walk" {
+  graph [label=<<B>Excel Sheet Column Title by base-26 digits, for columnNumber = 28</B>>, labelloc=t, fontname="Helvetica", fontsize=16,
+         bgcolor="#ffffff", pad=0.4, nodesep=0.45, ranksep=0.8];
+  node [shape=plaintext, fontname="Helvetica", fontsize=12];
+  edge [fontname="Helvetica", fontsize=11, color="#5f6368", fontcolor="#3c4043"];
+
+  label1 [label=<<TABLE BORDER="1" COLOR="#dadce0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" WIDTH="300" BGCOLOR="#f8f9fa"><TR><TD ALIGN="LEFT" BALIGN="LEFT"><B>28 - 1 = 27. 27 % 26 = 1, which is B. 27 // 26 = 1 is left for the next step.</B><BR ALIGN="LEFT"/>Letters are collected from the last one, so the list is reversed at the end.<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  arr1 [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BORDER="0"> </TD></TR><TR><TD PORT="c0" BGCOLOR="#eb6834" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>B</B></FONT></TD></TR><TR><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">0</FONT></TD></TR></TABLE>>];
+  {rank=same; label1; arr1;}
+  label1 -> arr1 [style=invis];
+  label2 [label=<<TABLE BORDER="1" COLOR="#dadce0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" WIDTH="300" BGCOLOR="#f8f9fa"><TR><TD ALIGN="LEFT" BALIGN="LEFT"><B>1 - 1 = 0. 0 % 26 = 0, which is A. 0 // 26 = 0, so stop.</B><BR ALIGN="LEFT"/>The collected letters are B then A.<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  arr2 [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BORDER="0"> </TD><TD BORDER="0"> </TD></TR><TR><TD PORT="c0" BGCOLOR="#ffffff" WIDTH="52" HEIGHT="44"><FONT COLOR="#202124" POINT-SIZE="16"><B>B</B></FONT></TD><TD PORT="c1" BGCOLOR="#eb6834" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>A</B></FONT></TD></TR><TR><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">0</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">1</FONT></TD></TR></TABLE>>];
+  {rank=same; label2; arr2;}
+  label2 -> arr2 [style=invis];
+  label1 -> label2 [style=invis, weight=100];
+  arr1 -> arr2 [color="#5f6368", penwidth=1.6, arrowsize=0.9, weight=100];
+  label3 [label=<<TABLE BORDER="1" COLOR="#dadce0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" WIDTH="300" BGCOLOR="#f8f9fa"><TR><TD ALIGN="LEFT" BALIGN="LEFT"><B>Reverse the letters: A B. Return &quot;AB&quot;.</B><BR ALIGN="LEFT"/>Each letter is found with one division.<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  arr3 [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BORDER="0"> </TD><TD BORDER="0"> </TD></TR><TR><TD PORT="c0" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>A</B></FONT></TD><TD PORT="c1" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>B</B></FONT></TD></TR><TR><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">0</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">1</FONT></TD></TR></TABLE>>];
+  {rank=same; label3; arr3;}
+  label3 -> arr3 [style=invis];
+  label2 -> label3 [style=invis, weight=100];
+  arr2 -> arr3 [color="#5f6368", penwidth=1.6, arrowsize=0.9, weight=100];
+  legend [label=<<TABLE BORDER="1" COLOR="#dadce0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="3" BGCOLOR="#ffffff"><TR><TD COLSPAN="2" ALIGN="LEFT"><B><FONT POINT-SIZE="11">Legend</FONT></B></TD></TR><TR><TD BGCOLOR="#eb6834" WIDTH="22" HEIGHT="18"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="11">letter found in this step</FONT></TD></TR><TR><TD BGCOLOR="#1baf7a" WIDTH="22" HEIGHT="18"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="11">title</FONT></TD></TR></TABLE>>];
+  {rank=sink; legend;}
+}

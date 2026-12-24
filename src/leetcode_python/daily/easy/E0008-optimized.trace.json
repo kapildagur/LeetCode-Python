@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "title": "Remove Element with a write index, for [3, 2, 2, 3] and val = 3",
+  "legend": [
+    {
+      "role": "i",
+      "label": "value being read"
+    },
+    {
+      "role": "match",
+      "label": "values written so far"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Read nums[0] = 3. It equals val, so skip it.",
+      "note": "The write index k stays at 0.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "read"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read nums[1] = 2. Write it to nums[0]. k becomes 1.",
+      "note": "The array is now [2, 2, 2, 3]. The first position is kept.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "read"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read nums[2] = 2. Write it to nums[1]. k becomes 2.",
+      "note": "The first two positions hold the kept values.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "read"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read nums[3] = 3. It equals val, so skip it. Return k = 2.",
+      "note": "Only the first k positions count.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "read"
+        }
+      ]
+    }
+  ]
+}

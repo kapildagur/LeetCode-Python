@@ -1,0 +1,37 @@
+digraph "E0006-optimized-walk" {
+  graph [label=<<B>Merge Two Sorted Lists by relinking, for &#91;1, 2, 4&#93; and &#91;1, 3, 4&#93;</B>>, labelloc=t, fontname="Helvetica", fontsize=16,
+         bgcolor="#ffffff", pad=0.4, nodesep=0.45, ranksep=0.8];
+  node [shape=plaintext, fontname="Helvetica", fontsize=12];
+  edge [fontname="Helvetica", fontsize=11, color="#5f6368", fontcolor="#3c4043"];
+
+  label1 [label=<<TABLE BORDER="1" COLOR="#dadce0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" WIDTH="300" BGCOLOR="#f8f9fa"><TR><TD ALIGN="LEFT" BALIGN="LEFT"><B>Take 1 from list1 (1 &lt;= 1). The merged list is 1.</B><BR ALIGN="LEFT"/>Nodes are relinked, not copied.<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  arr1 [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BORDER="0"> </TD></TR><TR><TD PORT="c0" BGCOLOR="#eb6834" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>1</B></FONT></TD></TR><TR><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">0</FONT></TD></TR></TABLE>>];
+  {rank=same; label1; arr1;}
+  label1 -> arr1 [style=invis];
+  label2 [label=<<TABLE BORDER="1" COLOR="#dadce0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" WIDTH="300" BGCOLOR="#f8f9fa"><TR><TD ALIGN="LEFT" BALIGN="LEFT"><B>Compare list1 = 2 with list2 = 1. Take 1 from list2.</B><BR ALIGN="LEFT"/>The smaller head is linked next.<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  arr2 [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BORDER="0"> </TD><TD BORDER="0"> </TD></TR><TR><TD PORT="c0" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>1</B></FONT></TD><TD PORT="c1" BGCOLOR="#eb6834" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>1</B></FONT></TD></TR><TR><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">0</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">1</FONT></TD></TR></TABLE>>];
+  {rank=same; label2; arr2;}
+  label2 -> arr2 [style=invis];
+  label1 -> label2 [style=invis, weight=100];
+  arr1 -> arr2 [color="#5f6368", penwidth=1.6, arrowsize=0.9, weight=100];
+  label3 [label=<<TABLE BORDER="1" COLOR="#dadce0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" WIDTH="300" BGCOLOR="#f8f9fa"><TR><TD ALIGN="LEFT" BALIGN="LEFT"><B>Compare 2 with 3. Take 2 from list1.</B><BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  arr3 [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BORDER="0"> </TD><TD BORDER="0"> </TD><TD BORDER="0"> </TD></TR><TR><TD PORT="c0" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>1</B></FONT></TD><TD PORT="c1" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>1</B></FONT></TD><TD PORT="c2" BGCOLOR="#eb6834" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>2</B></FONT></TD></TR><TR><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">0</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">1</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">2</FONT></TD></TR></TABLE>>];
+  {rank=same; label3; arr3;}
+  label3 -> arr3 [style=invis];
+  label2 -> label3 [style=invis, weight=100];
+  arr2 -> arr3 [color="#5f6368", penwidth=1.6, arrowsize=0.9, weight=100];
+  label4 [label=<<TABLE BORDER="1" COLOR="#dadce0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" WIDTH="300" BGCOLOR="#f8f9fa"><TR><TD ALIGN="LEFT" BALIGN="LEFT"><B>Compare 4 with 3. Take 3 from list2.</B><BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  arr4 [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BORDER="0"> </TD><TD BORDER="0"> </TD><TD BORDER="0"> </TD><TD BORDER="0"> </TD></TR><TR><TD PORT="c0" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>1</B></FONT></TD><TD PORT="c1" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>1</B></FONT></TD><TD PORT="c2" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>2</B></FONT></TD><TD PORT="c3" BGCOLOR="#eb6834" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>3</B></FONT></TD></TR><TR><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">0</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">1</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">2</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">3</FONT></TD></TR></TABLE>>];
+  {rank=same; label4; arr4;}
+  label4 -> arr4 [style=invis];
+  label3 -> label4 [style=invis, weight=100];
+  arr3 -> arr4 [color="#5f6368", penwidth=1.6, arrowsize=0.9, weight=100];
+  label5 [label=<<TABLE BORDER="1" COLOR="#dadce0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" WIDTH="300" BGCOLOR="#f8f9fa"><TR><TD ALIGN="LEFT" BALIGN="LEFT"><B>Compare 4 with 4. Take 4 from list1. list1 is empty, so link the rest of list2: 4.</B><BR ALIGN="LEFT"/>Return the merged list 1, 1, 2, 3, 4, 4.<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  arr5 [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BORDER="0"> </TD><TD BORDER="0"> </TD><TD BORDER="0"> </TD><TD BORDER="0"> </TD><TD BORDER="0"> </TD><TD BORDER="0"> </TD></TR><TR><TD PORT="c0" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>1</B></FONT></TD><TD PORT="c1" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>1</B></FONT></TD><TD PORT="c2" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>2</B></FONT></TD><TD PORT="c3" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>3</B></FONT></TD><TD PORT="c4" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>4</B></FONT></TD><TD PORT="c5" BGCOLOR="#1baf7a" WIDTH="52" HEIGHT="44"><FONT COLOR="#0b0b0b" POINT-SIZE="16"><B>4</B></FONT></TD></TR><TR><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">0</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">1</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">2</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">3</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">4</FONT></TD><TD BORDER="0"><FONT POINT-SIZE="10" COLOR="#5f6368">5</FONT></TD></TR></TABLE>>];
+  {rank=same; label5; arr5;}
+  label5 -> arr5 [style=invis];
+  label4 -> label5 [style=invis, weight=100];
+  arr4 -> arr5 [color="#5f6368", penwidth=1.6, arrowsize=0.9, weight=100];
+  legend [label=<<TABLE BORDER="1" COLOR="#dadce0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="3" BGCOLOR="#ffffff"><TR><TD COLSPAN="2" ALIGN="LEFT"><B><FONT POINT-SIZE="11">Legend</FONT></B></TD></TR><TR><TD BGCOLOR="#eb6834" WIDTH="22" HEIGHT="18"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="11">node linked in this step</FONT></TD></TR><TR><TD BGCOLOR="#1baf7a" WIDTH="22" HEIGHT="18"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="11">merged list so far</FONT></TD></TR></TABLE>>];
+  {rank=sink; legend;}
+}

@@ -2,14 +2,14 @@
 
 A structured collection of LeetCode Easy problems solved using Python.
 
-Problems are organized by learning sequence, with individual Python solutions and Markdown documentation.
+Problems are organized by learning sequence, with individual Python solutions and
+Markdown documentation.
 
 ## Directory Structure
 
 ```text
 easy/
-├── draft/                  # Problems not yet added to the main sequence
-├── E0001 - E0038           # Regular Easy problem sequence
+├── E0001 - E0039           # Regular Easy problem sequence
 ├── S0001 - S0003           # Subscription problems
 └── README.md               # Problem index
 ```
@@ -17,8 +17,8 @@ easy/
 ## 1. Regular Problems
 
 | Index | LC ID | Problem | Pattern / Topic | Solution | Documentation |
-|---|---:|---|---|---|---|
-| E0001 | 0001 | Two Sum | Hash Map | [Python](E0001LC0001_two-sum.py) | [Docs](E0001.md) |
+| --- | ---: | --- | --- | --- | --- |
+| E0001 | 0001 | Two Sum | Complement Lookup / Hash Map | [Python](E0001LC0001_two-sum.py) | [Docs](E0001.md) |
 | E0002 | 0009 | Palindrome Number | Math / Digit Reversal | [Python](E0002LC0009_palindrome-number.py) | [Docs](E0002.md) |
 | E0003 | 0013 | Roman to Integer | Greedy / Reverse Traversal | [Python](E0003LC0013_roman-to-integer.py) | [Docs](E0003.md) |
 | E0004 | 0014 | Longest Common Prefix | Vertical Scanning | [Python](E0004LC0014_longest-common-prefix.py) | [Docs](E0004.md) |
@@ -26,7 +26,7 @@ easy/
 | E0006 | 0021 | Merge Two Sorted Lists | Two Pointers / Linked List | [Python](E0006LC0021_merge-two-sorted-lists.py) | [Docs](E0006.md) |
 | E0007 | 0026 | Remove Duplicates from Sorted Array | Two Pointers | [Python](E0007LC0026_remove-duplicates-from-sorted-array.py) | [Docs](E0007.md) |
 | E0008 | 0027 | Remove Element | Two Pointers / In-Place | [Python](E0008LC0027_remove-element.py) | [Docs](E0008.md) |
-| E0009 | 0028 | Find the Index of the First Occurrence in a String | String Matching | [Python](E0009LC0028_find-the-index-of-the-first-occurrence-in-a-string.py) | [Docs](E0009.md) |
+| E0009 | 0028 | Find the Index of the First Occurrence in a String | String Matching / Prefix Function (KMP) | [Python](E0009LC0028_find-the-index-of-the-first-occurrence-in-a-string.py) | [Docs](E0009.md) |
 | E0010 | 0035 | Search Insert Position | Binary Search | [Python](E0010LC0035_search-insert-position.py) | [Docs](E0010.md) |
 | E0011 | 0058 | Length of Last Word | Reverse Traversal / Two Pointers | [Python](E0011LC0058_length-of-last-word.py) | [Docs](E0011.md) |
 | E0012 | 0066 | Plus One | Array / Carry Propagation | [Python](E0012LC0066_plus-one.py) | [Docs](E0012.md) |
@@ -53,38 +53,29 @@ easy/
 | E0033 | 0160 | Intersection of Two Linked Lists | Two Pointers | [Python](E0033LC0160_intersection-of-two-linked-lists.py) | [Docs](E0033.md) |
 | E0034 | 0168 | Excel Sheet Column Title | Math / Base Conversion | [Python](E0034LC0168_excel-sheet-column-title.py) | [Docs](E0034.md) |
 | E0035 | 0169 | Majority Element | Boyer–Moore Voting | [Python](E0035LC0169_majority-element.py) | [Docs](E0035.md) |
-| E0036 | 0179 | Excel Sheet Column Number | Math / Base Conversion | [Python](E0036LC0179_excel-sheet-column-number.py) | [Docs](E0036.md) |
+| E0036 | 0171 | Excel Sheet Column Number | Math / Base Conversion | [Python](E0036LC0171_excel-sheet-column-number.py) | [Docs](E0036.md) |
 | E0037 | 0190 | Reverse Bits | Bit Manipulation | [Python](E0037LC0190_reverse-bits.py) | [Docs](E0037.md) |
 | E0038 | 0191 | Number of 1 Bits | Bit Manipulation / Brian Kernighan's Algorithm | [Python](E0038LC0191_number-of-1-bits.py) | [Docs](E0038.md) |
+| E0039 | 0202 | Happy Number | Fast and Slow Pointers / Floyd's Cycle Detection | [Python](E0039LC0202_happy-number.py) | [Docs](E0039.md) |
 
 ## 2. Subscription Problems
 
 | Index | LC ID | Problem | Solution |
-|---|---:|---|---|
+| --- | ---: | --- | --- |
 | S0001 | 0159 | Read N Characters Given Read4 | [Python](S0001LC0159_read-n-characters-given-read4.py) |
 | S0002 | 0163 | Missing Ranges | [Python](S0002LC0163_missing-ranges.py) |
 | S0003 | 0170 | Two Sum III - Data Structure Design | [Python](S0003LC0170_two-sum-iii-data-structure-design.py) |
 
-## 3. Draft Problems
-
-These problems are currently under consideration and have not yet been assigned a regular learning-sequence index.
-
-| LC ID | Problem | Solution |
-|---:|---|---|
-| 0412 | Fizz Buzz | [Python](draft/Q0101LC0412_fizz-buzz.py) |
-| 1961 | Check If String Is a Prefix of Array | [Python](draft/Q0500LC1961_check-if-string-is-a-prefix-of-array.py) |
-
-## 4. Progress Summary
+## 3. Progress Summary
 
 | Category | Count |
-|---|---:|
-| Regular problems | 38 |
+| --- | ---: |
+| Regular problems | 39 |
 | Subscription problems | 3 |
-| Draft problems | 2 |
-| **Total Python solutions** | **43** |
-| Regular problem documentation files | 38 |
+| **Total Python solutions** | **42** |
+| Regular problem documentation files | 39 |
 
-## 5. Learning Focus
+## 4. Learning Focus
 
 The collection covers the following algorithmic topics:
 
@@ -100,11 +91,11 @@ The collection covers the following algorithmic topics:
 - Mathematical Manipulation
 - Bit Manipulation
 
-**Naming Convention**
+**Naming Convention**:
 
 - `E####`: Regular Easy problem sequence.
 - `S####`: Subscription problem sequence.
-- `Q####`: Draft/problem tracking identifier.
 - `LC####`: Original LeetCode problem ID.
 
-Each regular problem has a Python implementation and a corresponding Markdown explanation.
+Each regular problem has a Python implementation and a corresponding Markdown
+explanation.

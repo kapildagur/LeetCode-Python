@@ -8,6 +8,9 @@
         "code_blocks": false
     },
 
+    "MD033": {
+        "allowed_elements": ["lc-trace"]
+    },
     "MD036": true,
     "MD032": true,
 

@@ -1,0 +1,16 @@
+@startuml E0030-optimized
+title LeetCode 141: Linked List Cycle, Floyd's method
+
+start
+:slow = head; fast = head;
+while (fast and fast.next exist ?) is (yes)
+  :slow = slow.next;
+  :fast = fast.next.next;
+  if (slow is fast ?) then (yes)
+    :return true;
+    stop
+  endif
+endwhile (no)
+:return false;
+stop
+@enduml

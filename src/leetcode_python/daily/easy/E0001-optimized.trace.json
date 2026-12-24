@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "title": "Two Sum, hash map state for nums = [3, 2, 4], target = 6",
+  "legend": [
+    {
+      "role": "i",
+      "label": "current element"
+    },
+    {
+      "role": "stored",
+      "label": "entry stored in seen"
+    },
+    {
+      "role": "match",
+      "label": "entry found in seen"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Step 1: i = 0, num = 3. inverse = 3, not in seen.",
+      "note": "Store 3 => 0. The new entry is violet.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 4
+        }
+      ],
+      "map": {
+        "header": "seen after step",
+        "entries": [
+          {
+            "key": 3,
+            "value": 0,
+            "role": "stored"
+          }
+        ]
+      }
+    },
+    {
+      "caption": "Step 2: i = 1, num = 2. inverse = 4, not in seen.",
+      "note": "Store 2 => 1.",
+      "cells": [
+        {
+          "value": 3
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": 4
+        }
+      ],
+      "map": {
+        "header": "seen after step",
+        "entries": [
+          {
+            "key": 3,
+            "value": 0
+          },
+          {
+            "key": 2,
+            "value": 1,
+            "role": "stored"
+          }
+        ]
+      }
+    },
+    {
+      "caption": "Step 3: i = 2, num = 4. inverse = 2, found at index 1.",
+      "note": "Return [seen[inverse], i] = [1, 2]. The map does not change on a match.",
+      "cells": [
+        {
+          "value": 3
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 4,
+          "role": "i",
+          "pointer": "i"
+        }
+      ],
+      "map": {
+        "header": "seen, unchanged",
+        "entries": [
+          {
+            "key": 3,
+            "value": 0
+          },
+          {
+            "key": 2,
+            "value": 1,
+            "role": "match"
+          }
+        ]
+      }
+    }
+  ]
+}

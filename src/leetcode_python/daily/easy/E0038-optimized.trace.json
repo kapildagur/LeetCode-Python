@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "title": "Number of 1 Bits by clearing the lowest set bit, for n = 11 (00001011)",
+  "legend": [
+    {
+      "role": "i",
+      "label": "lowest set bit cleared in this step"
+    },
+    {
+      "role": "match",
+      "label": "no set bits left"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "n = 00001011. n & (n - 1) = 00001010. Count 1.",
+      "note": "The lowest set bit is cleared.",
+      "cells": [
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "n = 00001010. n & (n - 1) = 00001000. Count 2.",
+      "note": "The next lowest set bit is cleared.",
+      "cells": [
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "n = 00001000. n & (n - 1) = 00000000. Count 3. Return 3.",
+      "note": "Each step removes one 1, so the loop runs once per set bit.",
+      "cells": [
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

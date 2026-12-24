@@ -1,0 +1,11 @@
+@startuml E0029-optimized
+title LeetCode 136: Single Number, XOR of every value
+
+start
+:single_number = 0;
+while (more values in nums ?) is (yes)
+  :single_number = single_number ^ num;
+endwhile (no)
+:return single_number;
+stop
+@enduml

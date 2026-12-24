@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "title": "Majority Element for nums = [3, 2, 3]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "candidate being counted"
+    },
+    {
+      "role": "match",
+      "label": "majority element"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Candidate 3: it appears 2 times. The majority needs more than 3 // 2 = 1.",
+      "note": "2 > 1, so 3 is the majority element.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Return 3.",
+      "note": "The loop stops at the first candidate that qualifies.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

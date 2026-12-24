@@ -1,0 +1,10 @@
+@startuml E0005-brute-force
+title LeetCode 20: Valid Parentheses, delete adjacent pairs until none remain
+
+start
+while (a pass changed s ?) is (yes)
+  :s = s with (), [] and {} removed;
+endwhile (no)
+:return s is empty;
+stop
+@enduml

@@ -1,0 +1,18 @@
+@startuml E0035-optimized
+title LeetCode 169: Majority Element, Boyer-Moore voting
+
+start
+:candidate = nums[0]; count = 0;
+while (more values in nums ?) is (yes)
+  if (count == 0 ?) then (yes)
+    :candidate = num;
+  endif
+  if (num == candidate ?) then (yes)
+    :count = count + 1;
+  else (no)
+    :count = count - 1;
+  endif
+endwhile (no)
+:return candidate;
+stop
+@enduml

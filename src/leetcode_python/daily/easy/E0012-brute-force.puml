@@ -1,0 +1,9 @@
+@startuml E0012-brute-force
+title LeetCode 66: Plus One, join then split
+
+start
+:number = digits joined as one integer;
+:number = number + 1;
+:return the digits of number;
+stop
+@enduml

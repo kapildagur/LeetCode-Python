@@ -1,0 +1,21 @@
+@startuml E0009-optimized
+title LeetCode 28: Find the Index of the First Occurrence, KMP
+
+start
+:lps = prefix function of needle;
+:matched = 0;
+while (more characters in haystack ?) is (yes)
+  while (matched > 0 and ch != needle[matched] ?) is (yes)
+    :matched = lps[matched - 1];
+  endwhile (no)
+  if (ch == needle[matched] ?) then (yes)
+    :matched = matched + 1;
+  endif
+  if (matched == m ?) then (yes)
+    :return i - m + 1;
+    stop
+  endif
+endwhile (no)
+:return -1;
+stop
+@enduml

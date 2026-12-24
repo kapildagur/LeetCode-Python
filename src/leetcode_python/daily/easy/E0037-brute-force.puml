@@ -1,0 +1,9 @@
+@startuml E0037-brute-force
+title LeetCode 190: Reverse Bits, string reverse
+
+start
+:bits = 32-digit binary string of n;
+:reversed = bits reversed;
+:return int(reversed, base 2);
+stop
+@enduml

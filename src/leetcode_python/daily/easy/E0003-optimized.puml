@@ -1,0 +1,18 @@
+@startuml E0003-optimized
+title LeetCode 13: Roman to Integer, right to left with a previous value
+
+start
+:total = 0;
+:prev = 0;
+while (more symbols, from the right ?) is (yes)
+  :curr = ROMAN[ch];
+  if (curr < prev ?) then (yes)
+    :total = total - curr;
+  else (no)
+    :total = total + curr;
+  endif
+  :prev = curr;
+endwhile (no)
+:return total;
+stop
+@enduml

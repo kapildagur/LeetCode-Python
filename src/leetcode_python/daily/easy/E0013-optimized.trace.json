@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "title": "Sqrt(x) with Newton's update, for x = 8",
+  "legend": [
+    {
+      "role": "i",
+      "label": "current estimate"
+    },
+    {
+      "role": "match",
+      "label": "estimate that is the answer"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "current = 8. 8 > 8 // 8 = 1, so update: (8 + 1) // 2 = 4.",
+      "note": "The estimate moves down toward the square root.",
+      "cells": [
+        {
+          "value": 8,
+          "role": "i",
+          "pointer": "cur"
+        }
+      ]
+    },
+    {
+      "caption": "current = 4. 4 > 8 // 4 = 2, so update: (4 + 2) // 2 = 3.",
+      "note": "Each update averages the estimate with x // estimate.",
+      "cells": [
+        {
+          "value": 4,
+          "role": "i",
+          "pointer": "cur"
+        }
+      ]
+    },
+    {
+      "caption": "current = 3. 3 > 8 // 3 = 2, so update: (3 + 2) // 2 = 2.",
+      "note": "The estimate is almost exact.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "cur"
+        }
+      ]
+    },
+    {
+      "caption": "current = 2. 2 > 8 // 2 = 4 is false. Return 2.",
+      "note": "The loop stops when the estimate is no longer too large.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "match",
+          "pointer": "cur"
+        }
+      ]
+    }
+  ]
+}

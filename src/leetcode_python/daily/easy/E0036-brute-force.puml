@@ -1,0 +1,15 @@
+@startuml E0036-brute-force
+title LeetCode 171: Excel Sheet Column Number, count titles
+
+start
+:number = 0;
+while (next title with length <= len(columnTitle) ?) is (yes)
+  :number = number + 1;
+  if (title == columnTitle ?) then (yes)
+    :return number;
+    stop
+  endif
+endwhile (no)
+:return 0;
+stop
+@enduml

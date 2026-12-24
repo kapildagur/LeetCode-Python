@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "title": "Reverse Bits, shift and or, for the bits 0 0 0 0 0 0 1 1",
+  "legend": [
+    {
+      "role": "i",
+      "label": "bit read from the right"
+    },
+    {
+      "role": "match",
+      "label": "reversed value so far"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Read the lowest bit, 1. reversed = 0 << 1 | 1 = 1.",
+      "note": "The loop runs 32 times in the solution. This walk shows the first 8 reads of the 8-bit example.",
+      "cells": [
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "n"
+        }
+      ]
+    },
+    {
+      "caption": "Read the next bit, 1. reversed = 1 << 1 | 1 = 3.",
+      "note": "Shifting makes room on the right for the next bit.",
+      "cells": [
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "n"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "After eight reads the reversed bits are 1 1 0 0 0 0 0 0, which is 192 in the 8-bit example.",
+      "note": "For the 32-bit input 3 the reversed value is 3221225472.",
+      "cells": [
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

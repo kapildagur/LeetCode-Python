@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "title": "Number of 1 Bits for the 8-bit example 00001011, which is 11",
+  "legend": [
+    {
+      "role": "i",
+      "label": "bit being checked"
+    },
+    {
+      "role": "match",
+      "label": "bit set to 1"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Read the bits: 0 0 0 0 1 0 1 1.",
+      "note": "The same check runs on all 32 bits.",
+      "cells": [
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Count the bits equal to 1: indices 4, 6 and 7. That is 3 ones.",
+      "note": "Each 1 adds one to the total.",
+      "cells": [
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Return 3.",
+      "note": "The loop visits every bit once.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

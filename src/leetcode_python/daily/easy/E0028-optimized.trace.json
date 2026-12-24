@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "title": "Valid Palindrome with two pointers, for \"A-a\"",
+  "legend": [
+    {
+      "role": "i",
+      "label": "pointer compared"
+    },
+    {
+      "role": "match",
+      "label": "pointers that agree"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "left = 0 (\"A\") and right = 2 (\"a\"). Both are letters. A and a agree.",
+      "note": "Compare in lower case. Move both pointers inward.",
+      "cells": [
+        {
+          "value": "A",
+          "role": "i",
+          "pointer": "l"
+        },
+        {
+          "value": "-",
+          "role": "plain"
+        },
+        {
+          "value": "a",
+          "role": "i",
+          "pointer": "r"
+        }
+      ]
+    },
+    {
+      "caption": "left = 1 and right = 1. The pointers meet, so the loop ends.",
+      "note": "Every pair was equal, so return true.",
+      "cells": [
+        {
+          "value": "A",
+          "role": "match"
+        },
+        {
+          "value": "-",
+          "role": "plain",
+          "pointer": "l"
+        },
+        {
+          "value": "a",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

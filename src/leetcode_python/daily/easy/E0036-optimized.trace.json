@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "title": "Excel Sheet Column Number by base-26 digits, for \"AB\"",
+  "legend": [
+    {
+      "role": "i",
+      "label": "letter being read"
+    },
+    {
+      "role": "match",
+      "label": "number so far"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Read A: value 1. number = 0 * 26 + 1 = 1.",
+      "note": "A is worth 1, B is worth 2, and so on.",
+      "cells": [
+        {
+          "value": "A",
+          "role": "i"
+        },
+        {
+          "value": "B",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read B: value 2. number = 1 * 26 + 2 = 28. Return 28.",
+      "note": "Each letter shifts the running number one base-26 place to the left.",
+      "cells": [
+        {
+          "value": "A",
+          "role": "match"
+        },
+        {
+          "value": "B",
+          "role": "i"
+        }
+      ]
+    }
+  ]
+}

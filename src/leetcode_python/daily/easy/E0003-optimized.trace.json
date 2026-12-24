@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "title": "Roman to Integer, right to left with a previous value, for MCMXCIV",
+  "legend": [
+    {
+      "role": "i",
+      "label": "symbol read in this step"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Read V = 5. The previous value is 0, so 5 is added.",
+      "note": "total = 5. The next symbol to the left is I.",
+      "cells": [
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "X",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "I",
+          "role": "plain"
+        },
+        {
+          "value": "V",
+          "role": "i",
+          "pointer": "cur"
+        }
+      ]
+    },
+    {
+      "caption": "Read I = 1. 1 < 5, so 1 is subtracted.",
+      "note": "total = 4. The next symbol is C.",
+      "cells": [
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "X",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "I",
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": "V",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read C = 100. 100 >= 1, so 100 is added.",
+      "note": "total = 104. The next symbol is X.",
+      "cells": [
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "X",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": "I",
+          "role": "plain"
+        },
+        {
+          "value": "V",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read X = 10. 10 < 100, so 10 is subtracted.",
+      "note": "total = 94. The next symbol is M.",
+      "cells": [
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "X",
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "I",
+          "role": "plain"
+        },
+        {
+          "value": "V",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read M = 1000. 1000 >= 10, so 1000 is added.",
+      "note": "total = 1094. The next symbol is C.",
+      "cells": [
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "M",
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": "X",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "I",
+          "role": "plain"
+        },
+        {
+          "value": "V",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read C = 100. 100 < 1000, so 100 is subtracted.",
+      "note": "total = 994. The next symbol is M.",
+      "cells": [
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "X",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "I",
+          "role": "plain"
+        },
+        {
+          "value": "V",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read M = 1000. 1000 >= 100, so 1000 is added.",
+      "note": "total = 1994. The string is done.",
+      "cells": [
+        {
+          "value": "M",
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "M",
+          "role": "plain"
+        },
+        {
+          "value": "X",
+          "role": "plain"
+        },
+        {
+          "value": "C",
+          "role": "plain"
+        },
+        {
+          "value": "I",
+          "role": "plain"
+        },
+        {
+          "value": "V",
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

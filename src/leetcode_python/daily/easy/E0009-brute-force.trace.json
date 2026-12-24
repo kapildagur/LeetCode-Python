@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "title": "First Occurrence, naive search, for haystack = \"aaab\", needle = \"aab\"",
+  "legend": [
+    {
+      "role": "i",
+      "label": "characters compared at this start"
+    },
+    {
+      "role": "match",
+      "label": "complete match"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Start at i = 0: a = a, a = a, then a != b. No match here.",
+      "note": "The search restarts at i = 1 and compares from the beginning again.",
+      "cells": [
+        {
+          "value": "a",
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": "a",
+          "role": "i"
+        },
+        {
+          "value": "a",
+          "role": "i"
+        },
+        {
+          "value": "b",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Start at i = 1: a = a, a = a, b = b. Complete match at 1.",
+      "note": "Return 1.",
+      "cells": [
+        {
+          "value": "a",
+          "role": "plain"
+        },
+        {
+          "value": "a",
+          "role": "match",
+          "pointer": "i"
+        },
+        {
+          "value": "a",
+          "role": "match"
+        },
+        {
+          "value": "b",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

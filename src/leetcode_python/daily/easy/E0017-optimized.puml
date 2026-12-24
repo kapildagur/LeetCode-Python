@@ -1,0 +1,15 @@
+@startuml E0017-optimized
+title LeetCode 94: Binary Tree Inorder Traversal, iterative
+
+start
+:result = []; curr = root;
+while (curr is not None or stack is not empty ?) is (yes)
+  while (curr is not None ?) is (yes)
+    :push curr; curr = curr.left;
+  endwhile (no)
+  :curr = pop; result.append(curr.val);
+  :curr = curr.right;
+endwhile (no)
+:return result;
+stop
+@enduml

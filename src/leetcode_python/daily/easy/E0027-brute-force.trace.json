@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "title": "Best Time to Buy and Sell Stock for prices = [7, 1, 5, 3, 6, 4]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "buy day"
+    },
+    {
+      "role": "j",
+      "label": "sell day"
+    },
+    {
+      "role": "match",
+      "label": "best profit so far"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Buy at i = 0 (price 7). No later price is higher, so the profit is not positive.",
+      "note": "best stays 0.",
+      "cells": [
+        {
+          "value": 7,
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 6,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Buy at i = 1 (price 1), sell at j = 4 (price 6). Profit 5, so best = 5.",
+      "note": "This is the best pair, so every other pair is checked against 5.",
+      "cells": [
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 6,
+          "role": "j",
+          "pointer": "j"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "The remaining pairs give no profit above 5. Return 5.",
+      "note": "Checking every pair costs O(n\u00b2) time.",
+      "cells": [
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 6,
+          "role": "match"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "title": "Symmetric Tree, comparing outer and inner children, for [1, 2, 2, 3, 4, 4, 3]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "pair being compared"
+    },
+    {
+      "role": "match",
+      "label": "pair equal"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Compare the two children of the root: 2 and 2. Equal.",
+      "note": "check(left, right) compares a left child with a right child.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "i"
+        },
+        {
+          "value": 2,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Compare outer children: left.left = 3 and right.right = 3. Equal.",
+      "note": "Outer pairs are compared first.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Compare inner children: left.right = 4 and right.left = 4. Equal.",
+      "note": "Inner pairs are compared next.",
+      "cells": [
+        {
+          "value": 4,
+          "role": "match"
+        },
+        {
+          "value": 4,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Every pair matched, so the tree is symmetric. Return true.",
+      "note": "",
+      "cells": [
+        {
+          "value": "true",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

@@ -8,24 +8,32 @@ The repository focuses on understanding algorithmic patterns, writing clean solu
 
 | Section | Description | Index |
 |---|---|---|
-| Daily Problems | Problems organized by difficulty | [Daily Problems](src/leetcode_python/daily/README.md) |
-| Easy | Easy-level problems and explanations | [Easy Problems](src/leetcode_python/daily/easy/README.md) |
-| Medium | Medium-level problems and explanations | [Medium Problems](src/leetcode_python/daily/medium/README.md) |
-| Hard | Hard-level problems | [Hard Problems](src/leetcode_python/daily/hard/README.md) |
-| Streak | Daily challenge solutions | [Streak](src/leetcode_python/streak/README.md) |
-| Utilities | Reusable data structures and helpers | [Utilities](src/leetcode_python/utils/) |
+| Daily Problems | Easy problems with explanations | [Daily Problems](src/leetcode_python/daily/README.md) |
+| Easy | Easy-level problems, in learning order | [Easy Problems](src/leetcode_python/daily/easy/README.md) |
+| Catalogue | Patterns and data structures, with the problems that use them | [Catalogue](src/leetcode_python/catalogue/README.md) |
+| Utilities | Data structures used by the solutions | [Utilities](src/leetcode_python/utils/) |
 
 ## Project Structure
 
 ```text
-src/leetcode_python/
-├── daily/
-│   ├── easy/
-│   ├── medium/
-│   └── hard/
-├── streak/
-└── utils/
+.
+├── src/leetcode_python/
+│   ├── daily/
+│   │   └── easy/
+│   ├── catalogue/
+│   └── utils/
+├── tools/
+│   ├── docs-components/
+│   ├── figures/
+│   └── graphviz/
+└── Makefile
 ```
+
+- `daily/easy/` holds the solutions, their Markdown explanations and their figures.
+- `catalogue/` explains each pattern and data structure, and lists the problems that use it.
+- `utils/` holds the linked list and binary tree helpers used by the solutions.
+- `tools/` holds the figure generator, the pinned Graphviz image, and the interactive
+  step viewer used in the documentation.
 
 ## Problem Organization
 
@@ -34,21 +42,15 @@ Problems use consistent naming conventions:
 | Prefix | Purpose |
 |---|---|
 | `E####` | Regular Easy problems |
-| `M####` | Regular Medium problems |
-| `H####` | Regular Hard problems |
 | `S####` | Subscription problems |
-| `D####` | Daily challenge / streak problems |
-| `Q####` | Draft or temporary problem identifiers |
 | `LC####` | Original LeetCode problem ID |
 
-Each regular solved problem contains:
+Each regular problem has:
 
-- A Python implementation.
-- A Markdown explanation.
-- Algorithmic pattern identification.
-- Approach and implementation details.
-- Time and space complexity analysis.
-- Example walkthroughs and tests.
+- A Python implementation of the optimized solution, with its tests.
+- A Markdown explanation: the pattern, a brute force (naive) solution, the optimized
+  solution, the step-by-step walkthrough, implementation details, complexity, and tests.
+- Figures for the brute force and the optimized approaches: a flow chart and a step walk.
 
 ## Development
 
@@ -58,11 +60,22 @@ This project uses [uv](https://docs.astral.sh/uv/) for Python dependency and env
 uv sync
 ```
 
-Run the project checks:
+Run the quality checks (Ruff for Python, markdownlint for the Markdown):
 
 ```bash
-make lint
-make test
+make check
+```
+
+Run the tests of the documentation components:
+
+```bash
+make test-components
+```
+
+Regenerate the figures from their sources. This needs Docker:
+
+```bash
+make diagrams
 ```
 
 Refer to individual problem files for executable solutions and their corresponding Markdown documentation.

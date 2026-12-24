@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "title": "Minimum Depth of Binary Tree for [3, 9, 20, null, null, 15, 7]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "leaf being measured"
+    },
+    {
+      "role": "match",
+      "label": "shallowest leaf"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Leaf 9 is at depth 2.",
+      "note": "Record the depth of every leaf.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "i"
+        },
+        {
+          "value": 20,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Leaf 15 is at depth 3. Leaf 7 is at depth 3.",
+      "note": "Both are deeper than 9.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        },
+        {
+          "value": 20,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "i"
+        },
+        {
+          "value": 7,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "The smallest recorded depth is 2. Return 2.",
+      "note": "The minimum is taken over every leaf, not over every node.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "match"
+        },
+        {
+          "value": 20,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

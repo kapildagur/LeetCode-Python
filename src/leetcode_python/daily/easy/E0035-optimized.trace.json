@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "title": "Boyer-Moore Voting for nums = [2, 2, 1, 1, 1, 2, 2]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "value being read"
+    },
+    {
+      "role": "match",
+      "label": "candidate at the end"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Read 2 and 2. The candidate is 2 with count 2.",
+      "note": "Equal values add to the count.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "i"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read 1 and 1. The count goes 2, 1, 0.",
+      "note": "Different values cancel one count each.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read 1: count is 0, so the candidate becomes 1 with count 1. Read 2: count goes to 0.",
+      "note": "A value that runs out of count can be replaced.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 2,
+          "role": "i"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Read 2: count is 0, so the candidate becomes 2 with count 1. Return 2.",
+      "note": "The majority element survives every cancellation.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "match",
+          "pointer": "cur"
+        }
+      ]
+    }
+  ]
+}

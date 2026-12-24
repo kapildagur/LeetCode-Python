@@ -1,16 +1,16 @@
 class Solution:
     def searchInsert(self, nums: list[int], target: int) -> int:
-        l, h = 0, len(nums)
+        low, high = 0, len(nums)
 
-        while l < h:
-            m = (l + h) // 2
+        while low < high:
+            m = (low + high) // 2
 
             if nums[m] < target:
-                l = m + 1
+                low = m + 1
             else:
-                h = m
+                high = m
 
-        return l
+        return low
 
 
 if __name__ == '__main__':
@@ -26,7 +26,6 @@ if __name__ == '__main__':
 
     assert res == exp, (nums, target, exp, res)
 
-
     # Test 2
     nums = [1, 3, 5, 6]
     target = 2
@@ -36,7 +35,6 @@ if __name__ == '__main__':
     res = sol.searchInsert(nums, target)
 
     assert res == exp, (nums, target, exp, res)
-
 
     # Test 3
     nums = [1, 3, 5, 6]

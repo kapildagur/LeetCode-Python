@@ -1,0 +1,14 @@
+@startuml E0038-brute-force
+title LeetCode 191: Number of 1 Bits, scan the bit string
+
+start
+:total = 0;
+:bits = 32-digit binary string of n;
+while (more bits ?) is (yes)
+  if (bit == '1' ?) then (yes)
+    :total = total + 1;
+  endif
+endwhile (no)
+:return total;
+stop
+@enduml

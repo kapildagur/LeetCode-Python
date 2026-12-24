@@ -3,9 +3,13 @@
   "scripts": {
     "lint": "pnpm lint:md",
     "lint:md": "markdownlint-cli2 \"src/**/*.md\"",
-    "lint:md:fix": "markdownlint-cli2 --fix \"src/**/*.md\""
+    "lint:md:fix": "markdownlint-cli2 --fix \"src/**/*.md\"",
+    "test:components": "node --test tools/docs-components/test/*.test.mjs",
+    "docs:preview": "node tools/docs-components/build-preview.mjs"
   },
   "devDependencies": {
-    "markdownlint-cli2": "^0.25.0"
+    "markdown-it": "^15.2.1",
+    "markdownlint-cli2": "^0.25.0",
+    "playwright-core": "^1.66.1"
   }
 }

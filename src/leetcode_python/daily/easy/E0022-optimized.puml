@@ -1,0 +1,13 @@
+@startuml E0022-optimized
+title LeetCode 110: Balanced Binary Tree, height with -1 marker
+
+start
+:height(root) computed bottom up;
+note right: a subtree that is unbalanced returns -1
+if (height(root) == -1 ?) then (yes)
+  :return false;
+else (no)
+  :return true;
+endif
+stop
+@enduml

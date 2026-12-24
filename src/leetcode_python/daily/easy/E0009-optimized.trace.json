@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "title": "First Occurrence, KMP with the prefix table [0, 1, 0], for haystack = \"aaab\"",
+  "legend": [
+    {
+      "role": "i",
+      "label": "haystack character read"
+    },
+    {
+      "role": "match",
+      "label": "complete match"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "i = 0, matched = 0: a = needle[0]. matched becomes 1.",
+      "note": "The prefix table for \"aab\" is [0, 1, 0].",
+      "cells": [
+        {
+          "value": "a",
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": "a",
+          "role": "plain"
+        },
+        {
+          "value": "a",
+          "role": "plain"
+        },
+        {
+          "value": "b",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "i = 1, matched = 1: a = needle[1]. matched becomes 2.",
+      "note": "The haystack pointer moves forward only.",
+      "cells": [
+        {
+          "value": "a",
+          "role": "plain"
+        },
+        {
+          "value": "a",
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": "a",
+          "role": "plain"
+        },
+        {
+          "value": "b",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "i = 2, matched = 2: a != needle[2] = b. Fall back to lps[1] = 1, then a = needle[1]. matched becomes 2.",
+      "note": "The haystack index stays at 2, so no character is read twice.",
+      "cells": [
+        {
+          "value": "a",
+          "role": "plain"
+        },
+        {
+          "value": "a",
+          "role": "plain"
+        },
+        {
+          "value": "a",
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": "b",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "i = 3, matched = 2: b = needle[2]. matched becomes 3 = m. Return 3 - 3 + 1 = 1.",
+      "note": "Complete match ends at index 3, so it starts at 1.",
+      "cells": [
+        {
+          "value": "a",
+          "role": "plain"
+        },
+        {
+          "value": "a",
+          "role": "match"
+        },
+        {
+          "value": "a",
+          "role": "match"
+        },
+        {
+          "value": "b",
+          "role": "match",
+          "pointer": "i"
+        }
+      ]
+    }
+  ]
+}

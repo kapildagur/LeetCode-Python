@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "title": "Linked List Cycle with slow and fast pointers, for [3, 2, 0, -4] with the tail at index 1",
+  "legend": [
+    {
+      "role": "i",
+      "label": "slow pointer"
+    },
+    {
+      "role": "match",
+      "label": "pointers meet"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Start: slow and fast are both at 3.",
+      "note": "fast moves two nodes for every one node of slow.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "S,F"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": -4,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "slow moves to 2. fast moves two nodes to 0.",
+      "note": "The two pointers differ, so keep going.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "S"
+        },
+        {
+          "value": 0,
+          "role": "plain",
+          "pointer": "F"
+        },
+        {
+          "value": -4,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "slow moves to 0. fast moves two nodes to 2.",
+      "note": "fast is now inside the cycle, 2 -> 0 -> -4 -> 2.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain",
+          "pointer": "F"
+        },
+        {
+          "value": 0,
+          "role": "i",
+          "pointer": "S"
+        },
+        {
+          "value": -4,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "slow moves to -4. fast moves two nodes to -4 as well.",
+      "note": "Both pointers are on the same node, so return true.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": -4,
+          "role": "match",
+          "pointer": "S=F"
+        }
+      ]
+    }
+  ]
+}

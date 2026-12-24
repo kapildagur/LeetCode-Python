@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "title": "Balanced Binary Tree for [3, 9, 20, null, null, 15, 7]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node being checked"
+    },
+    {
+      "role": "match",
+      "label": "balanced node"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Node 3: left height 1, right height 2. The difference is 1, so it is balanced.",
+      "note": "Heights are measured again for every node.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        },
+        {
+          "value": 20,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Node 9: both children are empty, so both heights are 0. Balanced.",
+      "note": "A leaf is always balanced.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "i",
+          "pointer": "cur"
+        },
+        {
+          "value": 20,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Node 20: left height 1, right height 1. Balanced. Return true.",
+      "note": "Every node passed the check.",
+      "cells": [
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        },
+        {
+          "value": 20,
+          "role": "match",
+          "pointer": "cur"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

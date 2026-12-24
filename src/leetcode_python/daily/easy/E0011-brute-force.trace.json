@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "title": "Length of Last Word for \"hello world\"",
+  "legend": [
+    {
+      "role": "i",
+      "label": "last word"
+    },
+    {
+      "role": "match",
+      "label": "letters counted"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Split \"hello world\" on whitespace: [\"hello\", \"world\"].",
+      "note": "Splitting ignores leading, trailing and repeated spaces.",
+      "cells": [
+        {
+          "value": "hello",
+          "role": "plain"
+        },
+        {
+          "value": "world",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "The last word is \"world\".",
+      "note": "It is the final item of the list.",
+      "cells": [
+        {
+          "value": "world",
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Count its letters: 5. Return 5.",
+      "note": "len(\"world\") is 5.",
+      "cells": [
+        {
+          "value": "w",
+          "role": "match"
+        },
+        {
+          "value": "o",
+          "role": "match"
+        },
+        {
+          "value": "r",
+          "role": "match"
+        },
+        {
+          "value": "l",
+          "role": "match"
+        },
+        {
+          "value": "d",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

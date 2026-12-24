@@ -1,0 +1,9 @@
+@startuml E0008-brute-force
+title LeetCode 27: Remove Element, collect the kept values
+
+start
+:kept = values of nums that differ from val;
+:write kept to the front of nums;
+:return len(kept);
+stop
+@enduml

@@ -1,0 +1,13 @@
+@startuml E0032-optimized
+title LeetCode 145: Binary Tree Postorder Traversal, recursion
+
+start
+if (node is None ?) then (yes)
+  :return;
+  stop
+endif
+:postorder(node.left);
+:postorder(node.right);
+:visits.append(node.val);
+stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml E0038-optimized
+title LeetCode 191: Number of 1 Bits, clear the lowest set bit
+
+start
+:bit_count = 0;
+while (n != 0 ?) is (yes)
+  :n = n & (n - 1);
+  :bit_count = bit_count + 1;
+endwhile (no)
+:return bit_count;
+stop
+@enduml

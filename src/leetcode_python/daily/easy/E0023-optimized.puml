@@ -1,0 +1,19 @@
+@startuml E0023-optimized
+title LeetCode 111: Minimum Depth of Binary Tree, recursion
+
+start
+if (root is None ?) then (yes)
+  :return 0;
+  stop
+endif
+if (root.left is None ?) then (yes)
+  :return 1 + minDepth(root.right);
+  stop
+endif
+if (root.right is None ?) then (yes)
+  :return 1 + minDepth(root.left);
+  stop
+endif
+:return 1 + min(minDepth(root.left), minDepth(root.right));
+stop
+@enduml

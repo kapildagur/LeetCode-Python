@@ -1,0 +1,13 @@
+@startuml E0020-optimized
+title LeetCode 104: Maximum Depth of Binary Tree, recursion
+
+start
+if (root is None ?) then (yes)
+  :return 0;
+  stop
+endif
+:left_depth = maxDepth(root.left);
+:right_depth = maxDepth(root.right);
+:return 1 + max(left_depth, right_depth);
+stop
+@enduml

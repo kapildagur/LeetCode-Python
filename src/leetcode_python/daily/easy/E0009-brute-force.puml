@@ -1,0 +1,18 @@
+@startuml E0009-brute-force
+title LeetCode 28: Find the Index of the First Occurrence, naive search
+
+start
+:n = len(haystack); m = len(needle);
+while (i from 0 to n - m ?) is (yes)
+  :j = 0;
+  while (j < m and haystack[i + j] == needle[j] ?) is (yes)
+    :j = j + 1;
+  endwhile (no)
+  if (j == m ?) then (yes)
+    :return i;
+    stop
+  endif
+endwhile (no)
+:return -1;
+stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml E0015-brute-force
+title LeetCode 83: Remove Duplicates from Sorted List, collect then rebuild
+
+start
+:values = values of the list in order;
+:unique = values without repeats, first copy kept;
+:build a new list from unique;
+:return the new list;
+stop
+@enduml

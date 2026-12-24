@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "title": "Path Sum for [5, 4, 8, 11, null, 13, 4, 7, 2, null, null, null, 1], target 22",
+  "legend": [
+    {
+      "role": "i",
+      "label": "path being summed"
+    },
+    {
+      "role": "match",
+      "label": "path with the target sum"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Path 5, 4, 11, 7: sum 27.",
+      "note": "Record the sum at each leaf.",
+      "cells": [
+        {
+          "value": 5,
+          "role": "i"
+        },
+        {
+          "value": 4,
+          "role": "i"
+        },
+        {
+          "value": 8,
+          "role": "i"
+        },
+        {
+          "value": 11,
+          "role": "i"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 13,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Path 5, 4, 11, 2: sum 22, the target.",
+      "note": "The target is among the recorded sums.",
+      "cells": [
+        {
+          "value": 5,
+          "role": "match"
+        },
+        {
+          "value": 4,
+          "role": "match"
+        },
+        {
+          "value": 8,
+          "role": "plain"
+        },
+        {
+          "value": 11,
+          "role": "match"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 13,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": "null",
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "The other paths sum to 26 and 18. 22 was found, so return true.",
+      "note": "The search can stop early, but the list version collects every path.",
+      "cells": [
+        {
+          "value": "true",
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

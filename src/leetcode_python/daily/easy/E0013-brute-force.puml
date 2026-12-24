@@ -1,0 +1,11 @@
+@startuml E0013-brute-force
+title LeetCode 69: Sqrt(x), linear search
+
+start
+:i = 0;
+while ((i + 1) * (i + 1) <= x ?) is (yes)
+  :i = i + 1;
+endwhile (no)
+:return i;
+stop
+@enduml

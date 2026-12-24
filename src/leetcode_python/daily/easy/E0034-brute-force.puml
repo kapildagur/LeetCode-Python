@@ -1,0 +1,16 @@
+@startuml E0034-brute-force
+title LeetCode 168: Excel Sheet Column Title, enumerate titles
+
+start
+:number = 0; length = 1;
+repeat
+  while (next title of this length ?) is (yes)
+    :number = number + 1;
+    if (number == columnNumber ?) then (yes)
+      :return title;
+      stop
+    endif
+  endwhile (no)
+  :length = length + 1;
+repeat while (true)
+@enduml

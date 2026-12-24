@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "title": "Best Time to Buy and Sell Stock in one pass, for prices = [7, 1, 5, 3, 6, 4]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "price being read"
+    },
+    {
+      "role": "match",
+      "label": "lowest price so far"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Price 7: lower than infinity, so the minimum is 7.",
+      "note": "max_profit stays 0.",
+      "cells": [
+        {
+          "value": 7,
+          "role": "i",
+          "pointer": "p"
+        },
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 6,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Price 1: lower than 7, so the minimum is 1.",
+      "note": "A lower buying price never gives a worse profit later.",
+      "cells": [
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "match",
+          "pointer": "p"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 6,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Price 5: profit 5 - 1 = 4, so max_profit = 4.",
+      "note": "The profit is measured against the minimum so far.",
+      "cells": [
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "i",
+          "pointer": "p"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 6,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Price 3: profit 2 is not above 4. Price 6: profit 5, so max_profit = 5.",
+      "note": "The best sale is at 6, bought at 1.",
+      "cells": [
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 6,
+          "role": "i",
+          "pointer": "p"
+        },
+        {
+          "value": 4,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "Price 4: profit 3 is not above 5. Return 5.",
+      "note": "One pass is enough, so the time is O(n).",
+      "cells": [
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 3,
+          "role": "plain"
+        },
+        {
+          "value": 6,
+          "role": "plain"
+        },
+        {
+          "value": 4,
+          "role": "i",
+          "pointer": "p"
+        }
+      ]
+    }
+  ]
+}

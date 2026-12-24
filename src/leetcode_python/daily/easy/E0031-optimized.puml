@@ -1,0 +1,13 @@
+@startuml E0031-optimized
+title LeetCode 144: Binary Tree Preorder Traversal, recursion
+
+start
+if (node is None ?) then (yes)
+  :return;
+  stop
+endif
+:visits.append(node.val);
+:preorder(node.left);
+:preorder(node.right);
+stop
+@enduml

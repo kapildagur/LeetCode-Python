@@ -1,0 +1,13 @@
+@startuml E0026-optimized
+title LeetCode 119: Pascal's Triangle II, fill the triangle
+
+start
+:result = rows 0 to rowIndex, each filled with 1s;
+while (row i from 2 to rowIndex ?) is (yes)
+  while (j from 1 to i - 1 ?) is (yes)
+    :result[i][j] = result[i - 1][j - 1] + result[i - 1][j];
+  endwhile (no)
+endwhile (no)
+:return result[rowIndex];
+stop
+@enduml
