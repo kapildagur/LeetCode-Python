@@ -1,0 +1,11 @@
+@startuml newtons-method-pattern
+title Newton's method, an estimate of the square root of n
+
+start
+:x = n;
+while (x * x is not close to n ?) is (yes)
+  :x = (x + n / x) / 2;
+endwhile (no)
+:return x;
+stop
+@enduml

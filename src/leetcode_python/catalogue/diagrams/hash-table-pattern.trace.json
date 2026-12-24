@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "title": "Two sum with a hash table, nums = [2, 7, 11, 15], target 9",
+  "structure": "array",
+  "legend": [
+    {
+      "role": "i",
+      "label": "value read in this step"
+    },
+    {
+      "role": "match",
+      "label": "partner found in the table"
+    },
+    {
+      "role": "stored",
+      "label": "key stored in this step"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "i = 0: the value 2 needs 7. 7 is not in the table, so store 2 with index 0.",
+      "transition": "i = 1: the value 7 needs 2",
+      "cells": [
+        {
+          "value": 2,
+          "role": "i",
+          "pointer": "i"
+        },
+        {
+          "value": 7,
+          "role": "plain"
+        },
+        {
+          "value": 11,
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        }
+      ],
+      "map": {
+        "header": "seen",
+        "entries": [
+          {
+            "key": "2",
+            "value": "0",
+            "role": "stored"
+          }
+        ]
+      }
+    },
+    {
+      "caption": "i = 1: the value 7 needs 2. 2 is in the table at index 0, so the pair is found.",
+      "note": "The table answers the question in one lookup, so no inner loop is needed.",
+      "transition": "return [0, 1]",
+      "cells": [
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 7,
+          "role": "i"
+        },
+        {
+          "value": 11,
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        }
+      ],
+      "map": {
+        "header": "seen",
+        "entries": [
+          {
+            "key": "2",
+            "value": "0",
+            "role": "match"
+          }
+        ]
+      }
+    },
+    {
+      "caption": "Return the indexes [0, 1].",
+      "cells": [
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 7,
+          "role": "match"
+        },
+        {
+          "value": 11,
+          "role": "plain"
+        },
+        {
+          "value": 15,
+          "role": "plain"
+        }
+      ],
+      "map": {
+        "header": "seen",
+        "entries": [
+          {
+            "key": "2",
+            "value": "0",
+            "role": "plain"
+          }
+        ]
+      }
+    }
+  ]
+}

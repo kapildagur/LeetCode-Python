@@ -1,0 +1,17 @@
+@startuml floyds-cycle-detection-pattern
+title Floyd cycle detection, slow and fast pointers
+
+start
+:slow = head; fast = head;
+while (fast and fast.next ?) is (yes)
+  :slow = slow.next;
+  :fast = fast.next.next;
+  if (slow is fast ?) then (yes)
+    :return true;
+    stop
+  else (no)
+  endif
+endwhile (no)
+:return false;
+stop
+@enduml

@@ -1,0 +1,15 @@
+@startuml array-pattern
+title Array, one read pass with a write index
+
+start
+:write = 0;
+while (read index runs over the array ?) is (yes)
+  if (values[read] is not 0 ?) then (yes)
+    :values[write] = values[read];
+    :write = write + 1;
+  else (no)
+  endif
+endwhile (no)
+:fill values from write to the end with 0;
+stop
+@enduml

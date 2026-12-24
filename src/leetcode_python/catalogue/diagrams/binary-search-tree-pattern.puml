@@ -1,0 +1,20 @@
+@startuml binary-search-tree-pattern
+title Binary search tree, a search follows one path
+
+start
+:node = root;
+while (node is not None ?) is (yes)
+  if (value == node.value ?) then (yes)
+    :return node;
+    stop
+  else (no)
+    if (value < node.value ?) then (yes)
+      :node = node.left;
+    else (no)
+      :node = node.right;
+    endif
+  endif
+endwhile (no)
+:return not found;
+stop
+@enduml

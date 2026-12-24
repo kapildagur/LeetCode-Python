@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "title": "Divide and conquer: a balanced tree from the sorted array [-10, -3, 0, 5, 9]",
+  "legend": [
+    {
+      "role": "j",
+      "label": "range being divided"
+    },
+    {
+      "role": "i",
+      "label": "middle chosen as root of this range"
+    },
+    {
+      "role": "match",
+      "label": "already placed"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "The whole range 0 to 4. The middle index 2 holds 0, the root.",
+      "note": "Both halves are solved by the same rule.",
+      "transition": "divide the left half, 0 to 1",
+      "cells": [
+        {
+          "value": -10,
+          "role": "j",
+          "pointer": "lo"
+        },
+        {
+          "value": -3,
+          "role": "j"
+        },
+        {
+          "value": 0,
+          "role": "i",
+          "pointer": "mid"
+        },
+        {
+          "value": 5,
+          "role": "j"
+        },
+        {
+          "value": 9,
+          "role": "j",
+          "pointer": "hi"
+        }
+      ]
+    },
+    {
+      "caption": "The left range 0 to 1. The middle index 0 holds -10, the left child.",
+      "transition": "the right half of the root is 3 to 4",
+      "cells": [
+        {
+          "value": -10,
+          "role": "i",
+          "pointer": "mid"
+        },
+        {
+          "value": -3,
+          "role": "j",
+          "pointer": "hi"
+        },
+        {
+          "value": 0,
+          "role": "match",
+          "pointer": "root"
+        },
+        {
+          "value": 5,
+          "role": "plain"
+        },
+        {
+          "value": 9,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "The right range 3 to 4. The middle index 3 holds 5, the right child.",
+      "transition": "the last value, 9, is the right child of 5",
+      "cells": [
+        {
+          "value": -10,
+          "role": "match"
+        },
+        {
+          "value": -3,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "i",
+          "pointer": "mid"
+        },
+        {
+          "value": 9,
+          "role": "j",
+          "pointer": "hi"
+        }
+      ]
+    },
+    {
+      "caption": "Every range is solved. The tree has height 2 and is balanced.",
+      "note": "Each call halves its range, so the recursion depth is about log2(n).",
+      "cells": [
+        {
+          "value": -10,
+          "role": "match"
+        },
+        {
+          "value": -3,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "match"
+        },
+        {
+          "value": 5,
+          "role": "match"
+        },
+        {
+          "value": 9,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "title": "Preorder depth-first search on a small binary tree",
+  "structure": "tree",
+  "legend": [
+    {
+      "role": "i",
+      "label": "node visited now"
+    },
+    {
+      "role": "match",
+      "label": "already visited"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Visit the root 4 first (preorder).",
+      "note": "The left subtree is explored before the right subtree.",
+      "transition": "go down to the left child 2",
+      "cells": [
+        {
+          "value": 4,
+          "role": "i"
+        },
+        {
+          "value": 2
+        },
+        {
+          "value": 7
+        },
+        {
+          "value": 1
+        },
+        {
+          "value": 3
+        },
+        {
+          "value": 6
+        },
+        {
+          "value": 9
+        }
+      ]
+    },
+    {
+      "caption": "Visit 2, then go down to its left child 1.",
+      "transition": "leaf 1 has no children, so return to 2",
+      "cells": [
+        {
+          "value": 4,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "i"
+        },
+        {
+          "value": 7
+        },
+        {
+          "value": 1
+        },
+        {
+          "value": 3
+        },
+        {
+          "value": 6
+        },
+        {
+          "value": 9
+        }
+      ]
+    },
+    {
+      "caption": "Visit 1. It is a leaf, so the search returns to 2 and then to 3.",
+      "transition": "visit 3, the right child of 2",
+      "cells": [
+        {
+          "value": 4,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 7
+        },
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 3
+        },
+        {
+          "value": 6
+        },
+        {
+          "value": 9
+        }
+      ]
+    },
+    {
+      "caption": "Visit 3. The left part of the tree is done, so the search moves to 7.",
+      "note": "The preorder is 4, 2, 1, 3, 7, 6, 9.",
+      "cells": [
+        {
+          "value": 4,
+          "role": "match"
+        },
+        {
+          "value": 2,
+          "role": "match"
+        },
+        {
+          "value": 7
+        },
+        {
+          "value": 1,
+          "role": "match"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        },
+        {
+          "value": 6
+        },
+        {
+          "value": 9
+        }
+      ]
+    }
+  ]
+}

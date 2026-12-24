@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "title": "Counting set bits with n = n & (n - 1), for n = 12",
+  "legend": [
+    {
+      "role": "i",
+      "label": "lowest set bit, cleared in this step"
+    },
+    {
+      "role": "match",
+      "label": "bits that remain set"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "n = 12 is 1100 in binary. Its lowest set bit is at position 2.",
+      "note": "n - 1 is 1011, so n & (n - 1) clears that bit: 1100 & 1011 = 1000.",
+      "transition": "the count is now 1; n becomes 8, which is 1000",
+      "cells": [
+        {
+          "value": 1,
+          "role": "plain"
+        },
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "n = 8 is 1000. Its lowest set bit is at position 3.",
+      "note": "n & (n - 1) = 1000 & 0111 = 0000.",
+      "transition": "the count is now 2; n becomes 0",
+      "cells": [
+        {
+          "value": 1,
+          "role": "i"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "n = 0 has no set bit left, so the loop stops with a count of 2.",
+      "note": "The loop runs once per set bit, not once per bit position.",
+      "cells": [
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        },
+        {
+          "value": 0,
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

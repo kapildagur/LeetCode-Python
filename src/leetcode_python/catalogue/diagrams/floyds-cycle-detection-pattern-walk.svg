@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="752.0" height="562.0" viewBox="0 0 752.0 562.0" role="img" aria-label="Floyd cycle detection on 3 -&gt; 2 -&gt; 0 -&gt; -4 -&gt; back to 2">
+<title>Floyd cycle detection on 3 -&gt; 2 -&gt; 0 -&gt; -4 -&gt; back to 2</title>
+<style>
+.surface{fill:#ffffff}
+@media (prefers-color-scheme: dark) {
+.surface{fill:#1e1f22}
+rect[fill="#ffffff"]{fill:#3c4043}
+circle[fill="#ffffff"]{fill:#3c4043}
+rect[fill="#eb6834"]{fill:#d95926}
+circle[fill="#eb6834"]{fill:#d95926}
+rect[fill="#2a78d6"]{fill:#3987e5}
+circle[fill="#2a78d6"]{fill:#3987e5}
+rect[fill="#1baf7a"]{fill:#199e70}
+circle[fill="#1baf7a"]{fill:#199e70}
+rect[fill="#6250d6"]{fill:#9085e9}
+circle[fill="#6250d6"]{fill:#9085e9}
+rect[fill="#e8eaed"]{fill:#303134}
+rect[stroke="#5f6368"]{stroke:#9aa0a6}
+circle[stroke="#5f6368"]{stroke:#9aa0a6}
+line[stroke="#5f6368"]{stroke:#9aa0a6}
+path[stroke="#5f6368"]{stroke:#9aa0a6}
+path[fill="#5f6368"]{fill:#9aa0a6}
+path[stroke="#b45f06"]{stroke:#e8a15c}
+text[fill="#202124"]{fill:#f1f3f4}
+text[fill="#5f6368"]{fill:#9aa0a6}
+text[fill="#a8430f"]{fill:#f29d6b}
+text[fill="#1f63b4"]{fill:#8ab4f8}
+text[fill="#137a52"]{fill:#81c995}
+line[stroke="#137a52"]{stroke:#81c995}
+}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5f6368"/></marker></defs>
+<rect class="surface" width="100%" height="100%"/>
+<text x="24.0" y="42.0" font-family="Helvetica, Arial, sans-serif" font-size="18.0" fill="#202124" text-anchor="start" font-weight="bold" dominant-baseline="central">Floyd cycle detection on 3 -&gt; 2 -&gt; 0 -&gt; -4 -&gt; back to 2</text>
+<circle cx="37.0" cy="81.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">1</text>
+<text x="62.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Both pointers start at the</text>
+<text x="62.0" y="100.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">head, node 3.</text>
+<text x="398.0" y="87.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">slow fast</text>
+<circle cx="398.0" cy="124.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
+<circle cx="476.0" cy="124.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="476.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
+<circle cx="554.0" cy="124.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="554.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<circle cx="632.0" cy="124.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="632.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">-4</text>
+<line x1="418.0" y1="124.0" x2="456.0" y2="124.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="496.0" y1="124.0" x2="534.0" y2="124.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="574.0" y1="124.0" x2="612.0" y2="124.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="652.0" y1="124.0" x2="682.0" y2="124.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="700.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">null</text>
+<line x1="37.0" y1="97.5" x2="37.0" y2="183.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">round 1: slow takes one step, fast takes two</text>
+<circle cx="37.0" cy="199.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="199.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
+<text x="62.0" y="199.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">After round 1, slow is on 2 and</text>
+<text x="62.0" y="218.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">fast is on 0.</text>
+<circle cx="398.0" cy="242.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="242.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
+<text x="476.0" y="205.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#a8430f" text-anchor="middle" font-weight="bold" dominant-baseline="central">slow</text>
+<circle cx="476.0" cy="242.0" r="20.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="476.0" y="242.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
+<text x="554.0" y="205.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#1f63b4" text-anchor="middle" font-weight="bold" dominant-baseline="central">fast</text>
+<circle cx="554.0" cy="242.0" r="20.0" fill="#2a78d6" stroke="#5f6368" stroke-width="2.0" stroke-dasharray="5 3"/>
+<text x="554.0" y="242.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<circle cx="632.0" cy="242.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="632.0" y="242.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">-4</text>
+<line x1="418.0" y1="242.0" x2="456.0" y2="242.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="496.0" y1="242.0" x2="534.0" y2="242.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="574.0" y1="242.0" x2="612.0" y2="242.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="652.0" y1="242.0" x2="682.0" y2="242.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="700.0" y="242.0" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">null</text>
+<line x1="37.0" y1="215.5" x2="37.0" y2="301.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="286.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">round 2: fast goes past -4 and lands on 2</text>
+<circle cx="37.0" cy="317.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="317.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
+<text x="62.0" y="317.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">After round 2, slow is on 0 and</text>
+<text x="62.0" y="336.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">fast is on 2, inside the cycle.</text>
+<text x="62.0" y="358.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">Inside the cycle the gap between the</text>
+<text x="62.0" y="374.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">pointers shrinks by one each round.</text>
+<circle cx="398.0" cy="360.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
+<text x="476.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#1f63b4" text-anchor="middle" font-weight="bold" dominant-baseline="central">fast</text>
+<circle cx="476.0" cy="360.0" r="20.0" fill="#2a78d6" stroke="#5f6368" stroke-width="2.0" stroke-dasharray="5 3"/>
+<text x="476.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
+<text x="554.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#a8430f" text-anchor="middle" font-weight="bold" dominant-baseline="central">slow</text>
+<circle cx="554.0" cy="360.0" r="20.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="554.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<circle cx="632.0" cy="360.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="632.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">-4</text>
+<line x1="418.0" y1="360.0" x2="456.0" y2="360.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="496.0" y1="360.0" x2="534.0" y2="360.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="574.0" y1="360.0" x2="612.0" y2="360.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="652.0" y1="360.0" x2="682.0" y2="360.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="700.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">null</text>
+<line x1="37.0" y1="333.5" x2="37.0" y2="419.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="404.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">round 3: both pointers reach -4</text>
+<circle cx="37.0" cy="435.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="435.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">4</text>
+<text x="62.0" y="435.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Both pointers are on -4. They</text>
+<text x="62.0" y="454.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">met, so the list has a cycle.</text>
+<text x="62.0" y="476.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">Return true.</text>
+<circle cx="398.0" cy="478.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
+<circle cx="476.0" cy="478.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="476.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
+<circle cx="554.0" cy="478.0" r="20.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="554.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">0</text>
+<text x="632.0" y="441.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#137a52" text-anchor="middle" font-weight="bold" dominant-baseline="central">slow fast</text>
+<circle cx="632.0" cy="478.0" r="20.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="632.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">-4</text>
+<line x1="418.0" y1="478.0" x2="456.0" y2="478.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="496.0" y1="478.0" x2="534.0" y2="478.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="574.0" y1="478.0" x2="612.0" y2="478.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="652.0" y1="478.0" x2="682.0" y2="478.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="700.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">null</text>
+<rect x="24.0" y="523.0" width="14.0" height="14.0" rx="0.0" fill="#2a78d6" stroke="#5f6368" stroke-width="1.0"/>
+<text x="44.0" y="530.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">fast pointer</text>
+<rect x="157.3" y="523.0" width="14.0" height="14.0" rx="0.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="177.3" y="530.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">slow pointer</text>
+<rect x="290.6" y="523.0" width="14.0" height="14.0" rx="0.0" fill="#1baf7a" stroke="#5f6368" stroke-width="1.0"/>
+<text x="310.6" y="530.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">pointers meet</text>
+</svg>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="656.0" height="787.0" viewBox="0 0 656.0 787.0" role="img" aria-label="Newton&#x27;s method for the square root of 8">
+<title>Newton&#x27;s method for the square root of 8</title>
+<style>
+.surface{fill:#ffffff}
+@media (prefers-color-scheme: dark) {
+.surface{fill:#1e1f22}
+rect[fill="#ffffff"]{fill:#3c4043}
+circle[fill="#ffffff"]{fill:#3c4043}
+rect[fill="#eb6834"]{fill:#d95926}
+circle[fill="#eb6834"]{fill:#d95926}
+rect[fill="#2a78d6"]{fill:#3987e5}
+circle[fill="#2a78d6"]{fill:#3987e5}
+rect[fill="#1baf7a"]{fill:#199e70}
+circle[fill="#1baf7a"]{fill:#199e70}
+rect[fill="#6250d6"]{fill:#9085e9}
+circle[fill="#6250d6"]{fill:#9085e9}
+rect[fill="#e8eaed"]{fill:#303134}
+rect[stroke="#5f6368"]{stroke:#9aa0a6}
+circle[stroke="#5f6368"]{stroke:#9aa0a6}
+line[stroke="#5f6368"]{stroke:#9aa0a6}
+path[stroke="#5f6368"]{stroke:#9aa0a6}
+path[fill="#5f6368"]{fill:#9aa0a6}
+path[stroke="#b45f06"]{stroke:#e8a15c}
+text[fill="#202124"]{fill:#f1f3f4}
+text[fill="#5f6368"]{fill:#9aa0a6}
+text[fill="#a8430f"]{fill:#f29d6b}
+text[fill="#1f63b4"]{fill:#8ab4f8}
+text[fill="#137a52"]{fill:#81c995}
+line[stroke="#137a52"]{stroke:#81c995}
+}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5f6368"/></marker></defs>
+<rect class="surface" width="100%" height="100%"/>
+<text x="24.0" y="42.0" font-family="Helvetica, Arial, sans-serif" font-size="18.0" fill="#202124" text-anchor="start" font-weight="bold" dominant-baseline="central">Newton&#x27;s method for the square root of 8</text>
+<circle cx="37.0" cy="81.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">1</text>
+<text x="62.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Start with the estimate x = 8.</text>
+<text x="62.0" y="103.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">The update is x = (x + 8 / x) / 2.</text>
+<rect x="372.0" y="102.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">8</text>
+<text x="398.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<line x1="37.0" y1="97.5" x2="37.0" y2="201.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">the first update gives 4.5</text>
+<circle cx="37.0" cy="217.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="217.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
+<text x="62.0" y="217.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">The first update: x = (8 + 8 /</text>
+<text x="62.0" y="236.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">8) / 2 = 4.5.</text>
+<rect x="372.0" y="238.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="260.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">8</text>
+<text x="398.0" y="291.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="424.0" y="238.0" width="52.0" height="44.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="450.0" y="260.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">4.5</text>
+<text x="450.0" y="291.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="37.0" y1="233.5" x2="37.0" y2="337.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="322.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">the second update gives 3.14</text>
+<circle cx="37.0" cy="353.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="353.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
+<text x="62.0" y="353.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">The second update: x = (4.5 + 8</text>
+<text x="62.0" y="372.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">/ 4.5) / 2, about 3.14.</text>
+<rect x="372.0" y="374.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">8</text>
+<text x="398.0" y="427.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="424.0" y="374.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="450.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">4.5</text>
+<text x="450.0" y="427.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="476.0" y="374.0" width="52.0" height="44.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="502.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">3.14</text>
+<text x="502.0" y="427.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">2</text>
+<line x1="37.0" y1="369.5" x2="37.0" y2="473.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="458.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">the third update gives 2.84</text>
+<circle cx="37.0" cy="489.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="489.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">4</text>
+<text x="62.0" y="489.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">The third update: x = (3.14 + 8</text>
+<text x="62.0" y="508.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">/ 3.14) / 2, about 2.84.</text>
+<rect x="372.0" y="510.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">8</text>
+<text x="398.0" y="563.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="424.0" y="510.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="450.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">4.5</text>
+<text x="450.0" y="563.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="476.0" y="510.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="502.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3.14</text>
+<text x="502.0" y="563.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="528.0" y="510.0" width="52.0" height="44.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="554.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">2.84</text>
+<text x="554.0" y="563.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">3</text>
+<line x1="37.0" y1="505.5" x2="37.0" y2="609.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="594.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">the fourth update gives 2.83</text>
+<circle cx="37.0" cy="625.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="625.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">5</text>
+<text x="62.0" y="625.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">The fourth update gives 2.83.</text>
+<text x="62.0" y="644.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">The square root of 8 is 2.8284,</text>
+<text x="62.0" y="663.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">so the estimate is close.</text>
+<text x="62.0" y="685.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">Each update roughly doubles the</text>
+<text x="62.0" y="701.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">number of correct digits near the</text>
+<text x="62.0" y="717.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">root.</text>
+<rect x="372.0" y="646.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="668.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">8</text>
+<text x="398.0" y="699.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="424.0" y="646.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="450.0" y="668.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">4.5</text>
+<text x="450.0" y="699.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="476.0" y="646.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="502.0" y="668.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3.14</text>
+<text x="502.0" y="699.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="528.0" y="646.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="554.0" y="668.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">2.84</text>
+<text x="554.0" y="699.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="580.0" y="646.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="606.0" y="668.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">2.83</text>
+<text x="606.0" y="699.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">4</text>
+<rect x="24.0" y="748.0" width="14.0" height="14.0" rx="0.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="44.0" y="755.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">estimate computed in this step</text>
+<rect x="291.2" y="748.0" width="14.0" height="14.0" rx="0.0" fill="#1baf7a" stroke="#5f6368" stroke-width="1.0"/>
+<text x="311.2" y="755.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">close to the answer</text>
+</svg>

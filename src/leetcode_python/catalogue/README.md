@@ -1,9 +1,9 @@
 # Catalogue of patterns and data structures
 
 This index lists the patterns and data structures used in the solutions. Each topic has
-its own page. The page explains the topic, then lists the problems that use it under
-Easy, Medium and Hard. The problems are in the same order as the level indexes, for
-example [daily/easy/README.md](../daily/easy/README.md).
+its own page. The page explains the topic, then lists the published problems that use
+it. The rows use the same columns as [daily/easy/README.md](../daily/easy/README.md), in
+LeetCode ID order.
 
 Medium and Hard problems are not published yet. Their rows appear on the same pages
 when they are.

@@ -1,0 +1,16 @@
+@startuml trie-pattern
+title Trie, a lookup follows one character per node
+
+start
+:node = root;
+while (next character c of the prefix ?) is (yes)
+  if (child for c exists ?) then (yes)
+    :node = child for c;
+  else (no)
+    :return not found;
+    stop
+  endif
+endwhile (no)
+:return the node, the prefix exists;
+stop
+@enduml

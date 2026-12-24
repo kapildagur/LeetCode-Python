@@ -1,0 +1,15 @@
+@startuml binary-tree-pattern
+title Binary tree, the answer of a node from its children
+
+start
+:solve(node);
+if (node is None ?) then (yes)
+  :return the base case;
+  stop
+else (no)
+endif
+:left = solve(node.left);
+:right = solve(node.right);
+:return combine(node, left, right);
+stop
+@enduml

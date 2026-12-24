@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="492.0" height="488.0" viewBox="0 0 492.0 488.0" role="img" aria-label="Checking ([]) with a stack">
+<title>Checking ([]) with a stack</title>
+<style>
+.surface{fill:#ffffff}
+@media (prefers-color-scheme: dark) {
+.surface{fill:#1e1f22}
+rect[fill="#ffffff"]{fill:#3c4043}
+circle[fill="#ffffff"]{fill:#3c4043}
+rect[fill="#eb6834"]{fill:#d95926}
+circle[fill="#eb6834"]{fill:#d95926}
+rect[fill="#2a78d6"]{fill:#3987e5}
+circle[fill="#2a78d6"]{fill:#3987e5}
+rect[fill="#1baf7a"]{fill:#199e70}
+circle[fill="#1baf7a"]{fill:#199e70}
+rect[fill="#6250d6"]{fill:#9085e9}
+circle[fill="#6250d6"]{fill:#9085e9}
+rect[fill="#e8eaed"]{fill:#303134}
+rect[stroke="#5f6368"]{stroke:#9aa0a6}
+circle[stroke="#5f6368"]{stroke:#9aa0a6}
+line[stroke="#5f6368"]{stroke:#9aa0a6}
+path[stroke="#5f6368"]{stroke:#9aa0a6}
+path[fill="#5f6368"]{fill:#9aa0a6}
+path[stroke="#b45f06"]{stroke:#e8a15c}
+text[fill="#202124"]{fill:#f1f3f4}
+text[fill="#5f6368"]{fill:#9aa0a6}
+text[fill="#a8430f"]{fill:#f29d6b}
+text[fill="#1f63b4"]{fill:#8ab4f8}
+text[fill="#137a52"]{fill:#81c995}
+line[stroke="#137a52"]{stroke:#81c995}
+}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5f6368"/></marker></defs>
+<rect class="surface" width="100%" height="100%"/>
+<text x="24.0" y="42.0" font-family="Helvetica, Arial, sans-serif" font-size="18.0" fill="#202124" text-anchor="start" font-weight="bold" dominant-baseline="central">Checking ([]) with a stack</text>
+<circle cx="37.0" cy="81.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">1</text>
+<text x="62.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Read ( and push it. The stack</text>
+<text x="62.0" y="100.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">holds ( at the top.</text>
+<text x="394.0" y="90.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#a8430f" text-anchor="middle" font-weight="bold" dominant-baseline="central">top</text>
+<rect x="416.0" y="74.0" width="52.0" height="32.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="442.0" y="90.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">(</text>
+<line x1="37.0" y1="97.5" x2="37.0" y2="147.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="132.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">read [ and push it</text>
+<circle cx="37.0" cy="163.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="163.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
+<text x="62.0" y="163.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Read [ and push it. The top is</text>
+<text x="62.0" y="182.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">now [.</text>
+<text x="394.0" y="172.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#a8430f" text-anchor="middle" font-weight="bold" dominant-baseline="central">top</text>
+<rect x="416.0" y="156.0" width="52.0" height="32.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="442.0" y="172.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">[</text>
+<rect x="416.0" y="192.0" width="52.0" height="32.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="442.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">(</text>
+<line x1="37.0" y1="179.5" x2="37.0" y2="263.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="248.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">read ] and compare it with the top</text>
+<circle cx="37.0" cy="279.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="279.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
+<text x="62.0" y="279.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Read ]. It matches the top [,</text>
+<text x="62.0" y="298.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">so pop [ off the stack.</text>
+<text x="394.0" y="288.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#a8430f" text-anchor="middle" font-weight="bold" dominant-baseline="central">top</text>
+<rect x="416.0" y="272.0" width="52.0" height="32.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="442.0" y="288.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">(</text>
+<line x1="37.0" y1="295.5" x2="37.0" y2="345.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="330.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">read ) and compare it with the top</text>
+<circle cx="37.0" cy="361.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="361.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">4</text>
+<text x="62.0" y="361.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Read ). It matches the top (,</text>
+<text x="62.0" y="380.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">so pop ( off the stack.</text>
+<text x="62.0" y="402.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">The stack is empty at the end, so</text>
+<text x="62.0" y="418.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">the brackets are balanced.</text>
+<text x="420.0" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">empty</text>
+<rect x="24.0" y="449.0" width="14.0" height="14.0" rx="0.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="44.0" y="456.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">top of the stack</text>
+<rect x="187.0" y="449.0" width="14.0" height="14.0" rx="0.0" fill="#1baf7a" stroke="#5f6368" stroke-width="1.0"/>
+<text x="207.0" y="456.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">kept on the stack</text>
+</svg>

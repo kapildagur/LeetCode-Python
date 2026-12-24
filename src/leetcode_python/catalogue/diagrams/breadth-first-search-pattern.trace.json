@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "title": "Breadth-first search with a queue on [3, 9, 20, null, null, 15, 7]",
+  "structure": "queue",
+  "legend": [
+    {
+      "role": "match",
+      "label": "waiting in the queue"
+    },
+    {
+      "role": "i",
+      "label": "node just added"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "Start with the root 3 in the queue.",
+      "transition": "visit 3 and add its children 9 and 20",
+      "cells": [
+        {
+          "value": 3,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Visit 3. Its children 9 and 20 join the back of the queue.",
+      "transition": "visit 9, which has no children",
+      "cells": [
+        {
+          "value": 9,
+          "role": "match"
+        },
+        {
+          "value": 20,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Visit 9. It has no children, so only 20 is waiting.",
+      "transition": "visit 20 and add 15 and 7",
+      "cells": [
+        {
+          "value": 20,
+          "role": "match"
+        }
+      ]
+    },
+    {
+      "caption": "Visit 20. Its children 15 and 7 join the back of the queue.",
+      "transition": "visit 15 and 7, the last level",
+      "cells": [
+        {
+          "value": 15,
+          "role": "match"
+        },
+        {
+          "value": 7,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "The queue is empty after 15 and 7. The level order is 3, 9, 20, 15, 7.",
+      "note": "The queue never held more than two nodes at once.",
+      "cells": []
+    }
+  ]
+}

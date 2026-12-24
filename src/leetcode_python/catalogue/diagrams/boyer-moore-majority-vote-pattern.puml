@@ -1,0 +1,19 @@
+@startuml boyer-moore-majority-vote-pattern
+title Boyer-Moore majority vote
+
+start
+:candidate = none; count = 0;
+while (next value x ?) is (yes)
+  if (count == 0 ?) then (yes)
+    :candidate = x;
+  else (no)
+  endif
+  if (x == candidate ?) then (yes)
+    :count = count + 1;
+  else (no)
+    :count = count - 1;
+  endif
+endwhile (no)
+:return candidate;
+stop
+@enduml

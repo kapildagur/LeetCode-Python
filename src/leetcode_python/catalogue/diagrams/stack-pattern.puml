@@ -1,0 +1,20 @@
+@startuml stack-pattern
+title Stack, matching brackets
+
+start
+:stack = empty;
+while (next character c ?) is (yes)
+  if (c is an opening bracket ?) then (yes)
+    :push c;
+  else (no)
+    if (stack is empty or top does not match c ?) then (yes)
+      :return false;
+      stop
+    else (no)
+      :pop the top;
+    endif
+  endif
+endwhile (no)
+:return stack is empty;
+stop
+@enduml

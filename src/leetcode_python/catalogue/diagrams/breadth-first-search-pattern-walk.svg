@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="784.6" height="880.0" viewBox="0 0 784.6 880.0" role="img" aria-label="Breadth-first search with a queue on [3, 9, 20, null, null, 15, 7]">
+<title>Breadth-first search with a queue on [3, 9, 20, null, null, 15, 7]</title>
+<style>
+.surface{fill:#ffffff}
+@media (prefers-color-scheme: dark) {
+.surface{fill:#1e1f22}
+rect[fill="#ffffff"]{fill:#3c4043}
+circle[fill="#ffffff"]{fill:#3c4043}
+rect[fill="#eb6834"]{fill:#d95926}
+circle[fill="#eb6834"]{fill:#d95926}
+rect[fill="#2a78d6"]{fill:#3987e5}
+circle[fill="#2a78d6"]{fill:#3987e5}
+rect[fill="#1baf7a"]{fill:#199e70}
+circle[fill="#1baf7a"]{fill:#199e70}
+rect[fill="#6250d6"]{fill:#9085e9}
+circle[fill="#6250d6"]{fill:#9085e9}
+rect[fill="#e8eaed"]{fill:#303134}
+rect[stroke="#5f6368"]{stroke:#9aa0a6}
+circle[stroke="#5f6368"]{stroke:#9aa0a6}
+line[stroke="#5f6368"]{stroke:#9aa0a6}
+path[stroke="#5f6368"]{stroke:#9aa0a6}
+path[fill="#5f6368"]{fill:#9aa0a6}
+path[stroke="#b45f06"]{stroke:#e8a15c}
+text[fill="#202124"]{fill:#f1f3f4}
+text[fill="#5f6368"]{fill:#9aa0a6}
+text[fill="#a8430f"]{fill:#f29d6b}
+text[fill="#1f63b4"]{fill:#8ab4f8}
+text[fill="#137a52"]{fill:#81c995}
+line[stroke="#137a52"]{stroke:#81c995}
+}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5f6368"/></marker></defs>
+<rect class="surface" width="100%" height="100%"/>
+<text x="24.0" y="42.0" font-family="Helvetica, Arial, sans-serif" font-size="18.0" fill="#202124" text-anchor="start" font-weight="bold" dominant-baseline="central">Breadth-first search with a queue on [3, 9, 20, null, null, 15, 7]</text>
+<circle cx="37.0" cy="81.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">1</text>
+<text x="62.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Start with the root 3 in the</text>
+<text x="62.0" y="100.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">queue.</text>
+<text x="522.0" y="87.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#a8430f" text-anchor="middle" font-weight="bold" dominant-baseline="central">front</text>
+<rect x="496.0" y="102.0" width="52.0" height="44.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="522.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
+<line x1="492.0" y1="162.0" x2="440.0" y2="162.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="468.0" y="178.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">dequeue</text>
+<line x1="604.0" y1="162.0" x2="552.0" y2="162.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="576.0" y="178.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">enqueue</text>
+<line x1="37.0" y1="97.5" x2="37.0" y2="223.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="208.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">visit 3 and add its children 9 and 20</text>
+<circle cx="37.0" cy="239.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="239.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
+<text x="62.0" y="239.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Visit 3. Its children 9 and 20</text>
+<text x="62.0" y="258.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">join the back of the queue.</text>
+<text x="496.0" y="245.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#137a52" text-anchor="middle" font-weight="bold" dominant-baseline="central">front</text>
+<rect x="470.0" y="260.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="496.0" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">9</text>
+<text x="548.0" y="245.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#a8430f" text-anchor="middle" font-weight="bold" dominant-baseline="central">back</text>
+<rect x="522.0" y="260.0" width="52.0" height="44.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="548.0" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">20</text>
+<line x1="466.0" y1="320.0" x2="414.0" y2="320.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="442.0" y="336.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">dequeue</text>
+<line x1="630.0" y1="320.0" x2="578.0" y2="320.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="602.0" y="336.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">enqueue</text>
+<line x1="37.0" y1="255.5" x2="37.0" y2="381.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="366.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">visit 9, which has no children</text>
+<circle cx="37.0" cy="397.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="397.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
+<text x="62.0" y="397.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Visit 9. It has no children, so</text>
+<text x="62.0" y="416.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">only 20 is waiting.</text>
+<text x="522.0" y="403.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#137a52" text-anchor="middle" font-weight="bold" dominant-baseline="central">front</text>
+<rect x="496.0" y="418.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="522.0" y="440.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">20</text>
+<line x1="492.0" y1="478.0" x2="440.0" y2="478.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="468.0" y="494.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">dequeue</text>
+<line x1="604.0" y1="478.0" x2="552.0" y2="478.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="576.0" y="494.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">enqueue</text>
+<line x1="37.0" y1="413.5" x2="37.0" y2="539.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="524.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">visit 20 and add 15 and 7</text>
+<circle cx="37.0" cy="555.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="555.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">4</text>
+<text x="62.0" y="555.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">Visit 20. Its children 15 and 7</text>
+<text x="62.0" y="574.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">join the back of the queue.</text>
+<text x="496.0" y="561.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#137a52" text-anchor="middle" font-weight="bold" dominant-baseline="central">front</text>
+<rect x="470.0" y="576.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="496.0" y="598.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">15</text>
+<text x="548.0" y="561.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#a8430f" text-anchor="middle" font-weight="bold" dominant-baseline="central">back</text>
+<rect x="522.0" y="576.0" width="52.0" height="44.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="548.0" y="598.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">7</text>
+<line x1="466.0" y1="636.0" x2="414.0" y2="636.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="442.0" y="652.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">dequeue</text>
+<line x1="630.0" y1="636.0" x2="578.0" y2="636.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="602.0" y="652.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">enqueue</text>
+<line x1="37.0" y1="571.5" x2="37.0" y2="697.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="682.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">visit 15 and 7, the last level</text>
+<circle cx="37.0" cy="713.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="713.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">5</text>
+<text x="62.0" y="713.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">The queue is empty after 15 and</text>
+<text x="62.0" y="732.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">7. The level order is 3, 9, 20,</text>
+<text x="62.0" y="751.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">15, 7.</text>
+<text x="62.0" y="773.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">The queue never held more than two</text>
+<text x="62.0" y="789.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">nodes at once.</text>
+<text x="522.0" y="756.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">empty</text>
+<line x1="518.0" y1="794.0" x2="466.0" y2="794.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="494.0" y="810.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">dequeue</text>
+<line x1="578.0" y1="794.0" x2="526.0" y2="794.0" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="550.0" y="810.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">enqueue</text>
+<rect x="24.0" y="841.0" width="14.0" height="14.0" rx="0.0" fill="#1baf7a" stroke="#5f6368" stroke-width="1.0"/>
+<text x="44.0" y="848.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">waiting in the queue</text>
+<rect x="216.8" y="841.0" width="14.0" height="14.0" rx="0.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="236.8" y="848.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">node just added</text>
+</svg>
