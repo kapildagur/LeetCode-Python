@@ -1,0 +1,19 @@
+@startuml M0002-brute-force
+title LeetCode 3: Longest Substring, check every substring
+
+start
+:best = 0;
+while (start < n ?) is (yes)
+  :end = start + 1;
+  while (end <= n ?) is (yes)
+    if (s[start:end] has no repeated characters ?) then (yes)
+      :best = max(best, end - start);
+    else (no)
+    endif
+    :end = end + 1;
+  endwhile (no)
+  :start = start + 1;
+endwhile (no)
+:return best;
+stop
+@enduml

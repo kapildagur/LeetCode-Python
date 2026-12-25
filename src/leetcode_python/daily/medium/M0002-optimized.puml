@@ -1,0 +1,16 @@
+@startuml M0002-optimized
+title LeetCode 3: Longest Substring, one pass with a last-seen map
+
+start
+:start = 0; best = 0; last_seen = empty map;
+while (next index i and character c ?) is (yes)
+  if (c was seen at index p, and p >= start ?) then (yes)
+    :start = p + 1;
+  else (no)
+  endif
+  :last_seen[c] = i;
+  :best = max(best, i - start + 1);
+endwhile (no)
+:return best;
+stop
+@enduml

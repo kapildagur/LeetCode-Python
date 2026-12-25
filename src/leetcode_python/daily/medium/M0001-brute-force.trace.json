@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "title": "Add Two Numbers as integers, for [2, 4, 3] + [5, 6, 4]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "number being formed"
+    },
+    {
+      "role": "match",
+      "label": "result digits"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "l1 = [2, 4, 3] reads as 342 (least significant digit first).",
+      "note": "Each digit is multiplied by its place value.",
+      "cells": [
+        {
+          "value": 2,
+          "role": "i"
+        },
+        {
+          "value": 4,
+          "role": "i"
+        },
+        {
+          "value": 3,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "l2 = [5, 6, 4] reads as 465.",
+      "note": "The two numbers are added as integers.",
+      "cells": [
+        {
+          "value": 5,
+          "role": "i"
+        },
+        {
+          "value": 6,
+          "role": "i"
+        },
+        {
+          "value": 4,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "total = 342 + 465 = 807.",
+      "note": "Python integers have no fixed size, so the sum never overflows.",
+      "cells": [
+        {
+          "value": 8,
+          "role": "i"
+        },
+        {
+          "value": 0,
+          "role": "i"
+        },
+        {
+          "value": 7,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Write the digits of 807 from the least significant end: 7, 0, 8.",
+      "note": "Return the new list 7 -> 0 -> 8.",
+      "cells": [
+        {
+          "value": 7,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "match"
+        },
+        {
+          "value": 8,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}

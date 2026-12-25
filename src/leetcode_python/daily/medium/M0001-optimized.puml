@@ -1,0 +1,14 @@
+@startuml M0001-optimized
+title LeetCode 2: Add Two Numbers, digit by digit with a carry
+
+start
+:result = dummy node; carry = 0;
+while (l1 or l2 or carry ?) is (yes)
+  :total = digit of l1 + digit of l2 + carry;
+  :carry, digit = divmod(total, 10);
+  :append digit to result;
+  :advance l1 and l2 when they are not empty;
+endwhile (no)
+:return result.next;
+stop
+@enduml

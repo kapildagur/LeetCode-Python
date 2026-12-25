@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="834.7" height="770.0" viewBox="0 0 834.7 770.0" role="img" aria-label="Longest substring, brute force checks for s = &quot;abcab&quot;">
+<title>Longest substring, brute force checks for s = &quot;abcab&quot;</title>
+<style>
+.surface{fill:#ffffff}
+@media (prefers-color-scheme: dark) {
+.surface{fill:#1e1f22}
+rect[fill="#ffffff"]{fill:#3c4043}
+circle[fill="#ffffff"]{fill:#3c4043}
+rect[fill="#eb6834"]{fill:#d95926}
+circle[fill="#eb6834"]{fill:#d95926}
+rect[fill="#2a78d6"]{fill:#3987e5}
+circle[fill="#2a78d6"]{fill:#3987e5}
+rect[fill="#1baf7a"]{fill:#199e70}
+circle[fill="#1baf7a"]{fill:#199e70}
+rect[fill="#6250d6"]{fill:#9085e9}
+circle[fill="#6250d6"]{fill:#9085e9}
+rect[fill="#e8eaed"]{fill:#303134}
+rect[stroke="#5f6368"]{stroke:#9aa0a6}
+circle[stroke="#5f6368"]{stroke:#9aa0a6}
+line[stroke="#5f6368"]{stroke:#9aa0a6}
+path[stroke="#5f6368"]{stroke:#9aa0a6}
+path[fill="#5f6368"]{fill:#9aa0a6}
+path[stroke="#b45f06"]{stroke:#e8a15c}
+text[fill="#202124"]{fill:#f1f3f4}
+text[fill="#5f6368"]{fill:#9aa0a6}
+text[fill="#a8430f"]{fill:#f29d6b}
+text[fill="#1f63b4"]{fill:#8ab4f8}
+text[fill="#137a52"]{fill:#81c995}
+line[stroke="#137a52"]{stroke:#81c995}
+}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5f6368"/></marker></defs>
+<rect class="surface" width="100%" height="100%"/>
+<text x="24.0" y="42.0" font-family="Helvetica, Arial, sans-serif" font-size="18.0" fill="#202124" text-anchor="start" font-weight="bold" dominant-baseline="central">Longest substring, brute force checks for s = &quot;abcab&quot;</text>
+<circle cx="37.0" cy="81.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">1</text>
+<text x="62.0" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">start = 0 and end = 4: &quot;abca&quot;</text>
+<text x="62.0" y="100.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">has a repeated a.</text>
+<text x="62.0" y="122.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">The set {a, b, c} has 3 characters,</text>
+<text x="62.0" y="138.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">but the substring has 4.</text>
+<text x="398.0" y="87.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#a8430f" text-anchor="middle" font-weight="bold" dominant-baseline="central">start</text>
+<rect x="372.0" y="102.0" width="52.0" height="44.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<text x="398.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="424.0" y="102.0" width="52.0" height="44.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="450.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">b</text>
+<text x="450.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="476.0" y="102.0" width="52.0" height="44.0" rx="8.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="502.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">c</text>
+<text x="502.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="554.0" y="87.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#1f63b4" text-anchor="middle" font-weight="bold" dominant-baseline="central">end</text>
+<rect x="528.0" y="102.0" width="52.0" height="44.0" rx="8.0" fill="#2a78d6" stroke="#5f6368" stroke-width="2.0" stroke-dasharray="5 3"/>
+<text x="554.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<text x="554.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="580.0" y="102.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="606.0" y="124.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">b</text>
+<text x="606.0" y="155.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">4</text>
+<line x1="37.0" y1="97.5" x2="37.0" y2="201.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">end stops at the first repeat, the next start is 1</text>
+<circle cx="37.0" cy="217.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="217.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">2</text>
+<text x="62.0" y="217.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">start = 0 and end = 3: &quot;abc&quot;</text>
+<text x="62.0" y="236.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">has no repeats, so 3 is a</text>
+<text x="62.0" y="255.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">candidate.</text>
+<text x="62.0" y="277.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">The longest candidate so far is 3.</text>
+<text x="398.0" y="223.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#137a52" text-anchor="middle" font-weight="bold" dominant-baseline="central">start</text>
+<rect x="372.0" y="238.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="398.0" y="260.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<text x="398.0" y="291.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="424.0" y="238.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="450.0" y="260.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">b</text>
+<text x="450.0" y="291.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="502.0" y="223.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#137a52" text-anchor="middle" font-weight="bold" dominant-baseline="central">end</text>
+<rect x="476.0" y="238.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="502.0" y="260.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">c</text>
+<text x="502.0" y="291.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="528.0" y="238.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="554.0" y="260.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<text x="554.0" y="291.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="580.0" y="238.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="606.0" y="260.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">b</text>
+<text x="606.0" y="291.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">4</text>
+<line x1="37.0" y1="233.5" x2="37.0" y2="337.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="322.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">the next end is 4, which fails again</text>
+<circle cx="37.0" cy="353.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="353.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
+<text x="62.0" y="353.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">start = 1 and end = 4: &quot;bca&quot;</text>
+<text x="62.0" y="372.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">has no repeats, so 3 ties the</text>
+<text x="62.0" y="391.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">best.</text>
+<rect x="372.0" y="374.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<text x="398.0" y="427.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<text x="450.0" y="359.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#137a52" text-anchor="middle" font-weight="bold" dominant-baseline="central">start</text>
+<rect x="424.0" y="374.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="450.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">b</text>
+<text x="450.0" y="427.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="476.0" y="374.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="502.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">c</text>
+<text x="502.0" y="427.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="554.0" y="359.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#137a52" text-anchor="middle" font-weight="bold" dominant-baseline="central">end</text>
+<rect x="528.0" y="374.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="554.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<text x="554.0" y="427.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="580.0" y="374.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="606.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">b</text>
+<text x="606.0" y="427.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">4</text>
+<line x1="37.0" y1="369.5" x2="37.0" y2="473.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="458.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">start moves on to index 2</text>
+<circle cx="37.0" cy="489.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="489.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">4</text>
+<text x="62.0" y="489.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">start = 2 and end = 5: &quot;cab&quot;</text>
+<text x="62.0" y="508.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">has no repeats, so 3 ties</text>
+<text x="62.0" y="527.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">again.</text>
+<rect x="372.0" y="510.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="398.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<text x="398.0" y="563.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="424.0" y="510.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="450.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">b</text>
+<text x="450.0" y="563.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="502.0" y="495.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#137a52" text-anchor="middle" font-weight="bold" dominant-baseline="central">start</text>
+<rect x="476.0" y="510.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="502.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">c</text>
+<text x="502.0" y="563.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="528.0" y="510.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="554.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<text x="554.0" y="563.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">3</text>
+<text x="606.0" y="495.0" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#137a52" text-anchor="middle" font-weight="bold" dominant-baseline="central">end</text>
+<rect x="580.0" y="510.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="606.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">b</text>
+<text x="606.0" y="563.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">4</text>
+<line x1="37.0" y1="505.5" x2="37.0" y2="609.5" stroke="#5f6368" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="62.0" y="594.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">the checks for start 3 and 4 give 2 and 1</text>
+<circle cx="37.0" cy="625.5" r="13.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="37.0" y="625.5" font-family="Helvetica, Arial, sans-serif" font-size="13.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">5</text>
+<text x="62.0" y="625.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">All pairs are checked. The</text>
+<text x="62.0" y="644.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">longest unique substring has</text>
+<text x="62.0" y="663.5" font-family="Helvetica, Arial, sans-serif" font-size="14.0" fill="#202124" text-anchor="start" dominant-baseline="central">length 3.</text>
+<text x="62.0" y="685.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#5f6368" text-anchor="start" dominant-baseline="central">Return 3.</text>
+<rect x="372.0" y="646.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="398.0" y="668.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<text x="398.0" y="699.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="424.0" y="646.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="450.0" y="668.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">b</text>
+<text x="450.0" y="699.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="476.0" y="646.0" width="52.0" height="44.0" rx="8.0" fill="#1baf7a" stroke="#5f6368" stroke-width="3.0"/>
+<text x="502.0" y="668.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#0b0b0b" text-anchor="middle" font-weight="bold" dominant-baseline="central">c</text>
+<text x="502.0" y="699.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="528.0" y="646.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="554.0" y="668.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">a</text>
+<text x="554.0" y="699.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="580.0" y="646.0" width="52.0" height="44.0" rx="8.0" fill="#ffffff" stroke="#5f6368" stroke-width="1.0"/>
+<text x="606.0" y="668.0" font-family="Helvetica, Arial, sans-serif" font-size="16.0" fill="#202124" text-anchor="middle" font-weight="bold" dominant-baseline="central">b</text>
+<text x="606.0" y="699.0" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5f6368" text-anchor="middle" dominant-baseline="central">4</text>
+<rect x="24.0" y="731.0" width="14.0" height="14.0" rx="0.0" fill="#eb6834" stroke="#5f6368" stroke-width="1.0"/>
+<text x="44.0" y="738.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">substring being checked</text>
+<rect x="239.1" y="731.0" width="14.0" height="14.0" rx="0.0" fill="#2a78d6" stroke="#5f6368" stroke-width="1.0"/>
+<text x="259.1" y="738.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">repeated character, rejected</text>
+<rect x="491.4" y="731.0" width="14.0" height="14.0" rx="0.0" fill="#1baf7a" stroke="#5f6368" stroke-width="1.0"/>
+<text x="511.4" y="738.0" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#202124" text-anchor="start" dominant-baseline="central">unique substring, kept as a candidate</text>
+</svg>

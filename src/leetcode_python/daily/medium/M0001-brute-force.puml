@@ -1,0 +1,11 @@
+@startuml M0001-brute-force
+title LeetCode 2: Add Two Numbers, convert to integers and back
+
+start
+:a = value of l1 read as a number (least significant first);
+:b = value of l2 read as a number;
+:total = a + b;
+:build a list of the digits of total, least significant first;
+:return the list;
+stop
+@enduml
