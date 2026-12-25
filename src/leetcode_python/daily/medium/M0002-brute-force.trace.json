@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "title": "Longest substring, brute force checks for s = \"abcab\"",
+  "legend": [
+    {
+      "role": "i",
+      "label": "substring being checked"
+    },
+    {
+      "role": "j",
+      "label": "repeated character, rejected"
+    },
+    {
+      "role": "match",
+      "label": "unique substring, kept as a candidate"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "start = 0 and end = 4: \"abca\" has a repeated a.",
+      "note": "The set {a, b, c} has 3 characters, but the substring has 4.",
+      "transition": "end stops at the first repeat, the next start is 1",
+      "cells": [
+        {
+          "value": "a",
+          "role": "i",
+          "pointer": "start"
+        },
+        {
+          "value": "b",
+          "role": "i"
+        },
+        {
+          "value": "c",
+          "role": "i"
+        },
+        {
+          "value": "a",
+          "role": "j",
+          "pointer": "end"
+        },
+        {
+          "value": "b",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "start = 0 and end = 3: \"abc\" has no repeats, so 3 is a candidate.",
+      "note": "The longest candidate so far is 3.",
+      "transition": "the next end is 4, which fails again",
+      "cells": [
+        {
+          "value": "a",
+          "role": "match",
+          "pointer": "start"
+        },
+        {
+          "value": "b",
+          "role": "match"
+        },
+        {
+          "value": "c",
+          "role": "match",
+          "pointer": "end"
+        },
+        {
+          "value": "a",
+          "role": "plain"
+        },
+        {
+          "value": "b",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "start = 1 and end = 4: \"bca\" has no repeats, so 3 ties the best.",
+      "transition": "start moves on to index 2",
+      "cells": [
+        {
+          "value": "a",
+          "role": "plain"
+        },
+        {
+          "value": "b",
+          "role": "match",
+          "pointer": "start"
+        },
+        {
+          "value": "c",
+          "role": "match"
+        },
+        {
+          "value": "a",
+          "role": "match",
+          "pointer": "end"
+        },
+        {
+          "value": "b",
+          "role": "plain"
+        }
+      ]
+    },
+    {
+      "caption": "start = 2 and end = 5: \"cab\" has no repeats, so 3 ties again.",
+      "transition": "the checks for start 3 and 4 give 2 and 1",
+      "cells": [
+        {
+          "value": "a",
+          "role": "plain"
+        },
+        {
+          "value": "b",
+          "role": "plain"
+        },
+        {
+          "value": "c",
+          "role": "match",
+          "pointer": "start"
+        },
+        {
+          "value": "a",
+          "role": "match"
+        },
+        {
+          "value": "b",
+          "role": "match",
+          "pointer": "end"
+        }
+      ]
+    },
+    {
+      "caption": "All pairs are checked. The longest unique substring has length 3.",
+      "note": "Return 3.",
+      "cells": [
+        {
+          "value": "a",
+          "role": "match"
+        },
+        {
+          "value": "b",
+          "role": "match"
+        },
+        {
+          "value": "c",
+          "role": "match"
+        },
+        {
+          "value": "a",
+          "role": "plain"
+        },
+        {
+          "value": "b",
+          "role": "plain"
+        }
+      ]
+    }
+  ]
+}

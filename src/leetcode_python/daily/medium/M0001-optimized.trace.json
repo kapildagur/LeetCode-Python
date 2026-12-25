@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "title": "Add Two Numbers digit by digit, for [2, 4, 3] + [5, 6, 4]",
+  "legend": [
+    {
+      "role": "i",
+      "label": "digits added in this step"
+    },
+    {
+      "role": "match",
+      "label": "result so far"
+    }
+  ],
+  "steps": [
+    {
+      "caption": "2 + 5 + carry 0 = 7. Digit 7, carry 0.",
+      "note": "Both lists start with the least significant digit.",
+      "cells": [
+        {
+          "value": 7,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "4 + 6 + carry 0 = 10. Digit 0, carry 1.",
+      "note": "The carry moves to the next position.",
+      "cells": [
+        {
+          "value": 7,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "3 + 4 + carry 1 = 8. Digit 8, carry 0.",
+      "note": "Both lists are empty and the carry is 0, so the loop ends.",
+      "cells": [
+        {
+          "value": 7,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "match"
+        },
+        {
+          "value": 8,
+          "role": "i"
+        }
+      ]
+    },
+    {
+      "caption": "Return the result list 7 -> 0 -> 8.",
+      "note": "Each digit is written once, so the time is O(max(m, n)).",
+      "cells": [
+        {
+          "value": 7,
+          "role": "match"
+        },
+        {
+          "value": 0,
+          "role": "match"
+        },
+        {
+          "value": 8,
+          "role": "match"
+        }
+      ]
+    }
+  ]
+}
